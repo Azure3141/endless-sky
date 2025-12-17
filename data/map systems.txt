@@ -2089,7 +2089,7 @@ system Acamar
 		period 3183.91
 
 system Acapella
-	pos -348 1253
+	pos -348 1254
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
@@ -6303,7 +6303,7 @@ system Antevorta
 			period 46.8468
 
 system Anthem
-	pos -584 1227
+	pos -593 1234
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
@@ -6506,16 +6506,14 @@ system Apeiron
 system Ar-40
 	hidden
 	shrouded
-	pos -686 1044
+	pos -723 1117
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 230
 	belt 1023
-	"jump range" 45
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ca-40
-	link P-31
 	asteroids "medium rock" 1 1.608
 	asteroids "large rock" 2 1.464
 	asteroids "small metal" 1 1.344
@@ -6576,7 +6574,6 @@ system Arche
 	belt 2396 8
 	"jump range" 60
 	haze _menu/haze-twilight-thin
-	link H-1
 	link Quintessence
 	asteroids "small rock" 3 5.94
 	asteroids "medium rock" 6 3.66
@@ -6852,17 +6849,15 @@ system Arneb
 system As-75
 	hidden
 	shrouded
-	pos -758 970
+	pos -880 1652
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1315 10
 	belt 2249 8
-	"jump range" 60
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ca-40
-	link Kr-84
 	asteroids "small rock" 2 2.228
 	minables iron 3 4.749
 	fleet "Small Avgi Merchants" 36000
@@ -7580,7 +7575,7 @@ system Aya'k'k
 system B-11
 	hidden
 	shrouded
-	pos -256 1102
+	pos -102 1102
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -7588,9 +7583,6 @@ system B-11
 	belt 1448
 	"jump range" 60
 	haze _menu/haze-tear
-	link Demilude
-	link Li-7
-	link N-14
 	asteroids "small rock" 3 3.139
 	asteroids "small metal" 3 2.713
 	fleet "Small Avgi Merchants" 7200
@@ -7619,7 +7611,7 @@ system B-11
 		period 7397.46
 
 system Ballad
-	pos -548 1125
+	pos -569 1191
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1350
@@ -7627,7 +7619,6 @@ system Ballad
 	belt 1550
 	haze _menu/haze-none
 	link Anthem
-	link Ge-73
 	asteroids "medium rock" 4 2.523
 	asteroids "large rock" 5 2.558
 	asteroids "small metal" 2 3.069
@@ -7682,15 +7673,15 @@ system Ballad
 
 system Be-9
 	shrouded
-	pos -238 1005
+	pos -239 885
 	government Uninhabited
 	attributes "bright star" "notable star" "tangled shroud"
 	arrival 3400
 	habitable 3400
 	belt 1490
-	"jump range" 60
+	"jump range" 50
 	haze _menu/haze-tear
-	link Li-7
+	link H-1
 	asteroids "medium rock" 4 5.116
 	asteroids "large rock" 3 4.953
 	minables platinum 18 11.355
@@ -8832,15 +8823,15 @@ system "Bote Asu"
 system Br-80
 	hidden
 	shrouded
-	pos -526 1103
+	pos -669 997
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1989
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ge-73
+	link Ca-40
 	asteroids "small rock" 1 1.61
 	asteroids "large rock" 6 2.383
 	asteroids "small metal" 6 2.19
@@ -9109,17 +9100,15 @@ system "Bunri Lemeta"
 system C-12
 	hidden
 	shrouded
-	pos -376 1093
+	pos -293 1069
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 950
 	habitable 950
 	belt 1985
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link F-19
-	link Li-7
-	link Ne-20
+	link Ensemble
 	asteroids "small rock" 5 3.864
 	asteroids "small metal" 4 3.735
 	fleet "Small Avgi Merchants" 4200
@@ -9146,16 +9135,16 @@ system C-12
 system Ca-40
 	hidden
 	shrouded
-	pos -662 991
+	pos -712 1046
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1137
-	"jump range" 45
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ar-40
-	link As-75
+	link Br-80
+	link Kr-84
 	link Interlude
 	asteroids "small rock" 2 4.644
 	asteroids "large rock" 8 3.51
@@ -9331,7 +9320,7 @@ system Canopus
 		period 2315.96
 
 system Cantata
-	pos -507 1276
+	pos -516 1283
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -10056,7 +10045,7 @@ system Chirr'ay'akai
 			period 13.6328
 
 system Chorale
-	pos -716 1234
+	pos -726 1245
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -10410,18 +10399,15 @@ system Citadelle
 system Cl-35
 	hidden
 	shrouded
-	pos -432 1120
+	pos -823 1543
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1606 5
 	belt 2416 1
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link K-39
-	link Na-23
-	link Ne-20
 	asteroids "small rock" 6 1.054
 	asteroids "small metal" 4 1.496
 	fleet "Small Avgi Merchants" 4200
@@ -12679,7 +12665,7 @@ system "Delta Velorum"
 system Demilude
 	hidden
 	shrouded
-	pos -232 1192
+	pos -192 1082
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "tangled shroud"
 	arrival 500
@@ -12688,7 +12674,6 @@ system Demilude
 	belt 2084 8
 	"jump range" 60
 	haze _menu/haze-tear
-	link B-11
 	asteroids "large rock" 1 2.296
 	asteroids "small metal" 6 1.624
 	asteroids "large metal" 3 2.8
@@ -14940,15 +14925,15 @@ system Enif
 system Ensemble
 	hidden
 	shrouded
-	pos -515 1161
+	pos -403 1106
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "notable star" "tangled shroud"
 	arrival 4250
 	habitable 4250
 	belt 1401
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link K-39
+	link C-12
 	asteroids "large metal" 1 6.84
 	trade Clothing 240
 	trade Electronics 810
@@ -15850,44 +15835,38 @@ system Evrae
 system F-19
 	hidden
 	shrouded
-	pos -328 1153
+	pos -395 1160
 	government Uninhabited
 	attributes "tangled shroud"
-	arrival 500
-	habitable 450
-	belt 1588 2
-	belt 1771 3
-	"jump range" 30
+	arrival 1250
+	habitable 1250
+	belt 1578 5
+	belt 2409 1
+	"jump range" 50
 	haze _menu/haze-tear
-	link C-12
-	asteroids "medium rock" 11 4.392
-	asteroids "large rock" 1 5.544
-	asteroids "medium metal" 1 6.336
-	asteroids "large metal" 5 3.744
-	minables lead 6 5.488
+	asteroids "large metal" 2 4.844
 	fleet "Small Avgi Merchants" 36000
 	fleet "Large Avgi Merchants" 42000
 	fleet "Avgi Scouts" 12000
 	fleet "Avgi Patrol" 6000
 	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 45000
+	fleet "Avgi Twilight Guard Logistics" 42000
 	fleet "Small Aberrant" 12000
 	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 15000
+	hazard "Predecessors Spatial Rift Intense" 30000
 	object
-		sprite star/k3
+		sprite star/g5-old
 		period 10
 	object
-		sprite planet/gas10-b
-		distance 868
-		period 482.206
-	object
-		sprite planet/neptune-b
-		distance 3202
-		period 3416.53
+		sprite planet/gas3-b
+		distance 8162
+		period 8342.57
 		object
-			sprite planet/europa
-			distance 220
-			period 154.364
+			sprite planet/rhea-b
+			distance 320
+			period 178.034
 
 system "Fah Root"
 	pos -264.065 -400.135
@@ -18045,19 +18024,13 @@ system Gaungu
 system Ge-73
 	hidden
 	shrouded
-	pos -579 1110
+	pos -861 1697
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
-	belt 1758 6
-	belt 1846 9
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ballad
-	link Br-80
-	link Interlude
-	link Mg-24
 	asteroids "small metal" 1 1.584
 	minables copper 3 1.851
 	fleet "Small Avgi Merchants" 4200
@@ -19126,17 +19099,15 @@ system Gust
 system H-1
 	hidden
 	shrouded
-	pos -333 999
+	pos -263 964
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 135
 	belt 1692
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Arche
-	link He-4
-	link Li-7
+	link Be-9
 	asteroids "small rock" 1 1.548
 	asteroids "large rock" 1 1.525
 	asteroids "small metal" 17 2.195
@@ -19574,15 +19545,14 @@ system Hatysa
 system He-4
 	hidden
 	shrouded
-	pos -405 972
+	pos -789 1697
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1514
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link H-1
 	asteroids "small rock" 16 1.903
 	asteroids "medium rock" 10 2.808
 	asteroids "small metal" 9 2.402
@@ -21100,17 +21070,15 @@ system Insitor
 system Interlude
 	hidden
 	shrouded
-	pos -596 1043
+	pos -639 1102
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "giant star" "multi-star" "notable star" "tangled shroud"
 	arrival 5000
 	habitable 8220
 	belt 3024
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
 	link Ca-40
-	link Ge-73
-	link S-32
 	asteroids "small rock" 2 1.485
 	asteroids "large rock" 4 2.554
 	asteroids "large metal" 8 2.673
@@ -22289,16 +22257,15 @@ system Jyelio
 system K-39
 	hidden
 	shrouded
-	pos -474 1188
+	pos -514 1158
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 980
 	habitable 980
 	belt 1927
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Cl-35
-	link Ensemble
+	link P-31
 	asteroids "medium rock" 3 3.618
 	asteroids "large rock" 1 4.427
 	asteroids "small metal" 25 2.523
@@ -24441,15 +24408,15 @@ system Korsmanath
 system Kr-84
 	hidden
 	shrouded
-	pos -786 910
+	pos -750 944
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 2160
 	habitable 2160
 	belt 1811
-	"jump range" 90
+	"jump range" 50
 	haze _menu/haze-none
-	link As-75
+	link Ca-40
 	asteroids "large metal" 1 3.325
 	fleet "Small Avgi Merchants" 42000
 	fleet "Large Avgi Merchants" 60000
@@ -24969,7 +24936,7 @@ system Levana
 system Li-7
 	hidden
 	shrouded
-	pos -320 1055
+	pos -233 1014
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -24977,13 +24944,8 @@ system Li-7
 	belt 1565 2
 	belt 2323 10
 	belt 2984 7
-	"jump range" 45
+	"jump range" 50
 	haze _menu/haze-tear
-	link B-11
-	link Be-9
-	link C-12
-	link H-1
-	link O-16
 	asteroids "small rock" 29 3.289
 	asteroids "medium rock" 6 4.306
 	asteroids "large rock" 8 5.741
@@ -25818,7 +25780,7 @@ system MS-219
 			period 80
 
 system Madrigal
-	pos -866 1203
+	pos -876 1214
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -27395,18 +27357,14 @@ system Mesuket
 system Mg-24
 	hidden
 	shrouded
-	pos -516 1034
+	pos -924 1597
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 490
 	belt 1078
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ge-73
-	link Na-23
-	link S-32
-	link Si-28
 	asteroids "large metal" 1 3.584
 	fleet "Small Avgi Merchants" 4200
 	fleet "Large Avgi Merchants" 8400
@@ -28716,16 +28674,15 @@ system Myruet-Kvelq
 system N-14
 	hidden
 	shrouded
-	pos -115 1107
+	pos -957 1714
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 1250
 	habitable 1250
 	belt 1578 5
 	belt 2409 1
-	"jump range" 90
+	"jump range" 50
 	haze _menu/haze-tear
-	link B-11
 	asteroids "large metal" 2 4.844
 	fleet "Small Avgi Merchants" 36000
 	fleet "Large Avgi Merchants" 42000
@@ -28753,17 +28710,14 @@ system N-14
 system Na-23
 	hidden
 	shrouded
-	pos -476 1080
+	pos -1009 1645
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 135
 	belt 1511
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Cl-35
-	link Mg-24
-	link Ne-20
 	asteroids "small metal" 10 3.168
 	asteroids "medium metal" 1 4.205
 	asteroids "large metal" 3 4.262
@@ -28949,18 +28903,16 @@ system Naper
 system Ne-20
 	hidden
 	shrouded
-	pos -431 1018
+	pos -325 994
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 230
 	belt 1601 6
 	belt 1914 1
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link C-12
-	link Cl-35
-	link Na-23
+	link Prelude
 	asteroids "small rock" 5 2.013
 	asteroids "large rock" 2 1.877
 	asteroids "small metal" 1 1.986
@@ -29589,15 +29541,14 @@ system Nunki
 system O-16
 	hidden
 	shrouded
-	pos -310 1095
+	pos -193 1144
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1487
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Li-7
 	asteroids "medium rock" 7 3.937
 	asteroids "large rock" 1 4.043
 	fleet "Small Avgi Merchants" 7200
@@ -30031,7 +29982,7 @@ system Oosuoro
 		period 13480.5
 
 system Opera
-	pos -641 1398
+	pos -648 1408
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1400
@@ -30412,15 +30363,15 @@ system "Over the Rainbow"
 system P-31
 	hidden
 	shrouded
-	pos -662 1140
+	pos -472 1070
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1352
-	"jump range" 60
+	"jump range" 50
 	haze _menu/haze-tear
-	link Ar-40
+	link K-39
 	asteroids "medium metal" 6 3.29
 	fleet "Small Avgi Merchants" 36000
 	fleet "Large Avgi Merchants" 42000
@@ -32280,7 +32231,7 @@ system "Porta Terra"
 
 system Postlude
 	shrouded
-	pos -261 956
+	pos -71 1156
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -32439,7 +32390,7 @@ system Prakacha'a
 system Prelude
 	hidden
 	shrouded
-	pos -427 925
+	pos -419 955
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "giant star" "notable star" "tangled shroud"
 	arrival 2300
@@ -32447,8 +32398,9 @@ system Prelude
 		multiplier 1.2
 	habitable 2300
 	belt 1664
-	"jump range" 45
+	"jump range" 50
 	haze _menu/haze-twilight-thin
+	link Ne-20
 	link Si-28
 	asteroids "small rock" 3 4.111
 	asteroids "medium rock" 5 3.953
@@ -34057,7 +34009,7 @@ system Remembrance
 			period 13.2191
 
 system Rhapsody
-	pos -289 1179
+	pos -281 1177
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
@@ -34557,42 +34509,35 @@ system Rutilicus
 system S-32
 	hidden
 	shrouded
-	pos -553 1010
+	pos -538 1058
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
-	belt 1131
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Interlude
-	link Mg-24
-	asteroids "small rock" 3 2.05
-	asteroids "medium rock" 1 2.184
-	asteroids "large rock" 2 2.923
-	asteroids "small metal" 3 2.52
-	asteroids "large metal" 2 1.848
-	minables iron 1 3.05
-	fleet "Small Avgi Merchants" 7200
-	fleet "Large Avgi Merchants" 12000
-	fleet "Small Dissonance Merchants" 9000
-	fleet "Large Dissonance Merchants" 12000
-	fleet "Small Dissonance Merchants" 7200
-	fleet "Large Dissonance Merchants" 12000
+	asteroids "small metal" 1 1.584
+	minables copper 3 1.851
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Dissonance Miners" 12000
+	fleet "Small Dissonance Merchants" 4200
+	fleet "Large Dissonance Merchants" 8400
+	fleet "Dissonance Miners" 12000
 	fleet "Small Dissonance Pirates" 36000
 	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 4200
-	fleet "Avgi Strike Group" 18000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
 	fleet "Avgi Twilight Guard Logistics" 7200
 	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 9000
+	fleet "Large Aberrant" 8400
 	hazard "Predecessors Base Spatial Decay" 1800
 	object
-		sprite planet/browndwarf-t-rogue
+		sprite planet/browndwarf-y-rogue
 	object
-		sprite planet/neptune
-		distance 2461
-		period 4883.45
+		sprite planet/gas14
+		distance 3460.45
+		period 8142.53
 
 system Sabik
 	pos -675 379
@@ -36002,7 +35947,7 @@ system "Sera Natta"
 		period 985.582
 
 system Serenade
-	pos -584 1320
+	pos -594 1331
 	government Uninhabited
 	attributes "outer limits"
 	arrival 2160
@@ -36373,15 +36318,14 @@ system "Shini Bori"
 system Si-28
 	hidden
 	shrouded
-	pos -429 960
+	pos -491 1004
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
 	belt 1086
-	"jump range" 30
+	"jump range" 50
 	haze _menu/haze-tear
-	link Mg-24
 	link Prelude
 	asteroids "small rock" 3 1.994
 	asteroids "medium rock" 2 3.128
@@ -37621,7 +37565,7 @@ system Solifar
 		period 2104.34
 
 system Sonata
-	pos -687 1154
+	pos -708 1183
 	government Uninhabited
 	attributes "outer limits"
 	arrival 980
@@ -38512,7 +38456,7 @@ system Supra
 			period 384.135
 
 system Symphony
-	pos -470 1215
+	pos -479 1222
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
