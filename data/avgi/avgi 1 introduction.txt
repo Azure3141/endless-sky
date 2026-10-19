@@ -296,13 +296,17 @@ mission "Avgi: Thread Rescue 1"
 			`	"Okay, I'm going in," you say.`
 
 			label open
-			`	As you poke your head inside the airlock, a cold, hard object presses against the side of your head. "Warning. Think fast, ...alien?"`
+			`	As you poke your head inside the airlock, a cold, hard object presses against the side of your head. "Warning. Think fast, Captain... alien?"`
 			choice
-				`	"Whoa, calm down. I'm here to help"`	
+				`	"Whoa, calm down. I'm here to help."`	
+					goto defused
+				`	"Hey, that's rude."`
 					goto defused
 				`	(Try the cool karate move again.)`
 					to display
-						has "FW Katya 1: declined"
+						or
+							has "FW Katya 1: declined"
+							has "FW Katya 1: done"
 
 			`	You try that cool karate move again, and this time it works better than it did on Katya. You spin and knock the Optical Laser Rifle out of the hands of what is revealed to be a dull yellow Avgi, who hops backwards in fright.`
 
@@ -1309,13 +1313,6 @@ mission "Avgi: Ask for Help: Humanity 1"
 	on accept
 		log `First Speaker Asime asked you to arrange formal diplomatic relations between the Avgi Consonance and the human government, with Captain Darius helping establish contact.`
 
-Asime asks some questions about the human government. Explain FW vs Republic
-She asks if you can arrange a meeting so the Avgi can ask for help and establish relations. Suggests checking in with Darius to see if he can help
-
-
-Go to Valhalla. Find Darius, who is getting his life back together after being assumed dead. He tries calling people but they are skeptical. Katrina ends up providing the solution with a friend who is a staffer in Parliament. She is trusted because she returned Darius's death benefit, appearing honest to Parliament. Joke that Darius is going to end up getting a bunch of backpay from the Deep to make up for it anyway.
-
-
 
 mission "Avgi: Ask for Help: Humanity 2"
 	landing
@@ -1327,7 +1324,136 @@ mission "Avgi: Ask for Help: Humanity 2"
 		has
 	on offer
 		conversation
-			``
+			`	You find Darius on Valhalla, at the same country house with his wife, Katrina. They are both in the middle of what looks to be an incredibly fun bureucratic adventure, that of someone trying to be recognized as being legally alive again.`
+			`	"I'm making Katrina do most of the work," Darius jokes, dodging a crumpled ball of paper. The rest of the stack on their kitchen table appears to be placing a serious strain on the legs.`
+			`	You explain why you've come, and Darius hears you out, nodding seriously. "I've already contacted Deep Security and tried to explain the whole thing with the Avgi, as part of trying to get them to realize I'm alive and all. But the first guy I talked to thought I was crazy. Can't say I blame him, honestly. So I've been avoiding mentioning the talking dragonfly aliens when I try to get my ID renewed."`
+			`	"I told you not to sound like a conspiracy theorist," says Katrina. "They probably think you're just a conman after the 'backpay' of a dead man."`
+			choice
+				`	"Maybe try the Navy instead?"`
+				`	"Is there anyone who would hear you out?"`
+					goto hear
+				`	"Is there anyone who would take my word for it? War hero and all."`
+					goto hero
+
+			`	"Eh, I'm not on best terms with the Navy, you know that," says Darius. "Kicked out after that thing in the Core, remember? And the Navy won't touch first contact without a resolution from Parliament anyway. Not after the way they handled things with the Hai."`
+			choice
+				`	"What happened with the Hai? Did they attack them?"`
+				`	"So what should we do then?"`
+					goto advice
+
+			`	Darius grins. "No, but half the Navy was spreading rumors before anyone bothered telling Parliament we had neighbors."`
+
+			label hear
+			`	"No one that we haven't already tried."`
+
+			label hero
+			`	"You could talk to Parliament, maybe. You've got the pull for it. But do you have anyone that could get you in the door?"`
+			choice
+				`	"Not that I can think of."`
+				`	"Admiral Danforth, maybe?"`
+					goto danforth
+				`	"I've met the governor of Valhalla in the war. Edrick Flint, I think?"`
+					to display
+						has "free worlds reconciliation"
+					goto governor
+				`	"I have connections with the Syndicate we could use."`
+					to display
+						has "free worlds checkmate"
+					goto syndicate
+
+			`	"Damn."`
+
+
+			label danforth
+
+
+
+
+			label governor
+
+
+
+			label syndicate
+
+
+
+			label advice
+			`	Katrina, sounding tired, speaks up. "Why don't you just bribe them?" You both look at her. "I mean, if they don't believe you because they think you're after money, why don't we just send them credits instead? Returning a chunk of the death benefit with a request for an interview should get some attention."`
+
+			choice
+				`	"That sounds like a gamble."`
+
+
+			choice
+				`	"I can help out with the money"`
+					to display
+						"credits" >= 1000000
+					goto pay
+
+
+			label pay
+			`	Darius looks surprised ""`
+
+
+			action
+				payment -1000000
+				set "avgi: paid darius death benefit"
+
+
+Go to Valhalla. Find Darius, who is getting his life back together after being assumed dead. He tries calling people but they are skeptical. Katrina ends up providing the solution with a friend who is a staffer in Parliament. She is trusted because she returned Darius's death benefit, appearing honest to Parliament. Joke that Darius is going to end up getting a bunch of backpay from the Deep to make up for it anyway.
+
+
+
+
+
+
+
+
+mission "Avgi: Ask for Help: Humanity 3A"
+	landing
+	name "Danforth's Help"
+	description ""
+	source "Valhalla"
+	destination "Farpoint"
+	to offer
+		has
+	on offer
+		conversation
+
+
+
+
+mission "Avgi: Ask for Help: Humanity 3B"
+	spaceport
+	name "Petitioning Parliament"
+	description ""
+	source "Valhalla"
+	destination "Earth"
+	to offer
+		has
+	on offer
+		conversation
+			`	It doesn't take much for you to get an appointment with Governor Flint.`
+
+
+
+
+mission "Avgi: Ask for Help: Humanity 3C"
+	spaceport
+	name "Syndicate Connections"
+	description ""
+	source "Valhalla"
+	destination "Hephaestus"
+	to offer
+		has
+	on offer
+		conversation
+
+
+
+
+
+
 Go to Earth with Darius and Katrina.
 
 Talk to Parliament. Darius explains his experiences and assessment of the Aberrant
@@ -1342,7 +1468,10 @@ mission "Avgi: Ask for Help: Humanity 3"
 	source "Earth"
 	destination "Peripheria"
 	to offer
-		has
+		or
+			has "Avgi: Ask for Help: Humanity 3A: done"
+			has "Avgi: Ask for Help: Humanity 3B: done"
+			has "Avgi: Ask for Help: Humanity 3C: done"
 	on offer
 		conversation
 			``
