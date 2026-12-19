@@ -1199,7 +1199,7 @@ mission "Avgi: Araio Wrangling 3"
 
 
 
-
+Optional mission to donate repulsors and stuff to Araio
 
 
 
@@ -1461,7 +1461,7 @@ Talk to Parliament. Darius explains his experiences and assessment of the Aberra
 They trust you because of completing the main campaign, but ask you to come back with an Avgi so they can negotiate in person. Polite but skeptical.
 
 
-mission "Avgi: Ask for Help: Humanity 3"
+mission "Avgi: Ask for Help: Humanity 3"spot
 	landing
 	name "Petitioning Parliament"
 	description ""
@@ -2518,6 +2518,14 @@ mission "Avgi: Vitreamphora Abduction 3"
 
 Test prototype UV excimer laser (it sucks)
 
+
+
+
+You would expect hunting the Aberrant to be like killing an animal
+
+But sometimes they appear to somehow coordinate with each other
+
+Economics of missile use against them
 
 
 mission "Avgi: Pil Foward Base 1"
