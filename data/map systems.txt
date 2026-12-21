@@ -2089,7 +2089,7 @@ system Acamar
 		period 3183.91
 
 system Acapella
-	pos -671.715 1290.49
+	pos -675.098 1269.07
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
@@ -6302,7 +6302,7 @@ system Antevorta
 			period 46.8468
 
 system Anthem
-	pos -788.599 1137.83
+	pos -792.169 1131.07
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
@@ -6558,7 +6558,7 @@ system Apeiron
 system Araia
 	hidden
 	shrouded
-	pos -501.46 1031.69
+	pos -420.46 991.694
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -6566,6 +6566,7 @@ system Araia
 	belt 1692
 	"jump range" 50
 	haze _menu/haze-tear
+	link Nocturne
 	asteroids "small rock" 1 1.548
 	asteroids "large rock" 1 1.525
 	asteroids "small metal" 17 2.195
@@ -7379,7 +7380,7 @@ system Auhru
 		period 1520.57
 
 system Avasaa-Novaa
-	pos -70.1198 952.159
+	pos -0.0873184 938.289
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 500
@@ -7640,7 +7641,7 @@ system Aya'k'k
 		period 2983.58
 
 system Ballad
-	pos -725.683 1080.11
+	pos -713.632 1088.2
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1350
@@ -9084,7 +9085,7 @@ system Caeculus
 			period 23.2775
 
 system Caesura
-	pos -801 916
+	pos -794.644 917.271
 	government Uninhabited
 	attributes "black hole" "notable star" "twilight"
 	arrival 900
@@ -9149,7 +9150,7 @@ system Canopus
 		period 2315.96
 
 system Cantata
-	pos -740.393 1223.83
+	pos -746.03 1211.43
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -9347,7 +9348,7 @@ system Caph
 system Capriccio
 	hidden
 	shrouded
-	pos -382.248 1181.6
+	pos -361.953 1187.24
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 1250
@@ -9910,7 +9911,7 @@ system Chirr'ay'akai
 			period 13.6328
 
 system Chorale
-	pos -808.881 1035.99
+	pos -828.976 1040.83
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -10558,7 +10559,7 @@ system Companion
 			period 13.4397
 
 system Concerto
-	pos -790.127 1311.87
+	pos -775.469 1298.34
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "notable star" "outer limits"
 	arrival 3650
@@ -12498,7 +12499,7 @@ system "Delta Velorum"
 system Demilude
 	hidden
 	shrouded
-	pos -227.861 1176.35
+	pos -226.861 1174.35
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "tangled shroud"
 	arrival 500
@@ -14759,7 +14760,7 @@ system Enif
 system Ensemble
 	hidden
 	shrouded
-	pos -559.356 1189.65
+	pos -511.567 1169.12
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "notable star" "tangled shroud"
 	arrival 4250
@@ -15444,7 +15445,7 @@ system Esix
 		period 1163.59
 
 system "Eta Carinae"
-	pos -272.743 1092.52
+	pos -267.743 1094.52
 	government Uninhabited
 	attributes "predecessor" "tangled shroud" "ts border"
 	arrival 5000
@@ -19214,7 +19215,7 @@ system Han
 system Harmony
 	hidden
 	shrouded
-	pos -623.231 1126.37
+	pos -571.316 1099.03
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -20321,7 +20322,7 @@ system Huud
 
 system Hymn
 	shrouded
-	pos -668.829 1047.28
+	pos -659.424 1041.65
 	government Uninhabited
 	attributes "bright star" "notable star" "tangled shroud"
 	arrival 3400
@@ -20918,7 +20919,7 @@ system "Imo Dep"
 system Impromptu
 	hidden
 	shrouded
-	pos -419.908 1103.75
+	pos -418.424 1101.18
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 980
@@ -22617,7 +22618,7 @@ system Kashikt
 			period 13.0737
 
 system Kasi-Vasa-Novaa
-	pos -89.7273 1040.58
+	pos -104.392 1006.16
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 500
@@ -22641,7 +22642,7 @@ system Kasi-Vasa-Novaa
 		period -8000
 
 system Kasii-Cavaasa
-	pos 15.2138 898.844
+	pos -109.669 893.491
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 5000
@@ -22663,7 +22664,7 @@ system Kasii-Cavaasa
 		period 3000
 
 system Kasii-Sola
-	pos 28 1133.98
+	pos 81.3924 1137.79
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 500
@@ -22931,7 +22932,7 @@ system Kella-Uoasa
 		period 10000
 
 system Khasola-Ryuit
-	pos -14.87 831.59
+	pos 10.13 815.59
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 5000
@@ -23310,7 +23311,7 @@ system "Kifrana Terberah"
 		period 3488.63
 
 system Kiiraj-Luue
-	pos -168.476 1070.54
+	pos -160.096 1083.08
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 2560
@@ -24650,7 +24651,7 @@ system "Last Word"
 		period 5525.77
 
 system Leitmotif
-	pos -840.189 1447.9
+	pos -819.894 1436.63
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 1250
@@ -24830,7 +24831,7 @@ system Levana
 system Lied
 	hidden
 	shrouded
-	pos -355.008 1157
+	pos -350.618 1154.06
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -25639,7 +25640,7 @@ system MS-219
 			period 80
 
 system Madrigal
-	pos -866.37 1001.15
+	pos -912.829 985.811
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -26120,7 +26121,7 @@ system Matar
 			period 23.3043
 
 system Mavra-Ijsola
-	pos -110.17 877.66
+	pos -107.17 815.66
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 3000
@@ -26806,7 +26807,7 @@ system Mellow
 system Melody
 	hidden
 	shrouded
-	pos -335.625 1009.18
+	pos -354.694 1029.52
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -26814,7 +26815,6 @@ system Melody
 	belt 1989
 	"jump range" 50
 	haze _menu/haze-tear
-	link Nocturne
 	asteroids "small rock" 1 1.61
 	asteroids "large rock" 6 2.383
 	asteroids "small metal" 6 2.19
@@ -27625,7 +27625,7 @@ system Mintaka
 system Minuet
 	hidden
 	shrouded
-	pos -591.072 1101.78
+	pos -607.445 1115.18
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -28316,7 +28316,7 @@ system Mote
 system Motet
 	hidden
 	shrouded
-	pos -452.33 1250.07
+	pos -423.379 1236.83
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -28385,7 +28385,7 @@ system Motet
 system Motif
 	hidden
 	shrouded
-	pos -714.133 1445.92
+	pos -680.249 1375.49
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -29142,7 +29142,7 @@ system Nocte
 system Nocturne
 	hidden
 	shrouded
-	pos -355.533 967.045
+	pos -376.533 958.045
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -29150,7 +29150,7 @@ system Nocturne
 	belt 1448
 	"jump range" 60
 	haze _menu/haze-tear
-	link Melody
+	link Araia
 	asteroids "small rock" 3 3.139
 	asteroids "small metal" 3 2.713
 	fleet "Small Avgi Merchants" 7200
@@ -29847,7 +29847,7 @@ system Oosuoro
 		period 13480.5
 
 system Opera
-	pos -904.673 1117.7
+	pos -904.338 1115.59
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1400
@@ -29907,7 +29907,7 @@ system Opera
 system Oratorio
 	hidden
 	shrouded
-	pos -103.183 1158.71
+	pos -126.049 1188.83
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -30213,7 +30213,7 @@ system Ossipago
 system Ostinato
 	hidden
 	shrouded
-	pos -253.785 916.974
+	pos -258.344 946.128
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -30265,7 +30265,7 @@ system Ostinato
 			period 159.032
 
 system Oublaa-Khora
-	pos 51 1162
+	pos 31.9313 1163.27
 	government Uninhabited
 	attributes "predecessor"
 	arrival 2160
@@ -32228,7 +32228,7 @@ system "Porta Terra"
 
 system Postlude
 	shrouded
-	pos -708.338 1596.66
+	pos -759.076 1582
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -32387,7 +32387,7 @@ system Prakacha'a
 system Prelude
 	hidden
 	shrouded
-	pos -457.33 1001.21
+	pos -502.33 1029.21
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "giant star" "notable star" "tangled shroud"
 	arrival 2300
@@ -34047,7 +34047,7 @@ system Remembrance
 			period 13.2191
 
 system Rhapsody
-	pos -775.814 1349.23
+	pos -775.579 1340.86
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
@@ -35953,7 +35953,7 @@ system "Sera Natta"
 		period 985.582
 
 system Serenade
-	pos -845.094 1211.69
+	pos -836.074 1210.57
 	government Uninhabited
 	attributes "outer limits"
 	arrival 2160
@@ -37499,7 +37499,7 @@ system Solifar
 		period 2104.34
 
 system Sonata
-	pos -750.483 969.039
+	pos -774.706 1003.62
 	government Uninhabited
 	attributes "outer limits"
 	arrival 980
@@ -38390,7 +38390,7 @@ system Supra
 			period 384.135
 
 system Symphony
-	pos -702.567 1188.78
+	pos -683.355 1185.83
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
@@ -39391,7 +39391,7 @@ system Tide
 system Toccata
 	hidden
 	shrouded
-	pos -529.833 1123.96
+	pos -594.591 1203.43
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -40652,7 +40652,7 @@ system Uuoru-Kella
 			offset 32
 
 system Uuoru-Sossa
-	pos -224.093 1022.14
+	pos -233.527 1048.61
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 2700
@@ -41078,7 +41078,7 @@ system Vanguwo
 		period 3940.43
 
 system Vasa-Oorua
-	pos 74.1397 1036.71
+	pos 59.1397 1033.71
 	government Uninhabited
 	attributes "predecessor" "tangled shroud"
 	arrival 1705
