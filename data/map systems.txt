@@ -402,7 +402,7 @@ system "11 Spring Below"
 	object "Third Umber"
 		sprite planet/rock4
 		distance 1145.97
-		period 512.990
+		period 512.99
 		object
 			sprite planet/oberon-b
 			distance 145
@@ -568,7 +568,7 @@ system "14 Pole"
 	object
 		sprite planet/lava4
 		distance 420.45
-		period 137.940
+		period 137.94
 	object "Remote Blue"
 		sprite planet/earth
 		distance 658.54
@@ -1081,7 +1081,7 @@ system "4 Axis"
 	object "Midnight Diamond"
 		sprite planet/gas1
 		distance 1864.98
-		period 1562.70
+		period 1562.7
 		object
 			sprite planet/rock0-b
 			distance 221
@@ -1142,7 +1142,7 @@ system "4 Spring Rising"
 	object
 		sprite planet/gas9-b
 		distance 1359.69
-		period 1121.10
+		period 1121.1
 	object
 		sprite planet/gas2
 		distance 2599.94
@@ -1438,11 +1438,11 @@ system "5 Spring Below"
 	object
 		sprite planet/desert10
 		distance 1349.01
-		period 411.470
+		period 411.47
 	object
 		sprite planet/gas10-b
 		distance 2098.65
-		period 798.410
+		period 798.41
 		object
 			sprite planet/miranda-b
 			distance 208
@@ -1501,7 +1501,7 @@ system "5 Summer Above"
 	object "Nearby Jade"
 		sprite planet/forest2
 		distance 410.9
-		period 161.610
+		period 161.61
 	object
 		sprite planet/titan-b
 		distance 664.19
@@ -1521,7 +1521,7 @@ system "5 Summer Above"
 	object
 		sprite planet/gas3-b
 		distance 2585.48
-		period 2550.80
+		period 2550.8
 
 system "5 Winter Above"
 	pos -1216.63 208.214
@@ -1779,7 +1779,7 @@ system "9 Spring Above"
 	object
 		sprite planet/ice1-b
 		distance 234.461
-		period 44.3170
+		period 44.317
 	object
 		sprite planet/rock5
 		distance 450.461
@@ -1787,7 +1787,7 @@ system "9 Spring Above"
 	object
 		sprite planet/lava6
 		distance 688.711
-		period 223.110
+		period 223.11
 	object "Turquoise Four"
 		sprite planet/water1
 		distance 925.521
@@ -1813,9 +1813,10 @@ system "9 Spring Above"
 system Aaura-Kaska
 	pos -86 1298
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 1313.28
 	habitable 1313.28
+	haze _menu/haze-67
 	link Myruet-Kvelq
 	link Pelaa-Muora
 	link Stiidej-Nnesa
@@ -1843,7 +1844,6 @@ system Aaura-Kaska
 	fleet "Large New Houses" 7000
 	fleet "Old Houses Surveillance" 6000
 	fleet "New Houses Surveillance" 6000
-	haze _menu/haze-67
 	object
 		sprite star/g0
 		distance 21.316
@@ -2074,7 +2074,7 @@ system Acamar
 	object
 		sprite planet/rock9-b
 		distance 798.37
-		period 274.570
+		period 274.57
 		object
 			sprite planet/dust7
 			distance 149
@@ -2089,7 +2089,7 @@ system Acamar
 		period 3183.91
 
 system Acapella
-	pos -348 1254
+	pos -671.715 1290.49
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
@@ -2099,7 +2099,6 @@ system Acapella
 	haze _menu/haze-none
 	link Cantata
 	link Concerto
-	link Rhapsody
 	asteroids "small rock" 6 1.96
 	asteroids "medium rock" 2 1.346
 	asteroids "large rock" 1 1.861
@@ -2258,7 +2257,7 @@ system Acnanjo
 	object
 		sprite planet/gas16
 		distance 3314.9
-		period 1199.60
+		period 1199.6
 
 system Acrux
 	pos -808 192
@@ -2311,11 +2310,11 @@ system Acrux
 	object Starcross
 		sprite planet/cloud2
 		distance 540.407
-		period 207.760
+		period 207.76
 	object
 		sprite planet/luna
 		distance 1010.57
-		period 531.290
+		period 531.29
 	object
 		sprite planet/rock13
 		distance 1587.57
@@ -2403,7 +2402,7 @@ system Actannka
 	object
 		sprite planet/gas2
 		distance 4081.2
-		period 1843.60
+		period 1843.6
 	object
 		sprite planet/gas14-b
 		distance 6755
@@ -2461,7 +2460,7 @@ system Adhara
 	object
 		sprite planet/desert6-b
 		distance 279.714
-		period 71.7590
+		period 71.759
 	object Muspel
 		sprite planet/mars
 		distance 638.124
@@ -2477,7 +2476,7 @@ system Adhara
 	object
 		sprite planet/dust1
 		distance 1498.37
-		period 889.680
+		period 889.68
 	object
 		sprite planet/oberon
 		distance 2411.01
@@ -2746,7 +2745,7 @@ system "Ae Il G-66"
 	object
 		sprite planet/lava7
 		distance 493.915
-		period 45.4080
+		period 45.408
 	object
 		sprite planet/titan-b
 		distance 733.393
@@ -2833,7 +2832,7 @@ system "Ae Il I-99"
 	object
 		sprite planet/lava0-b
 		distance 982
-		period 264.850
+		period 264.85
 	object
 		sprite planet/gas6
 		distance 2471
@@ -2898,7 +2897,7 @@ system "Ae Il M-77"
 	object Aetuah
 		sprite planet/gas3-hot
 		distance 15948.3
-		period 6174.30
+		period 6174.3
 		object
 			sprite planet/ice7-b
 			distance 168
@@ -2985,7 +2984,7 @@ system Aescolanus
 	object
 		sprite planet/dust3-b
 		distance 308.68
-		period 143.040
+		period 143.04
 	object
 		sprite planet/gas8
 		distance 636.84
@@ -3032,7 +3031,7 @@ system Aierena
 	object
 		sprite planet/oberon-b
 		distance 1820
-		period 567.030
+		period 567.03
 
 system "Aik Kamgatake"
 	pos 487.63 -365.37
@@ -3085,9 +3084,9 @@ system Aileron
 	pos -581 768
 	government Uninhabited
 	attributes "twilight"
+	arrival 1675
 	ramscoop
 		multiplier 1.5
-	arrival 1675
 	habitable 1675
 	belt 1094 6
 	belt 1907 7
@@ -3115,7 +3114,7 @@ system Aileron
 	object
 		sprite planet/rock4-b
 		distance 2140.07
-		period 967.600
+		period 967.6
 		object
 			sprite planet/miranda
 			distance 182
@@ -3130,7 +3129,7 @@ system Aileron
 		period 4188.75
 	object
 		sprite planet/gas17-b
-		distance 8804.40
+		distance 8804.4
 		period 8074.25
 		object
 			sprite planet/rhea-b
@@ -3176,7 +3175,7 @@ system Aki'il
 	object
 		sprite planet/rock18
 		distance 252.757
-		period 41.4330
+		period 41.433
 	object
 		sprite planet/desert7
 		distance 600.757
@@ -3188,7 +3187,7 @@ system Aki'il
 	object
 		sprite planet/rock7
 		distance 1209.76
-		period 433.850
+		period 433.85
 	object
 		sprite planet/neptune
 		distance 2740.76
@@ -3753,108 +3752,108 @@ system Aleit
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 20
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 40
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 60
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 80
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 100
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 120
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 140
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 160
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 240
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 260
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 280
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 300
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 320
 	object "Giaru Gegno"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 340
 
 system Algenib
@@ -3885,7 +3884,7 @@ system Algenib
 	object "Buccaneer Bay"
 		sprite planet/ocean6
 		distance 323.354
-		period 105.070
+		period 105.07
 		object
 			sprite planet/dust7-b
 			distance 147
@@ -3897,11 +3896,11 @@ system Algenib
 	object
 		sprite planet/callisto-b
 		distance 943.404
-		period 523.610
+		period 523.61
 	object
 		sprite planet/gas14
 		distance 2163.64
-		period 1818.60
+		period 1818.6
 		object
 			sprite planet/rock0
 			distance 237
@@ -3976,7 +3975,7 @@ system Algieba
 	object
 		sprite planet/gas4
 		distance 3147.93
-		period 1354.60
+		period 1354.6
 		object
 			sprite planet/rock7
 			distance 225
@@ -4459,7 +4458,7 @@ system Almach
 	object
 		sprite planet/desert8
 		distance 197.61
-		period 57.7660
+		period 57.766
 	object "Deadman's Cove"
 		sprite planet/ocean9
 		distance 639.82
@@ -4471,7 +4470,7 @@ system Almach
 	object
 		sprite planet/jupiter
 		distance 1628.43
-		period 1366.50
+		period 1366.5
 		object
 			sprite planet/luna-b
 			distance 253
@@ -4800,7 +4799,7 @@ system Alniyat
 	object
 		sprite planet/cloud0-b
 		distance 363.078
-		period 116.940
+		period 116.94
 		object Twinstar
 			sprite planet/rock3
 			distance 142
@@ -5080,7 +5079,7 @@ system Alphard
 	object
 		sprite planet/dust3
 		distance 1445.56
-		period 658.380
+		period 658.38
 	object
 		sprite planet/tethys
 		distance 2496.56
@@ -5246,7 +5245,7 @@ system Alpherg
 	object
 		sprite planet/cloud8-b
 		distance 1817.57
-		period 463.340
+		period 463.34
 	object Jakobsen
 		sprite planet/ocean3-b
 		distance 3164.1
@@ -5614,7 +5613,7 @@ system Anax
 	object Melatos
 		sprite planet/rock18
 		distance 1615.02
-		period 553.500
+		period 553.5
 		object
 			sprite planet/debris0
 				scale 0.25
@@ -5914,7 +5913,7 @@ system Anax
 	object
 		sprite planet/gas1-b
 		distance 15027.4
-		period 15710.0
+		period 15710
 		object
 			sprite planet/ice12
 				scale 0.5
@@ -6202,7 +6201,7 @@ system Antares
 	object
 		sprite planet/ice5-b
 		distance 195.59
-		period 51.5790
+		period 51.579
 	object Bloodsea
 		sprite planet/cloud7
 		distance 440.84
@@ -6272,11 +6271,11 @@ system Antevorta
 	object
 		sprite planet/io
 		distance 152.41
-		period 13.7410
+		period 13.741
 	object
 		sprite planet/lava7-b
 		distance 449.3
-		period 69.5510
+		period 69.551
 	object
 		sprite planet/desert8
 		distance 622.34
@@ -6303,7 +6302,7 @@ system Antevorta
 			period 46.8468
 
 system Anthem
-	pos -593 1234
+	pos -788.599 1137.83
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
@@ -6312,6 +6311,8 @@ system Anthem
 	haze _menu/haze-67
 	link Ballad
 	link Cantata
+	link Chorale
+	link Opera
 	link Serenade
 	asteroids "medium rock" 17 2.387
 	asteroids "large rock" 1 2.114
@@ -6346,7 +6347,7 @@ system Anthem
 	object
 		sprite planet/gas5-b
 		distance 650
-		period 321.540
+		period 321.54
 		object "Outpost Pilos"
 			sprite planet/station-platform-a2
 				scale 0.5
@@ -6374,6 +6375,57 @@ system Anthem
 		sprite planet/gas2-b
 		distance 4964
 		period 6785.98
+
+system Antiphon
+	hidden
+	shrouded
+	pos -544.296 1322.27
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 2160
+	habitable 2160
+	belt 1811
+	"jump range" 50
+	haze _menu/haze-none
+	link Fantasia
+	link Interlude
+	link Overture
+	asteroids "large metal" 1 3.325
+	fleet "Small Avgi Merchants" 42000
+	fleet "Large Avgi Merchants" 60000
+	fleet "Small Dissonance Merchants" 36000
+	fleet "Large Dissonance Merchants" 42000
+	fleet "Dissonance Miners" 9000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 9000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 48000
+	fleet "Small Aberrant" 24000
+	fleet "Large Aberrant" 36000
+	object
+		sprite star/g0-old
+		period 10
+	object
+		sprite planet/rock3
+		distance 319
+		period 49.0364
+	object
+		sprite planet/gas14-b
+		distance 1813.59
+		period 664.726
+		object Aspar
+			sprite planet/forest11
+				scale 0.5
+			distance 260
+			period 74
+	object
+		sprite planet/gas13-b
+		distance 4824.84
+		period 2884.41
+		object
+			sprite planet/rock14
+			distance 311
+			period 143.535
 
 system Ap'arak
 	pos -164.62 -781.858
@@ -6435,9 +6487,9 @@ system Apeiron
 	pos -420 869
 	government Uninhabited
 	attributes "twilight"
+	arrival 2750
 	ramscoop
 		multiplier 1.2
-	arrival 2750
 	habitable 2750
 	belt 1990 7
 	belt 2362 9
@@ -6473,7 +6525,7 @@ system Apeiron
 	object
 		sprite planet/mercury
 		distance 666
-		period 131.100
+		period 131.1
 	object
 		sprite planet/gas8-b
 		distance 1595
@@ -6489,7 +6541,7 @@ system Apeiron
 	object
 		sprite planet/saturn
 		distance 2760
-		period 1106.00
+		period 1106
 		object
 			sprite planet/lava0
 			distance 284
@@ -6503,64 +6555,79 @@ system Apeiron
 		distance 3511
 		period 1586.86
 
-system Ar-40
+system Araia
 	hidden
 	shrouded
-	pos -723 1117
+	pos -501.46 1031.69
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
-	habitable 230
-	belt 1023
+	habitable 135
+	belt 1692
 	"jump range" 50
 	haze _menu/haze-tear
-	asteroids "medium rock" 1 1.608
-	asteroids "large rock" 2 1.464
-	asteroids "small metal" 1 1.344
-	asteroids "medium metal" 7 1.416
-	asteroids "large metal" 3 2.28
-	minables silver 3 2.759
-	fleet "Small Avgi Merchants" 24000
-	fleet "Large Avgi Merchants" 42000
-	fleet "Avgi Miners" 14400
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 18000
-	fleet "Avgi Strike Group" 36000
-	fleet "Avgi Twilight Guard Logistics" 12000
-	fleet "Small Aberrant" 9000
-	fleet "Large Aberrant" 12000
-	hazard "Predecessors Base Spatial Decay" 2400
+	asteroids "small rock" 1 1.548
+	asteroids "large rock" 1 1.525
+	asteroids "small metal" 17 2.195
+	asteroids "medium metal" 1 1.317
+	asteroids "large metal" 17 1.779
+	minables iron 7 2.226
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 12000
+	fleet "Large Dissonance Merchants" 18000
+	fleet "Avgi Miners" 12000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 6000
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 24000
 	object
-		sprite star/m3
+		sprite star/m8
 		period 10
-	object
-		sprite planet/ice1
-		distance 502
-		period 296.654
+	object Viso
+		sprite planet/ocean4-b
+		distance 480
+		period 362.038
 		object
-			sprite planet/rock14-b
-			distance 216
-			period 83.08
+			sprite planet/oberon-b
+			distance 159
+			period 123.478
 	object
-		sprite planet/rock20
-		distance 1053
-		period 901.236
-	object
-		sprite planet/gas1
-		distance 3416
-		period 5265.90
+		sprite planet/gas9
+		distance 2346
+		period 3911.87
 		object
-			sprite planet/ice0-b
-			distance 465
-			period 379.036
-	object
-		sprite planet/gas14-b
-		distance 5220
-		period 9947.22
+			sprite planet/dust5-b
+			distance 235
+			period 94.28
 		object
-			sprite planet/ice8
-			distance 241
-			period 141.425
+			sprite planet/rock17-b
+			distance 400
+			period 492.702
+		object
+			sprite planet/dust3
+			distance 550
+			period 487.579
+	object
+		sprite planet/gas9-b
+		distance 5439.39
+		period 13810.8
+		object
+			sprite planet/desert4
+			distance 289.97
+			period 414.472
+	object
+		sprite planet/gas15-b
+		distance 19443
+		period 93333.6
+		object
+			sprite planet/lava0
+			distance 242
+			period 98.524
 
 system Arche
 	pos -315 924
@@ -6632,7 +6699,7 @@ system Arche
 	object
 		sprite planet/gas6
 		distance 5899.3
-		period 1161.00
+		period 1161
 		object
 			sprite planet/dust7
 			distance 388
@@ -6714,7 +6781,7 @@ system Arcturus
 	object
 		sprite planet/oberon-b
 		distance 3311.92
-		period 3963.50
+		period 3963.5
 
 system Arculus
 	pos 308.87 393.242
@@ -6828,7 +6895,7 @@ system Arneb
 	object
 		sprite planet/venus
 		distance 206
-		period 28.5580
+		period 28.558
 	object
 		sprite planet/cloud6-b
 		distance 546.25
@@ -6849,7 +6916,7 @@ system Arneb
 system As-75
 	hidden
 	shrouded
-	pos -880 1652
+	pos -1001.83 1735.13
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -6877,7 +6944,7 @@ system As-75
 	object
 		sprite planet/gas7-hot
 		distance 1068
-		period 1396.10
+		period 1396.1
 	object
 		sprite planet/gas10-b
 		distance 6172
@@ -7006,7 +7073,7 @@ system Asikafarnut
 	object
 		sprite planet/desert2
 		distance 884.13
-		period 587.840
+		period 587.84
 	object "Deka Dathnak"
 		sprite planet/gas7-b
 		distance 2686.82
@@ -7072,7 +7139,7 @@ system Asio
 	object
 		sprite planet/browndwarf-y
 		distance 3413
-		period 4458.50
+		period 4458.5
 
 system Aspidiske
 	pos -690 -282
@@ -7110,7 +7177,7 @@ system Aspidiske
 	object Passaritus
 		sprite planet/gas8
 		distance 1504.4
-		period 214.410
+		period 214.41
 		object
 			sprite planet/rock14
 			distance 234
@@ -7130,7 +7197,7 @@ system Aspidiske
 	object
 		sprite planet/rhea-b
 		distance 2771.8
-		period 536.220
+		period 536.22
 
 system Atik
 	pos -66 -52
@@ -7312,15 +7379,15 @@ system Auhru
 		period 1520.57
 
 system Avasaa-Novaa
-	pos 49 927.52
-	"jump range" 50
+	pos -70.1198 952.159
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 500
 	habitable 320
+	"jump range" 50
+	haze _menu/haze-tear
 	hazard "Predecessors Base Spatial Decay" 400
 	hazard "Predecessors Spatial Rift Weak" 10000
-	haze _menu/haze-tear
 	object
 		sprite star/m0
 	object
@@ -7451,7 +7518,7 @@ system "Avo Chigo"
 	object
 		sprite planet/cloud8
 		distance 2932.03
-		period 848.630
+		period 848.63
 	object
 		sprite planet/gas11
 		distance 4710.9
@@ -7546,7 +7613,7 @@ system Aya'k'k
 	object "Varu K'prai"
 		sprite planet/ice4
 		distance 334.24
-		period 110.420
+		period 110.42
 		object
 			sprite planet/callisto
 			distance 168
@@ -7572,46 +7639,8 @@ system Aya'k'k
 		distance 3009.66
 		period 2983.58
 
-system B-11
-	hidden
-	shrouded
-	pos -102 1102
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1448
-	"jump range" 60
-	haze _menu/haze-tear
-	asteroids "small rock" 3 3.139
-	asteroids "small metal" 3 2.713
-	fleet "Small Avgi Merchants" 7200
-	fleet "Large Avgi Merchants" 12000
-	fleet "Small Dissonance Merchants" 4200
-	fleet "Large Dissonance Merchants" 8400
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 4200
-	fleet "Avgi Strike Group" 18000
-	fleet "Avgi Twilight Guard Logistics" 9000
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 9000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 15000
-	hazard "Predecessors Spatial Rift Intense" 42000
-	object
-		sprite planet/browndwarf-t-rogue
-	object
-		sprite planet/europa-b
-		distance 911
-		period 1099.86
-	object
-		sprite planet/gas8-b
-		distance 3246
-		period 7397.46
-
 system Ballad
-	pos -569 1191
+	pos -725.683 1080.11
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1350
@@ -7669,66 +7698,7 @@ system Ballad
 	object
 		sprite planet/browndwarf-t
 		distance 10519
-		period 11745.0
-
-system Be-9
-	shrouded
-	pos -239 885
-	government Uninhabited
-	attributes "bright star" "notable star" "tangled shroud"
-	arrival 3400
-	habitable 3400
-	belt 1490
-	"jump range" 50
-	haze _menu/haze-tear
-	link H-1
-	asteroids "medium rock" 4 5.116
-	asteroids "large rock" 3 4.953
-	minables platinum 18 11.355
-	minables gold 9 9.566
-	fleet "Small Avgi Merchants" 7200
-	fleet "Large Avgi Merchants" 12000
-	fleet "Avgi Miners" 6000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 4200
-	fleet "Avgi Strike Group" 18000
-	fleet "Avgi Twilight Guard Logistics" 9000
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 9000
-	hazard "Predecessors Base Spatial Decay" 600
-	hazard "Predecessors Spatial Rift Weak" 12000
-	hazard "Predecessors Spatial Rift Intense" 24000
-	object
-		sprite star/a3
-		period 10
-	object
-		sprite planet/rock1-b
-		distance 569.042
-		period 93.1187
-	object
-		sprite planet/rock0-b
-		distance 2496
-		period 855.435
-	object
-		sprite planet/neptune-b
-		distance 3767
-		period 1586.03
-		object
-			sprite planet/oberon-b
-			distance 207
-			period 183.421
-		object
-			sprite planet/rock3
-			distance 337
-			period 233.854
-	object
-		sprite planet/gas4-b
-		distance 6017
-		period 3201.77
-		object
-			sprite planet/dust3-b
-			distance 244
-			period 144.074
+		period 11745
 
 system Beginning
 	pos -912.587 694.051
@@ -7791,7 +7761,7 @@ system Beginning
 	object
 		sprite planet/gas13-b
 		distance 4101.67
-		period 5096.90
+		period 5096.9
 		object
 			sprite planet/dust1
 			distance 256
@@ -7909,7 +7879,7 @@ system Bellatrix
 	object
 		sprite planet/ganymede-b
 		distance 1468.75
-		period 863.430
+		period 863.43
 	object
 		sprite planet/gas5-b
 		distance 2687.64
@@ -8024,7 +7994,7 @@ system Belug
 	object
 		sprite planet/rock11
 		distance 425.62
-		period 158.670
+		period 158.67
 	object "Belug's Plunge"
 		sprite planet/ice4
 		distance 807.26
@@ -8184,7 +8154,7 @@ system "Beta Lupi"
 	object
 		sprite planet/rock12
 		distance 1053.57
-		period 547.160
+		period 547.16
 	object
 		sprite planet/rock17
 		distance 1976.61
@@ -8304,7 +8274,7 @@ system Billow
 	object
 		sprite planet/io
 		distance 1439
-		period 1220.60
+		period 1220.6
 	object
 		sprite planet/gas12-b
 		distance 3240
@@ -8369,7 +8339,7 @@ system Bloptab
 	object "Bloptab's Furnace"
 		sprite planet/desert9
 		distance 367.22
-		period 85.6520
+		period 85.652
 	object "Delve of Bloptab"
 		sprite planet/desert2
 		distance 777.219
@@ -8434,7 +8404,7 @@ system Blubipad
 	object
 		sprite planet/cloud8-b
 		distance 356.68
-		period 81.9910
+		period 81.991
 	object "Blubipad's Workshop"
 		sprite planet/forest3
 		distance 1004.12
@@ -8574,7 +8544,7 @@ system Boral
 	object
 		sprite planet/rock7-b
 		distance 1160.2
-		period 1042.30
+		period 1042.3
 	object
 		sprite planet/gas3
 		distance 2420.16
@@ -8595,7 +8565,6 @@ system Boral
 system "Bore Fah"
 	pos 71.7761 -592.536
 	government Hai
-	raid "Unfettered Hai Space Raid" 20
 	arrival 625
 	habitable 625
 	belt 1823
@@ -8632,13 +8601,14 @@ system "Bore Fah"
 	fleet "Large Human Merchants (Hai)" 18000
 	fleet "Hai Surveillance" 5000
 	fleet "Hai Miners" 15000
+	raid "Unfettered Hai Space Raid" 20
 	object
 		sprite star/g5
 		period 10
 	object
 		sprite planet/ice3
 		distance 347.69
-		period 103.730
+		period 103.73
 		object
 			sprite planet/callisto-b
 			distance 150
@@ -8699,7 +8669,7 @@ system "Bosuno Le"
 	object
 		sprite planet/lava7
 		distance 1024.59
-		period 224.980
+		period 224.98
 	object
 		sprite planet/ganymede-b
 		distance 1712.9
@@ -8720,7 +8690,6 @@ system "Bosuno Le"
 system "Bote Asu"
 	pos 8.87418 -572.768
 	government Hai
-	raid "Unfettered Hai Space Raid" 20
 	arrival 3180
 	habitable 3180
 	belt 1753
@@ -8757,6 +8726,7 @@ system "Bote Asu"
 	fleet "Small Human Merchants (Hai)" 8000
 	fleet "Large Human Merchants (Hai)" 12000
 	fleet "Hai Surveillance" 3000
+	raid "Unfettered Hai Space Raid" 20
 	object
 		sprite star/f3
 		distance 35.1869
@@ -8806,7 +8776,7 @@ system "Bote Asu"
 	object
 		sprite planet/gas12-b
 		distance 4879.32
-		period 2417.60
+		period 2417.6
 		object
 			sprite planet/rhea-b
 			distance 293
@@ -8819,67 +8789,6 @@ system "Bote Asu"
 			sprite planet/rock14
 			distance 601
 			period 38.6987
-
-system Br-80
-	hidden
-	shrouded
-	pos -669 997
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1989
-	"jump range" 50
-	haze _menu/haze-tear
-	link Ca-40
-	asteroids "small rock" 1 1.61
-	asteroids "large rock" 6 2.383
-	asteroids "small metal" 6 2.19
-	asteroids "large metal" 2 2.93
-	minables gold 4 5.315
-	fleet "Small Avgi Merchants" 36000
-	fleet "Large Avgi Merchants" 42000
-	fleet "Avgi Miners" 9000
-	fleet "Small Dissonance Merchants" 36000
-	fleet "Large Dissonance Merchants" 42000
-	fleet "Dissonance Miners" 9000
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 9000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 48000
-	fleet "Small Aberrant" 12000
-	fleet "Large Aberrant" 18000
-	hazard "Predecessors Base Spatial Decay" 2400
-	object
-		sprite planet/browndwarf-y-rogue
-	object
-		sprite planet/desert1-b
-		distance 648
-		period 659.815
-		object
-			sprite planet/dust3-b
-			distance 181
-			period 92.049
-	object
-		sprite planet/gas14
-		distance 2645.99
-		period 5444.32
-		object
-			sprite planet/tethys
-			distance 250
-			period 243.447
-		object
-			sprite planet/rock14
-			distance 405
-			period 213.305
-		object
-			sprite planet/rock20
-			distance 602
-			period 558.336
-	object
-		sprite planet/gas12
-		distance 5220.07
-		period 15086.0
 
 system "Bright Void"
 	pos -1059.59 605.051
@@ -9097,86 +9006,6 @@ system "Bunri Lemeta"
 			distance 445
 			period 26.5003
 
-system C-12
-	hidden
-	shrouded
-	pos -293 1069
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 950
-	habitable 950
-	belt 1985
-	"jump range" 50
-	haze _menu/haze-tear
-	link Ensemble
-	asteroids "small rock" 5 3.864
-	asteroids "small metal" 4 3.735
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 9000
-	fleet "Large Dissonance Merchants" 12000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 1200
-	hazard "Predecessors Spatial Rift Weak" 24000
-	object
-		sprite star/k5-old
-		period 10
-	object
-		sprite planet/ice8-b
-		distance 1783
-		period 977.068
-
-system Ca-40
-	hidden
-	shrouded
-	pos -712 1046
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1137
-	"jump range" 50
-	haze _menu/haze-tear
-	link Br-80
-	link Kr-84
-	link Interlude
-	asteroids "small rock" 2 4.644
-	asteroids "large rock" 8 3.51
-	asteroids "small metal" 3 3.564
-	asteroids "large metal" 1 3.672
-	minables titanium 2 5.388
-	minables copper 8 4.361
-	fleet "Small Avgi Merchants" 36000
-	fleet "Large Avgi Merchants" 42000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 9000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 48000
-	fleet "Small Aberrant" 12000
-	fleet "Large Aberrant" 18000
-	hazard "Predecessors Base Spatial Decay" 2700
-	object
-		sprite planet/browndwarf-t-rogue
-	object
-		sprite planet/rock14
-		distance 843
-		period 979.042
-	object
-		sprite planet/gas6-b
-		distance 4538
-		period 12228.0
-		object
-			sprite planet/oberon
-			distance 364
-			period 427.707
-
 system Caeculus
 	pos 162.87 343.242
 	government Uninhabited
@@ -9255,7 +9084,7 @@ system Caeculus
 			period 23.2775
 
 system Caesura
-	pos -730 903
+	pos -801 916
 	government Uninhabited
 	attributes "black hole" "notable star" "twilight"
 	arrival 900
@@ -9320,7 +9149,7 @@ system Canopus
 		period 2315.96
 
 system Cantata
-	pos -516 1283
+	pos -740.393 1223.83
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -9496,7 +9325,7 @@ system Caph
 	object Reunion
 		sprite planet/forest2
 		distance 885.61
-		period 398.450
+		period 398.45
 		object
 			sprite planet/mercury-b
 			distance 169
@@ -9514,6 +9343,42 @@ system Caph
 		sprite planet/gas10
 		distance 2434.98
 		period 1816.57
+
+system Capriccio
+	hidden
+	shrouded
+	pos -382.248 1181.6
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 1250
+	habitable 1250
+	belt 1578 5
+	belt 2409 1
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "large metal" 2 4.844
+	fleet "Small Avgi Merchants" 36000
+	fleet "Large Avgi Merchants" 42000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 6000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 42000
+	fleet "Small Aberrant" 12000
+	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 15000
+	hazard "Predecessors Spatial Rift Intense" 30000
+	object
+		sprite star/g5-old
+		period 10
+	object
+		sprite planet/gas3-b
+		distance 8162
+		period 8342.57
+		object
+			sprite planet/rhea-b
+			distance 320
+			period 178.034
 
 system Cardax
 	pos -211 -215
@@ -9566,7 +9431,7 @@ system Cardax
 	object
 		sprite planet/io
 		distance 667.205
-		period 166.950
+		period 166.95
 	object
 		sprite planet/ice8
 		distance 1271.3
@@ -9724,7 +9589,7 @@ system Castor
 	object
 		sprite planet/gas8-b
 		distance 5273.71
-		period 3866.20
+		period 3866.2
 		object
 			sprite planet/lava2-b
 			distance 229
@@ -9794,7 +9659,7 @@ system Cebalrai
 	object
 		sprite planet/desert2
 		distance 1673.13
-		period 1095.00
+		period 1095
 	object
 		sprite planet/tethys-b
 		distance 2206.54
@@ -9900,7 +9765,7 @@ system Chikatip
 	object
 		sprite planet/uranus-b
 		distance 690.755
-		period 352.250
+		period 352.25
 		object "Selefkar Refinery"
 			sprite planet/station3k
 				scale 0.5
@@ -9917,7 +9782,7 @@ system Chikatip
 	object
 		sprite planet/gas14-b
 		distance 3728.22
-		period 4416.90
+		period 4416.9
 
 system Chimitarp
 	pos 150.431 -287.812
@@ -9988,7 +9853,7 @@ system Chimitarp
 	object
 		sprite planet/gas16
 		distance 2391.9
-		period 1546.90
+		period 1546.9
 		object
 			sprite planet/europa
 			distance 192
@@ -10045,15 +9910,15 @@ system Chirr'ay'akai
 			period 13.6328
 
 system Chorale
-	pos -726 1245
+	pos -808.881 1035.99
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
 	habitable 230
 	belt 1970
 	haze _menu/haze-33
+	link Anthem
 	link Madrigal
-	link Serenade
 	link Sonata
 	asteroids "large metal" 1 3.067
 	fleet "Small Avgi Merchants" 7200
@@ -10072,7 +9937,7 @@ system Chorale
 	object
 		sprite planet/gas5-b
 		distance 4758
-		period 8656.30
+		period 8656.3
 		object
 			sprite planet/rhea
 			distance 266
@@ -10184,7 +10049,7 @@ system Chy'chra
 	object
 		sprite planet/lava3-b
 		distance 156.64
-		period 31.3670
+		period 31.367
 	object
 		sprite planet/dust6-b
 		distance 399.89
@@ -10217,9 +10082,10 @@ system Chy'chra
 system Chyyra-Osolaa
 	pos -241 1365
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 2560
 	habitable 2560
+	haze _menu/haze-67
 	link Luue-Saqru
 	link Myiara-Nnesa
 	link Pelaa-Muora
@@ -10243,7 +10109,6 @@ system Chyyra-Osolaa
 	fleet "People's Houses" 8000
 	fleet "People's Houses Raiders" 12000
 	fleet "Aqrabe Home" 1200
-	haze _menu/haze-67
 	object
 		sprite star/f0
 	object
@@ -10396,38 +10261,6 @@ system Citadelle
 			distance 540.643
 			period 269
 
-system Cl-35
-	hidden
-	shrouded
-	pos -823 1543
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1606 5
-	belt 2416 1
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "small rock" 6 1.054
-	asteroids "small metal" 4 1.496
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 9000
-	fleet "Large Dissonance Merchants" 12000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 6000
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite planet/browndwarf-l-rogue
-	object
-		sprite planet/dust4
-		distance 853
-		period 996.514
-
 system Clepsydra
 	pos 264 -874
 	government Uninhabited
@@ -10467,7 +10300,7 @@ system Clepsydra
 	object
 		sprite planet/desert9
 		distance 1728.26
-		period 1049.40
+		period 1049.4
 
 system Clip
 	pos -509 712
@@ -10593,7 +10426,6 @@ system Clip
 			distance 362
 			period 260.354
 
-
 system Coluber
 	pos 149.504 197.389
 	government Uninhabited
@@ -10645,7 +10477,7 @@ system Coluber
 	object
 		sprite planet/desert7
 		distance 439.103
-		period 110.470
+		period 110.47
 	object
 		sprite planet/fog0-b
 		distance 814.743
@@ -10711,7 +10543,7 @@ system Companion
 	object "Far Garden"
 		sprite planet/forest4-b
 		distance 497.8
-		period 215.500
+		period 215.5
 	object
 		sprite planet/desert6-b
 		distance 736.41
@@ -10726,7 +10558,7 @@ system Companion
 			period 13.4397
 
 system Concerto
-	pos -463 1351
+	pos -790.127 1311.87
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "notable star" "outer limits"
 	arrival 3650
@@ -10735,6 +10567,7 @@ system Concerto
 	haze _menu/haze-67
 	link Acapella
 	link Cantata
+	link Rhapsody
 	link Serenade
 	asteroids "small rock" 2 1.735
 	asteroids "medium rock" 7 1.86
@@ -10779,7 +10612,7 @@ system Concerto
 			period 269.323
 	object
 		sprite planet/gas12
-		distance 3599.90
+		distance 3599.9
 		period 1430.04
 		object
 			sprite planet/ganymede
@@ -10808,7 +10641,7 @@ system Concerto
 	object
 		sprite planet/gas2-b
 		distance 7715
-		period 4486.60
+		period 4486.6
 		object
 			sprite planet/dust6
 			distance 400
@@ -10991,28 +10824,28 @@ system Corporeal
 	object
 		sprite planet/miranda
 		distance 338.811
-		period 94.2860
+		period 94.286
 	object
 		sprite planet/lava5
 		distance 812
-		period 349.820
+		period 349.82
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 170
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 190
 	object Anatrefo
 		sprite planet/station0b
 			scale 0.5
 		distance 960
-		period 349.820
+		period 349.82
 		offset 180
 	object
 		sprite planet/gas2
@@ -11107,7 +10940,7 @@ system Cshudlye
 	object
 		sprite planet/forest0-b
 		distance 685
-		period 95.8300
+		period 95.83
 	object
 		sprite planet/gas12-b
 		distance 2008
@@ -11232,7 +11065,7 @@ system Current
 	object
 		sprite planet/gas5
 		distance 1399.64
-		period 592.420
+		period 592.42
 		object
 			sprite planet/tethys
 			distance 251
@@ -11326,7 +11159,7 @@ system Cusp
 		period 372.268
 	object
 		sprite planet/gas10-hot
-		distance 1141.30
+		distance 1141.3
 		period 862.158
 	object
 		sprite planet/gas10
@@ -11404,7 +11237,7 @@ system "Da Ent"
 	object
 		sprite planet/lava4
 		distance 1366.83
-		period 1332.80
+		period 1332.8
 		object Darkrest
 			sprite planet/stationh-ancient1
 				scale 0.4
@@ -11604,7 +11437,7 @@ system Danoa
 	object
 		sprite planet/gas6
 		distance 2069.42
-		period 3240.90
+		period 3240.9
 		object
 			sprite planet/lava1-b
 			distance 293
@@ -11786,7 +11619,7 @@ system Decet
 		sprite star/magnetar
 			scale 0.5
 			"frame rate" 15
-			"rewind"
+			rewind
 		period 1
 
 system "Deep Space 19K12"
@@ -12044,7 +11877,7 @@ system "Deep Space 1Q"
 	object
 		sprite planet/gas15
 		distance 1673.12
-		period 453.110
+		period 453.11
 		object
 			sprite planet/rock14-b
 			distance 231
@@ -12447,7 +12280,7 @@ system Delia
 	object
 		sprite planet/desert9-b
 		distance 748.5
-		period 370.040
+		period 370.04
 	object Faliete
 		sprite planet/gas10-b
 		distance 2258.66
@@ -12665,7 +12498,7 @@ system "Delta Velorum"
 system Demilude
 	hidden
 	shrouded
-	pos -192 1082
+	pos -227.861 1176.35
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "tangled shroud"
 	arrival 500
@@ -12674,6 +12507,7 @@ system Demilude
 	belt 2084 8
 	"jump range" 60
 	haze _menu/haze-tear
+	link Etude
 	asteroids "large rock" 1 2.296
 	asteroids "small metal" 6 1.624
 	asteroids "large metal" 3 2.8
@@ -13078,7 +12912,7 @@ system Dixere
 	object
 		sprite planet/gas8
 		distance 2232.25
-		period 1347.60
+		period 1347.6
 		object
 			sprite planet/luna
 			distance 186
@@ -13137,7 +12971,7 @@ system Dokdobaru
 	object
 		sprite planet/lava3-b
 		distance 812
-		period 349.820
+		period 349.82
 		object "Korati Efreti"
 			sprite planet/station1k
 				scale 0.5
@@ -13148,73 +12982,73 @@ system Dokdobaru
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -30
 	object "Kuwaru Efreti"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -50
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -70
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -90
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 40
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 60
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 80
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 130
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 150
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 
 system Dom'us
@@ -13608,6 +13442,7 @@ system E-4183
 	belt 1542
 	"jump range" 50
 	haze _menu/haze-coal
+	"starfield density" 0.2
 	link M-1188
 	asteroids "large rock" 3 1.32
 	asteroids "small metal" 5 1.076
@@ -13617,7 +13452,6 @@ system E-4183
 	fleet "Iije (Uninterested)" 1500
 	fleet "Iije (Swarming)" 900
 	fleet "Iije (Surveillance)" 900
-	"starfield density" .2
 	object
 		sprite star/a-giant
 		period 10
@@ -13662,6 +13496,7 @@ system E-9182
 	habitable 13720
 	belt 1387
 	haze _menu/haze-none
+	"starfield density" 0.2
 	link O-3184
 	asteroids "large rock" 1 4.29
 	asteroids "small metal" 3 3.09
@@ -13673,7 +13508,6 @@ system E-9182
 	fleet "Iije (Uninterested)" 2100
 	fleet "Iije (Swarming)" 4000
 	fleet "Iije (Surveillance)" 3000
-	"starfield density" .2
 	object
 		sprite star/o0
 		period 10
@@ -13692,7 +13526,7 @@ system E-9182
 	object
 		sprite planet/gas10-hot
 		distance 3132
-		period 598.570
+		period 598.57
 		object
 			sprite planet/ice0
 			distance 225
@@ -14110,7 +13944,7 @@ system Ek'kek'ru
 	object
 		sprite planet/gas7-b
 		distance 2129.85
-		period 2197.90
+		period 2197.9
 
 system Ekuarik
 	pos -1029.63 426.214
@@ -14156,173 +13990,173 @@ system Ekuarik
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 207
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 216
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 225
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 234
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 281
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 298
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 312
 	object
 		sprite planet/lava6-b
 		distance 812
-		period 349.820
+		period 349.82
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 30
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 50
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 75
 	object "Ring of Wisdom"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 95
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 115
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 150
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 170
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object "Ring of Wisdom"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object "Ring of Wisdom"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 240
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 260
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 280
 	object "Ring of Wisdom"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 300
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 320
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 82
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 90
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 99
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 112
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 221
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 239
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 253
 
 system "Elabi Choati"
@@ -14427,7 +14261,7 @@ system Elifennka
 	object
 		sprite planet/gas10-hot
 		distance 9679
-		period 6532.30
+		period 6532.3
 
 system Elnath
 	pos -288 -77
@@ -14485,7 +14319,7 @@ system Elnath
 	object Pilot
 		sprite planet/desert4
 		distance 1926.02
-		period 816.430
+		period 816.43
 	object
 		sprite planet/gas11
 		distance 4745.58
@@ -14548,7 +14382,7 @@ system "Elo Chigo"
 	object
 		sprite planet/gas9
 		distance 2931.78
-		period 1159.30
+		period 1159.3
 	object
 		sprite planet/gas12-b
 		distance 4754.07
@@ -14598,7 +14432,7 @@ system Eltanin
 	object
 		sprite planet/rock4-b
 		distance 641.75
-		period 306.550
+		period 306.55
 		object
 			sprite planet/tethys
 			distance 141
@@ -14610,7 +14444,7 @@ system Eltanin
 	object
 		sprite planet/ice8-b
 		distance 1843.16
-		period 1492.10
+		period 1492.1
 	object
 		sprite planet/rock17
 		distance 2165.97
@@ -14749,7 +14583,7 @@ system Eneremprukt
 	object
 		sprite planet/gas17-b
 		distance 1477.84
-		period 1026.60
+		period 1026.6
 		object
 			sprite planet/io-b
 			distance 240
@@ -14860,72 +14694,72 @@ system Enif
 	object
 		sprite planet/lava5-b
 		distance 812
-		period 349.820
+		period 349.82
 	object Lagrange
 		sprite planet/station0
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -30
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -50
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -70
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -90
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -110
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 40
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 60
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 80
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 100
 
 system Ensemble
 	hidden
 	shrouded
-	pos -403 1106
+	pos -559.356 1189.65
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "notable star" "tangled shroud"
 	arrival 4250
@@ -14933,7 +14767,7 @@ system Ensemble
 	belt 1401
 	"jump range" 50
 	haze _menu/haze-tear
-	link C-12
+	link Harmony
 	asteroids "large metal" 1 6.84
 	trade Clothing 240
 	trade Electronics 810
@@ -15024,7 +14858,7 @@ system Eogho
 	object
 		sprite planet/gas1
 		distance 2676
-		period 661.820
+		period 661.82
 		object
 			sprite planet/rhea-b
 			distance 510
@@ -15080,7 +14914,7 @@ system "Epsilon Leonis"
 	object
 		sprite planet/ice4-b
 		distance 403.211
-		period 85.0500
+		period 85.05
 		object
 			sprite planet/ice8-b
 			distance 133
@@ -15405,7 +15239,7 @@ system "Erba Yle"
 	object
 		sprite planet/uranus
 		distance 4636
-		period 7058.30
+		period 7058.3
 
 system Es'sprak'ai
 	pos -469.044 -733.375
@@ -15587,7 +15421,7 @@ system Esix
 	object
 		sprite planet/dust5-b
 		distance 593.57
-		period 77.2990
+		period 77.299
 	object
 		sprite planet/gas5
 		distance 945.38
@@ -15610,15 +15444,15 @@ system Esix
 		period 1163.59
 
 system "Eta Carinae"
-	pos -194.62 939.99
+	pos -272.743 1092.52
 	government Uninhabited
-	attributes predecessor "tangled shroud" "ts border"
+	attributes "predecessor" "tangled shroud" "ts border"
 	arrival 5000
 	habitable 36800
+	haze _menu/haze-tear
 	asteroids "small rock" 1 4.65
 	asteroids "large rock" 1 4.237
 	asteroids "large metal" 1 2.55
-	haze _menu/haze-tear
 	object
 		sprite star/wr
 			scale 2.0
@@ -15698,6 +15532,41 @@ system Eteron
 		sprite planet/gas17-b
 		distance 2229.85
 		period 3624.98
+
+system Etude
+	hidden
+	shrouded
+	pos -157.193 1218.17
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 950
+	habitable 950
+	belt 1985
+	"jump range" 50
+	haze _menu/haze-tear
+	link Demilude
+	asteroids "small rock" 5 3.864
+	asteroids "small metal" 4 3.735
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 9000
+	fleet "Large Dissonance Merchants" 12000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 1200
+	hazard "Predecessors Spatial Rift Weak" 24000
+	object
+		sprite star/k5-old
+		period 10
+	object
+		sprite planet/ice8-b
+		distance 1783
+		period 977.068
 
 system Evanescence
 	pos -458 826
@@ -15810,7 +15679,7 @@ system Evrae
 	object
 		sprite planet/gas14
 		distance 1948
-		period 607.950
+		period 607.95
 	object
 		sprite planet/ice8-b
 		distance 2640
@@ -15818,7 +15687,7 @@ system Evrae
 	object
 		sprite planet/gas2-b
 		distance 3738
-		period 1616.00
+		period 1616
 		object
 			sprite planet/dust3
 			distance 283.72
@@ -15831,42 +15700,6 @@ system Evrae
 			sprite planet/ice7
 			distance 598
 			period 382
-
-system F-19
-	hidden
-	shrouded
-	pos -395 1160
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 1250
-	habitable 1250
-	belt 1578 5
-	belt 2409 1
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "large metal" 2 4.844
-	fleet "Small Avgi Merchants" 36000
-	fleet "Large Avgi Merchants" 42000
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 6000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 42000
-	fleet "Small Aberrant" 12000
-	fleet "Large Aberrant" 18000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 15000
-	hazard "Predecessors Spatial Rift Intense" 30000
-	object
-		sprite star/g5-old
-		period 10
-	object
-		sprite planet/gas3-b
-		distance 8162
-		period 8342.57
-		object
-			sprite planet/rhea-b
-			distance 320
-			period 178.034
 
 system "Fah Root"
 	pos -264.065 -400.135
@@ -15925,7 +15758,7 @@ system "Fah Root"
 	object
 		sprite planet/europa
 		distance 1148.24
-		period 703.090
+		period 703.09
 	object
 		sprite planet/gas4
 		distance 3187
@@ -15996,7 +15829,7 @@ system "Fah Soom"
 	object
 		sprite planet/lava3
 		distance 951.768
-		period 569.720
+		period 569.72
 		object Firefall
 			sprite planet/stationh-ancient1
 				scale 0.4
@@ -16060,7 +15893,7 @@ system Fala
 	object
 		sprite planet/desert3-b
 		distance 584
-		period 159.670
+		period 159.67
 	object
 		sprite planet/ice1
 		distance 1627.25
@@ -16110,7 +15943,7 @@ system "Fallen Leaf"
 	object
 		sprite planet/lava7-b
 		distance 131.69
-		period 33.7920
+		period 33.792
 	object "Shadowed Valley"
 		sprite planet/ocean1
 		distance 369.65
@@ -16131,6 +15964,42 @@ system "Fallen Leaf"
 			sprite planet/rock7
 			distance 126
 			period 17.7794
+
+system Fantasia
+	hidden
+	shrouded
+	pos -459.048 1345.93
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1487
+	"jump range" 50
+	haze _menu/haze-tear
+	link Antiphon
+	link Refrain
+	asteroids "medium rock" 7 3.937
+	asteroids "large rock" 1 4.043
+	fleet "Small Avgi Merchants" 7200
+	fleet "Large Avgi Merchants" 12000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 4200
+	fleet "Avgi Strike Group" 18000
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 9000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 12000
+	object
+		sprite planet/browndwarf-y-rogue
+	object
+		sprite planet/gas3-b
+		distance 3921.17
+		period 9821.62
+		object
+			sprite planet/oberon
+			distance 317
+			period 347.603
 
 system "Far Horizon"
 	pos -1108.59 726.051
@@ -16510,7 +16379,7 @@ system Fearis
 	object
 		sprite planet/ocean9-b
 		distance 651.93
-		period 212.690
+		period 212.69
 	object
 		sprite planet/rock2
 		distance 1046.89
@@ -16660,7 +16529,7 @@ system Feraticus
 	object
 		sprite planet/lava0
 		distance 622.81
-		period 1390.20
+		period 1390.2
 	object
 		sprite planet/gateway-frozen
 		distance 10000
@@ -16937,9 +16806,10 @@ system Firebreak
 	attributes "predecessor" "tangled shroud"
 	habitable 659.2
 	belt 1630
-	haze _menu/haze-tear
 	"jump range" 50
+	haze _menu/haze-tear
 	link Khasola-Ryuit
+	link Mavra-Ijsola
 	asteroids "large metal" 1 0.819
 	hazard "Predecessors Base Spatial Decay" 600
 	object
@@ -17200,7 +17070,7 @@ system Fomalhaut
 	object
 		sprite planet/gas10-b
 		distance 2203.28
-		period 1950.10
+		period 1950.1
 		object "Dagon Station"
 			sprite planet/station19
 				scale 0.5
@@ -17333,7 +17203,7 @@ system "Four Pillars"
 	object
 		sprite planet/lava4
 		distance 1220.35
-		period 770.350
+		period 770.35
 	object
 		sprite planet/gas0-b
 		distance 2094.35
@@ -17404,7 +17274,7 @@ system Frenzy
 	object
 		sprite planet/uranus
 		distance 5802.51
-		period 5247.90
+		period 5247.9
 
 system Fscher
 	pos 725.47 -418.2
@@ -17447,7 +17317,7 @@ system Fscher
 	object
 		sprite planet/gas0-hot
 		distance 15894
-		period 10098.0
+		period 10098
 
 system Fumalsamakah
 	pos -962.334 301.805
@@ -17621,10 +17491,10 @@ system G-6183
 	belt 1187
 	"jump range" 50
 	haze _menu/haze-coal
+	"starfield density" 0.05
 	minables neodymium 1 3.87
 	hazard "Small Black Hole Event Horizon" 1
 	hazard "Small Black Hole Gravity" 1
-	"starfield density" .05
 	object
 		sprite star/coal-black-hole
 		period 1
@@ -17635,7 +17505,7 @@ system G-6183
 	object
 		sprite planet/browndwarf-t
 		distance 4111.16
-		period 1054.40
+		period 1054.4
 		object
 			sprite planet/ice0
 			distance 273
@@ -17658,12 +17528,12 @@ system G-719
 	habitable 2900
 	belt 1870
 	haze _menu/haze-coal
+	"starfield density" 0.1
 	link W-3197
 	asteroids "large metal" 1 2.22
 	fleet "Iije (Uninterested)" 2100
 	fleet "Iije (Swarming)" 3900
 	fleet "Iije (Surveillance)" 2400
-	"starfield density" .1
 	object
 		sprite star/f3
 		distance 76.28
@@ -17699,6 +17569,7 @@ system G-819
 	belt 1333
 	"jump range" 60
 	haze _menu/haze-coal
+	"starfield density" 0.2
 	link H-9187
 	link W-3197
 	asteroids "small rock" 5 1.53
@@ -17708,7 +17579,6 @@ system G-819
 	fleet "Iije (Uninterested)" 3000
 	fleet "Iije (Swarming)" 6000
 	fleet "Iije (Surveillance)" 3500
-	"starfield density" .2
 	object
 		sprite star/g3
 		period 10
@@ -17952,11 +17822,11 @@ system "Gamma Corvi"
 	object
 		sprite planet/rock8
 		distance 285.074
-		period 49.2210
+		period 49.221
 	object
 		sprite planet/gas1
 		distance 757.074
-		period 213.020
+		period 213.02
 		object
 			sprite planet/ice0-b
 			distance 262
@@ -18024,7 +17894,7 @@ system Gaungu
 system Ge-73
 	hidden
 	shrouded
-	pos -861 1697
+	pos -1055.93 1656.87
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -18220,7 +18090,7 @@ system Gerenus
 	object Palarei
 		sprite planet/rock10-b
 		distance 818.048
-		period 170.870
+		period 170.87
 	object
 		sprite planet/mars
 		distance 1473.94
@@ -18272,11 +18142,11 @@ system Ghhil
 	object
 		sprite planet/lava5
 		distance 360
-		period 49.8830
+		period 49.883
 	object
 		sprite planet/desert10
 		distance 1051
-		period 248.830
+		period 248.83
 	object
 		sprite planet/rock17
 		distance 1338
@@ -18346,11 +18216,11 @@ system Gienah
 	object Mutiny
 		sprite planet/ice4
 		distance 840
-		period 397.560
+		period 397.56
 	object
 		sprite planet/desert5-b
 		distance 1215
-		period 691.590
+		period 691.59
 		object
 			sprite planet/dust7
 			distance 142
@@ -18540,7 +18410,7 @@ system Glide
 		period 115.702
 	object
 		sprite planet/rock13-b
-		distance 1209.30
+		distance 1209.3
 		period 407.979
 		object Kalakil
 			sprite planet/cloud7-b
@@ -18558,7 +18428,7 @@ system Glide
 	object
 		sprite planet/gas16-b
 		distance 3818
-		period 2288.70
+		period 2288.7
 		object
 			sprite planet/ice8-b
 			distance 210
@@ -18838,11 +18708,11 @@ system Gorvi
 	object
 		sprite planet/titan-b
 		distance 1076.43
-		period 199.780
+		period 199.78
 	object
 		sprite planet/gas16
 		distance 2298.59
-		period 623.400
+		period 623.4
 		object
 			sprite planet/rock17
 			distance 215
@@ -18883,7 +18753,7 @@ system Gossamer
 		sprite "star/smoke ring"
 			scale 1.5
 			"frame rate" 0.15
-			"rewind"
+			rewind
 		period 914.299
 		offset 180
 	object Kapnos
@@ -19096,81 +18966,6 @@ system Gust
 		distance 5491.07
 		period 7672.54
 
-system H-1
-	hidden
-	shrouded
-	pos -263 964
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 135
-	belt 1692
-	"jump range" 50
-	haze _menu/haze-tear
-	link Be-9
-	asteroids "small rock" 1 1.548
-	asteroids "large rock" 1 1.525
-	asteroids "small metal" 17 2.195
-	asteroids "medium metal" 1 1.317
-	asteroids "large metal" 17 1.779
-	minables iron 7 2.226
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 12000
-	fleet "Large Dissonance Merchants" 18000
-	fleet "Avgi Miners" 12000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 6000
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 24000
-	object
-		sprite star/m8
-		period 10
-	object Viso
-		sprite planet/ocean4-b
-		distance 480
-		period 362.038
-		object
-			sprite planet/oberon-b
-			distance 159
-			period 123.478
-	object
-		sprite planet/gas9
-		distance 2346
-		period 3911.87
-		object
-			sprite planet/dust5-b
-			distance 235
-			period 94.28
-		object
-			sprite planet/rock17-b
-			distance 400
-			period 492.702
-		object
-			sprite planet/dust3
-			distance 550
-			period 487.579
-	object
-		sprite planet/gas9-b
-		distance 5439.39
-		period 13810.8
-		object
-			sprite planet/desert4
-			distance 289.97
-			period 414.472
-	object
-		sprite planet/gas15-b
-		distance 19443
-		period 93333.6
-		object
-			sprite planet/lava0
-			distance 242
-			period 98.524
-
 system H-8188
 	pos 1206.6 -506.5
 	government Uninhabited
@@ -19179,6 +18974,7 @@ system H-8188
 	habitable 3650
 	belt 1254
 	haze _menu/haze-none
+	"starfield density" 0.1
 	link H-9187
 	asteroids "small rock" 1 1.32
 	asteroids "large rock" 1 1.44
@@ -19187,14 +18983,13 @@ system H-8188
 	fleet "Iije (Uninterested)" 3400
 	fleet "Iije (Swarming)" 6000
 	fleet "Iije (Surveillance)" 3000
-	"starfield density" .1
 	object
 		sprite star/a0
 		period 10
 	object
 		sprite planet/gas2-b
 		distance 2169
-		period 668.810
+		period 668.81
 	object
 		sprite planet/gas9-b
 		distance 8965
@@ -19209,6 +19004,7 @@ system H-9187
 	belt 1102
 	"jump range" 60
 	haze _menu/haze-coal
+	"starfield density" 0.3
 	link G-819
 	link H-8188
 	link L-118
@@ -19217,7 +19013,6 @@ system H-9187
 	fleet "Iije (Uninterested)" 3000
 	fleet "Iije (Swarming)" 4000
 	fleet "Iije (Surveillance)" 4000
-	"starfield density" .3
 	object
 		sprite star/a3
 		period 10
@@ -19416,6 +19211,60 @@ system Han
 		distance 3667.91
 		period 2661.03
 
+system Harmony
+	hidden
+	shrouded
+	pos -623.231 1126.37
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 490
+	belt 1078
+	"jump range" 50
+	haze _menu/haze-tear
+	link Ensemble
+	link Minuet
+	asteroids "large metal" 1 3.584
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 6000
+	fleet "Large Dissonance Merchants" 9000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 8400
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite star/k0
+		period 10
+	object
+		sprite planet/gas8-b
+		distance 1347.34
+		period 893.676
+		object
+			sprite planet/dust5-b
+			distance 352
+			period 172.835
+	object
+		sprite planet/gas0-b
+		distance 2934.66
+		period 2872.76
+		object
+			sprite planet/dust5
+			distance 307
+			period 140.775
+		object
+			sprite planet/ice7
+			distance 441
+			period 242.368
+	object
+		sprite planet/gas2-b
+		distance 5854.28
+		period 8094.17
+
 system Hassaleh
 	pos -291 -287
 	government Republic
@@ -19536,7 +19385,7 @@ system Hatysa
 	object
 		sprite planet/gas11-b
 		distance 1294.67
-		period 813.240
+		period 813.24
 	object
 		sprite planet/io-b
 		distance 2814.92
@@ -19545,7 +19394,7 @@ system Hatysa
 system He-4
 	hidden
 	shrouded
-	pos -789 1697
+	pos -1061.33 1702.73
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -19574,7 +19423,7 @@ system He-4
 	object
 		sprite planet/desert8-b
 		distance 661
-		period 679.770
+		period 679.77
 		object
 			sprite planet/luna-b
 			distance 162
@@ -19773,7 +19622,7 @@ system Hesselpost
 	object
 		sprite planet/rock17-b
 		distance 659.48
-		period 306.030
+		period 306.03
 	object
 		sprite planet/lava4
 		distance 1118.12
@@ -19901,108 +19750,108 @@ system "Hevru Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 20
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 40
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 60
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 80
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 100
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 120
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 140
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 160
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 240
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 260
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 280
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 300
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 320
 	object "Alta Hai"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 340
 
 system "Hi Yahr"
@@ -20165,7 +20014,7 @@ system Holeb
 	object
 		sprite planet/dust1-b
 		distance 882.29
-		period 178.990
+		period 178.99
 	object
 		sprite planet/rock14
 		distance 1394.93
@@ -20227,7 +20076,7 @@ system Homeward
 	object
 		sprite planet/desert4
 		distance 814.95
-		period 451.400
+		period 451.4
 	object
 		sprite planet/desert3-b
 		distance 1289.2
@@ -20334,7 +20183,7 @@ system Hui'uc
 	object
 		sprite planet/rock4
 		distance 391.392
-		period 79.8380
+		period 79.838
 		object
 			sprite planet/lava0
 			distance 157
@@ -20470,6 +20319,65 @@ system Huud
 		distance 4967
 		period 2390.86
 
+system Hymn
+	shrouded
+	pos -668.829 1047.28
+	government Uninhabited
+	attributes "bright star" "notable star" "tangled shroud"
+	arrival 3400
+	habitable 3400
+	belt 1490
+	"jump range" 50
+	haze _menu/haze-tear
+	link Minuet
+	asteroids "medium rock" 4 5.116
+	asteroids "large rock" 3 4.953
+	minables platinum 18 11.355
+	minables gold 9 9.566
+	fleet "Small Avgi Merchants" 7200
+	fleet "Large Avgi Merchants" 12000
+	fleet "Avgi Miners" 6000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 4200
+	fleet "Avgi Strike Group" 18000
+	fleet "Avgi Twilight Guard Logistics" 9000
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 9000
+	hazard "Predecessors Base Spatial Decay" 600
+	hazard "Predecessors Spatial Rift Weak" 12000
+	hazard "Predecessors Spatial Rift Intense" 24000
+	object
+		sprite star/a3
+		period 10
+	object
+		sprite planet/rock1-b
+		distance 569.042
+		period 93.1187
+	object
+		sprite planet/rock0-b
+		distance 2496
+		period 855.435
+	object
+		sprite planet/neptune-b
+		distance 3767
+		period 1586.03
+		object
+			sprite planet/oberon-b
+			distance 207
+			period 183.421
+		object
+			sprite planet/rock3
+			distance 337
+			period 233.854
+	object
+		sprite planet/gas4-b
+		distance 6017
+		period 3201.77
+		object
+			sprite planet/dust3-b
+			distance 244
+			period 144.074
+
 system Ianua
 	pos 371.917 -995.75
 	government Uninhabited
@@ -20492,7 +20400,7 @@ system Ianua
 	object
 		sprite planet/rock13
 		distance 228
-		period 232.770
+		period 232.77
 	object
 		sprite planet/uranus
 		distance 802
@@ -20596,7 +20504,7 @@ system Iinjma
 	object
 		sprite planet/gas14
 		distance 1832
-		period 511.850
+		period 511.85
 		object
 			sprite planet/desert4-b
 			distance 501
@@ -20627,7 +20535,7 @@ system Iise
 	object
 		sprite planet/water0
 		distance 443.6
-		period 373.720
+		period 373.72
 	object
 		sprite planet/rock1
 		distance 679.46
@@ -20639,11 +20547,11 @@ system Iise
 	object
 		sprite planet/gas6-b
 		distance 3196
-		period 7227.20
+		period 7227.2
 	object
 		sprite planet/gas1-b
 		distance 6100
-		period 19057.0
+		period 19057
 
 system Ik'kara'ka
 	pos 56.2159 -888.296
@@ -20689,7 +20597,7 @@ system Ik'kara'ka
 	object "Varu Mer'ek"
 		sprite planet/desert2
 		distance 871.99
-		period 411.990
+		period 411.99
 		object
 			sprite planet/rock14
 			distance 166
@@ -20706,6 +20614,61 @@ system Ik'kara'ka
 			sprite planet/dust0
 			distance 369
 			period 24.9998
+
+system Il'le
+	pos 255.933 -716.506
+	government Uninhabited
+	arrival 1715
+	habitable 1715
+	belt 1165
+	link Dom'us
+	link Hui'uc
+	asteroids "small rock" 4 1.4352
+	asteroids "medium rock" 10 2.3
+	asteroids "large rock" 3 2.0608
+	asteroids "small metal" 2 2.3
+	asteroids "large metal" 3 1.2328
+	minables platinum 2 1.43013
+	minables titanium 5 1.78627
+	minables silicon 27 0.74013
+	minables iron 18 1.55307
+	trade Clothing 354
+	trade Electronics 673
+	trade Equipment 614
+	trade Food 197
+	trade "Heavy Metals" 834
+	trade Industrial 803
+	trade "Luxury Goods" 1387
+	trade Medical 842
+	trade Metal 270
+	trade Plastic 267
+	object
+		sprite star/f5
+		period 10
+	object
+		sprite planet/rock11
+		distance 142.89
+		period 16.4979
+	object
+		sprite planet/cloud2
+		distance 492.3
+		period 105.504
+		object
+			sprite planet/lava0
+			distance 188
+			period 20.7352
+	object Occupas
+		sprite planet/gas17
+		distance 1686.91
+		period 445.913
+		object
+			sprite planet/dust0
+			distance 195
+			period 11.6339
+	object
+		sprite planet/dust4
+		distance 2030.4
+		period 883.69
 
 system Ildaria
 	pos -702 317
@@ -20743,11 +20706,11 @@ system Ildaria
 	object
 		sprite planet/rock17-b
 		distance 694.26
-		period 103.480
+		period 103.48
 	object
 		sprite planet/rock6-b
 		distance 1135.47
-		period 216.440
+		period 216.44
 	object
 		sprite planet/ice4-b
 		distance 1893.08
@@ -20873,65 +20836,9 @@ system Ilirco
 		distance 6154
 		period 6168.55
 
-system Il'le
-	pos 255.933 -716.506
-	government Uninhabited
-	arrival 1715
-	habitable 1715
-	belt 1165
-	link Dom'us
-	link Hui'uc
-	asteroids "small rock" 4 1.4352
-	asteroids "medium rock" 10 2.3
-	asteroids "large rock" 3 2.0608
-	asteroids "small metal" 2 2.3
-	asteroids "large metal" 3 1.2328
-	minables platinum 2 1.43013
-	minables titanium 5 1.78627
-	minables silicon 27 0.74013
-	minables iron 18 1.55307
-	trade Clothing 354
-	trade Electronics 673
-	trade Equipment 614
-	trade Food 197
-	trade "Heavy Metals" 834
-	trade Industrial 803
-	trade "Luxury Goods" 1387
-	trade Medical 842
-	trade Metal 270
-	trade Plastic 267
-	object
-		sprite star/f5
-		period 10
-	object
-		sprite planet/rock11
-		distance 142.89
-		period 16.4979
-	object
-		sprite planet/cloud2
-		distance 492.3
-		period 105.504
-		object
-			sprite planet/lava0
-			distance 188
-			period 20.7352
-	object Occupas
-		sprite planet/gas17
-		distance 1686.91
-		period 445.913
-		object
-			sprite planet/dust0
-			distance 195
-			period 11.6339
-	object
-		sprite planet/dust4
-		distance 2030.4
-		period 883.690
-
 system "Imo Dep"
 	pos -56.2764 -600.1
 	government Hai
-	raid "Unfettered Hai Space Raid" 20
 	arrival 1715
 	habitable 1715
 	belt 1416
@@ -20970,6 +20877,7 @@ system "Imo Dep"
 	fleet "Large Human Merchants (Hai)" 14000
 	fleet "Hai Surveillance" 3000
 	fleet "Hai Miners" 8000
+	raid "Unfettered Hai Space Raid" 20
 	object
 		sprite star/f5
 		period 10
@@ -21006,6 +20914,40 @@ system "Imo Dep"
 			sprite planet/dust0
 			distance 399
 			period 41.9524
+
+system Impromptu
+	hidden
+	shrouded
+	pos -419.908 1103.75
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 980
+	habitable 980
+	belt 1927
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "medium rock" 3 3.618
+	asteroids "large rock" 1 4.427
+	asteroids "small metal" 25 2.523
+	asteroids "medium metal" 29 2.999
+	asteroids "large metal" 3 3.57
+	minables iron 2 4.796
+	minables copper 3 4.652
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 9000
+	fleet "Large Dissonance Merchants" 12000
+	fleet "Avgi Miners" 9000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 8400
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite star/k0-old
+		period 204.702
 
 system Insitor
 	pos -28.1296 400.242
@@ -21070,7 +21012,7 @@ system Insitor
 system Interlude
 	hidden
 	shrouded
-	pos -639 1102
+	pos -632.163 1405.98
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "bright star" "giant star" "multi-star" "notable star" "tangled shroud"
 	arrival 5000
@@ -21078,7 +21020,7 @@ system Interlude
 	belt 3024
 	"jump range" 50
 	haze _menu/haze-tear
-	link Ca-40
+	link Antiphon
 	asteroids "small rock" 2 1.485
 	asteroids "large rock" 4 2.554
 	asteroids "large metal" 8 2.673
@@ -21194,7 +21136,7 @@ system "Io Lowe"
 	object Heartvalley
 		sprite planet/rock16
 		distance 138.56
-		period 56.1500
+		period 56.15
 	object
 		sprite planet/gas11-b
 		distance 787.151
@@ -21658,7 +21600,7 @@ system "Is Il T-94"
 	object
 		sprite planet/desert10
 		distance 1015
-		period 275.770
+		period 275.77
 		object
 			sprite planet/dust3-b
 			distance 171
@@ -21787,12 +21729,12 @@ system "Is Il X-626"
 	object
 		sprite planet/cloud4-b
 		distance 1200
-		period 296.970
+		period 296.97
 		offset 30
 	object
 		sprite planet/ice8-b
 		distance 4000
-		period 1807.30
+		period 1807.3
 		offset 330
 
 system "Is Il Z-59"
@@ -21922,7 +21864,7 @@ system Iyech'yek
 	object "Vara Kehi'ki"
 		sprite planet/ice1
 		distance 359.49
-		period 152.410
+		period 152.41
 	object
 		sprite planet/gas10-b
 		distance 875.85
@@ -22040,7 +21982,7 @@ system "Jentu Centi"
 	object
 		sprite planet/luna
 		distance 1073.75
-		period 221.150
+		period 221.15
 	object
 		sprite planet/dust3-b
 		distance 1728.6
@@ -22144,7 +22086,7 @@ system Jied
 	object
 		sprite planet/mars
 		distance 437
-		period 177.250
+		period 177.25
 	object
 		sprite planet/gas7
 		distance 2836
@@ -22254,41 +22196,6 @@ system Jyelio
 			distance 307
 			period 167.29
 
-system K-39
-	hidden
-	shrouded
-	pos -514 1158
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 980
-	habitable 980
-	belt 1927
-	"jump range" 50
-	haze _menu/haze-tear
-	link P-31
-	asteroids "medium rock" 3 3.618
-	asteroids "large rock" 1 4.427
-	asteroids "small metal" 25 2.523
-	asteroids "medium metal" 29 2.999
-	asteroids "large metal" 3 3.57
-	minables iron 2 4.796
-	minables copper 3 4.652
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 9000
-	fleet "Large Dissonance Merchants" 12000
-	fleet "Avgi Miners" 9000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 8400
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite star/k0-old
-		period 204.702
-
 system Ka'ch'chrai
 	pos -240.163 -822.448
 	government Wanderer
@@ -22325,7 +22232,7 @@ system Ka'ch'chrai
 	object
 		sprite planet/europa
 		distance 191.36
-		period 51.3620
+		period 51.362
 	object "Vara K'chrai"
 		sprite planet/earth
 		distance 458.36
@@ -22345,7 +22252,7 @@ system Ka'ch'chrai
 	object
 		sprite planet/gas13
 		distance 3482.61
-		period 3987.70
+		period 3987.7
 
 system Ka'pru
 	pos -76.6756 -994.955
@@ -22464,7 +22371,7 @@ system Kaliptari
 	object
 		sprite planet/dust2
 		distance 602.61
-		period 330.780
+		period 330.78
 	object
 		sprite planet/uranus-b
 		distance 1207.17
@@ -22498,12 +22405,12 @@ system Kanguwa
 	pos 995.47 -329.975
 	government Uninhabited
 	attributes "neutron" "notable star" "rulei"
-	music "ambient/rulei space"
 	arrival 500
 	habitable 100
 	belt 1866
 	"jump range" 70
 	haze _menu/haze-blackbody
+	music "ambient/rulei space"
 	link Lloloi
 	link Msalbit
 	link Yranjiu
@@ -22586,7 +22493,7 @@ system "Kappa Centauri"
 	object Cornucopia
 		sprite planet/forest3
 		distance 1198.68
-		period 476.240
+		period 476.24
 	object
 		sprite planet/tethys-b
 		distance 1542.24
@@ -22636,7 +22543,7 @@ system Karhio
 	object
 		sprite planet/desert0
 		distance 983
-		period 399.970
+		period 399.97
 
 system Kashikt
 	pos -73.5695 -219.812
@@ -22703,23 +22610,47 @@ system Kashikt
 	object
 		sprite planet/gas6
 		distance 2650.49
-		period 1318.00
+		period 1318
 		object
 			sprite planet/ice7-b
 			distance 297
 			period 13.0737
 
-system Kasii-Cavaasa
-	pos 38.24 862.31
+system Kasi-Vasa-Novaa
+	pos -89.7273 1040.58
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
+	arrival 500
+	habitable 10
+	"jump range" 50
+	haze _menu/haze-tear
+	hazard "Predecessors Base Spatial Decay" 600
+	object
+		sprite planet/browndwarf-l-rogue
+	object
+		sprite planet/ganymede
+		distance 800
+		period 800
+	object
+		sprite planet/desert4
+		distance 1250
+		period 2000
+	object
+		sprite planet/dust0
+		distance 4000
+		period -8000
+
+system Kasii-Cavaasa
+	pos 15.2138 898.844
+	government Uninhabited
+	attributes "predecessor" "tangled shroud"
 	arrival 5000
 	habitable 17025
 	"jump range" 50
-	hazard "Predecessors Base Spatial Decay" 400
+	haze _menu/haze-tear
 	asteroids "small rock" 1 1
 	asteroids "small metal" 3 1
-	haze _menu/haze-tear
+	hazard "Predecessors Base Spatial Decay" 400
 	object
 		sprite star/b-supergiant
 	object
@@ -22734,14 +22665,15 @@ system Kasii-Cavaasa
 system Kasii-Sola
 	pos 28 1133.98
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 500
 	habitable 320
 	"jump range" 50
-	hazard "Predecessors Base Spatial Decay" 600
+	haze _menu/haze-tear
+	link Oublaa-Khora
 	asteroids "small rock" 1 1.005
 	asteroids "small metal" 1 1.17
-	haze _menu/haze-tear
+	hazard "Predecessors Base Spatial Decay" 600
 	object
 		sprite star/m0
 		period 10
@@ -22782,30 +22714,6 @@ system Kasii-Sola
 		distance 5600
 		period 10000
 
-system Kasi-Vasa-Novaa
-	pos -121.44 1013.64
-	government Uninhabited
-	attributes predecessor "tangled shroud"
-	"jump range" 50
-	arrival 500
-	habitable 10
-	hazard "Predecessors Base Spatial Decay" 600
-	haze _menu/haze-tear
-	object
-		sprite planet/browndwarf-l-rogue
-	object
-		sprite planet/ganymede
-		distance 800
-		period 800
-	object
-		sprite planet/desert4
-		distance 1250
-		period 2000
-	object
-		sprite planet/dust0
-		distance 4000
-		period -8000
-
 system Kasikfar
 	pos 10.4305 -127.812
 	government Uninhabited
@@ -22845,11 +22753,11 @@ system Kasikfar
 	object
 		sprite planet/miranda
 		distance 1115.2
-		period 210.670
+		period 210.67
 	object
 		sprite planet/callisto
 		distance 1339.26
-		period 277.250
+		period 277.25
 
 system "Kaus Australis"
 	pos -284 395
@@ -22971,9 +22879,11 @@ system "Kaus Borealis"
 system Kella-Uoasa
 	pos -359 1511
 	government "People's Houses"
-	attributes successor
+	attributes "successor"
 	arrival 5000
 	habitable 8650
+	haze _menu/haze-none
+	"starfield density" 0.7
 	link Luue-Saqru
 	link Maspa-Raaqa
 	asteroids "large metal" 58 4.5
@@ -22997,8 +22907,6 @@ system Kella-Uoasa
 	fleet "Small Successor Transport" 9000
 	fleet "People's Houses Raiders" 3000
 	fleet "Small New Houses" 15000
-	haze _menu/haze-none
-	"starfield density" 0.7
 	object
 		sprite star/o8
 	object
@@ -23025,15 +22933,15 @@ system Kella-Uoasa
 system Khasola-Ryuit
 	pos -14.87 831.59
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 5000
 	habitable 12000
-	link Firebreak
 	"jump range" 50
-	hazard "Predecessors Base Spatial Decay" 600
+	haze _menu/haze-tear
+	link Firebreak
 	asteroids "small metal" 2 1.5
 	asteroids "large metal" 1 1.3
-	haze _menu/haze-tear
+	hazard "Predecessors Base Spatial Decay" 600
 	object
 		sprite star/a-supergiant
 		distance 200
@@ -23054,9 +22962,10 @@ system Khasola-Ryuit
 system Khosa-Kaska
 	pos 201 1279
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 5000
 	habitable 5000
+	haze _menu/haze-67
 	link Vade-Staja
 	asteroids "small metal" 8 1.5
 	asteroids "small rock" 9 1.8
@@ -23066,7 +22975,6 @@ system Khosa-Kaska
 	fleet "Successor Miners" 2000
 	fleet "Medium Successor Freight" 4000
 	fleet "Small Successor Transport" 2000
-	haze _menu/haze-67
 	object
 		sprite star/a0
 		distance 75
@@ -23092,36 +23000,6 @@ system Khosa-Kaska
 			sprite planet/rock0-b
 			distance 182
 			period 71
-
-system Kiiraj-Luue
-	pos -159.52 916.66
-	government Uninhabited
-	attributes predecessor "tangled shroud"
-	arrival 2560
-	habitable 2560
-	"jump range" 50
-	hazard "Predecessors Base Spatial Decay" 200
-	hazard "Predecessors Spatial Rift Weak" 10000
-	hazard "Predecessors Spatial Rift Intense" 20000
-	haze _menu/haze-tear
-	object
-		sprite star/f0
-	object
-		sprite planet/gas2
-		distance 1230
-		period 1230
-		object
-			sprite planet/luna
-			distance 350
-			period 350
-		object
-			sprite planet/ice0
-			distance 500
-			period 500
-	object
-		sprite planet/forest1
-		distance 2890
-		period 2890
 
 system "Ki War Ek"
 	pos -1106.63 368.214
@@ -23168,215 +23046,215 @@ system "Ki War Ek"
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 122
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 138
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 148
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 157
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 164
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 171
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 189
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 204
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 214
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 226
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 240
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 258
 	object
 		sprite planet/lava4-b
 		distance 812
-		period 349.820
+		period 349.82
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 65
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 85
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 100
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 120
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 140
 	object "Ring of Power"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 160
 	object "Ring of Power"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object "Ring of Power"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object "Ring of Power"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object "Ring of Power"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 240
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 260
 	object
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 280
 	object
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 300
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 145
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 163
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 178
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 185
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 191
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 200
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 218
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 228
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 245
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 250
 
 system "Kifrana Terberah"
@@ -23417,7 +23295,7 @@ system "Kifrana Terberah"
 	object
 		sprite planet/desert8-b
 		distance 1067.52
-		period 290.910
+		period 290.91
 	object
 		sprite planet/dust0-b
 		distance 1780.83
@@ -23430,6 +23308,36 @@ system "Kifrana Terberah"
 		sprite planet/gas11
 		distance 5592.93
 		period 3488.63
+
+system Kiiraj-Luue
+	pos -168.476 1070.54
+	government Uninhabited
+	attributes "predecessor" "tangled shroud"
+	arrival 2560
+	habitable 2560
+	"jump range" 50
+	haze _menu/haze-tear
+	hazard "Predecessors Base Spatial Decay" 200
+	hazard "Predecessors Spatial Rift Weak" 10000
+	hazard "Predecessors Spatial Rift Intense" 20000
+	object
+		sprite star/f0
+	object
+		sprite planet/gas2
+		distance 1230
+		period 1230
+		object
+			sprite planet/luna
+			distance 350
+			period 350
+		object
+			sprite planet/ice0
+			distance 500
+			period 500
+	object
+		sprite planet/forest1
+		distance 2890
+		period 2890
 
 system Kilema
 	pos 1039.94 -479.191
@@ -23523,7 +23431,7 @@ system Kiluit
 	object Enbye
 		sprite planet/rock18
 		distance 1550
-		period 495.170
+		period 495.17
 	object
 		sprite planet/gas11-b
 		distance 2912.4
@@ -23652,7 +23560,7 @@ system Kiru'kichi
 	object
 		sprite planet/cloud3-b
 		distance 255.7
-		period 30.9360
+		period 30.936
 	object
 		sprite planet/desert10-b
 		distance 575.39
@@ -23774,7 +23682,7 @@ system Kochab
 	object Mere
 		sprite planet/ocean4
 		distance 296
-		period 105.900
+		period 105.9
 	object
 		sprite planet/venus-b
 		distance 571.25
@@ -24110,7 +24018,7 @@ system "Kor Nor'peli"
 	object
 		sprite planet/dust6
 		distance 285.024
-		period 79.5800
+		period 79.58
 	object "Far'en Lai"
 		sprite planet/forest0
 		distance 625.274
@@ -24251,7 +24159,7 @@ system "Kor Zena'i"
 	object
 		sprite planet/ocean5-b
 		distance 1281.37
-		period 493.000
+		period 493
 	object
 		sprite planet/gas16-b
 		distance 2043.67
@@ -24405,55 +24313,6 @@ system Korsmanath
 			distance 422
 			period 28.8281
 
-system Kr-84
-	hidden
-	shrouded
-	pos -750 944
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 2160
-	habitable 2160
-	belt 1811
-	"jump range" 50
-	haze _menu/haze-none
-	link Ca-40
-	asteroids "large metal" 1 3.325
-	fleet "Small Avgi Merchants" 42000
-	fleet "Large Avgi Merchants" 60000
-	fleet "Small Dissonance Merchants" 36000
-	fleet "Large Dissonance Merchants" 42000
-	fleet "Dissonance Miners" 9000
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 9000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 48000
-	fleet "Small Aberrant" 24000
-	fleet "Large Aberrant" 36000
-	object
-		sprite star/g0-old
-		period 10
-	object
-		sprite planet/rock3
-		distance 319
-		period 49.0364
-	object
-		sprite planet/gas14-b
-		distance 1813.59
-		period 664.726
-		object Aspar
-			sprite planet/forest11
-				scale 0.5
-			distance 260
-			period 74
-	object
-		sprite planet/gas13-b
-		distance 4824.84
-		period 2884.41
-		object
-			sprite planet/rock14
-			distance 311
-			period 143.535
-
 system Kraz
 	pos -876 204
 	government Republic
@@ -24512,7 +24371,7 @@ system Kraz
 	object
 		sprite planet/gas17
 		distance 2011.3
-		period 1097.90
+		period 1097.9
 		object
 			sprite planet/mercury-b
 			distance 234
@@ -24556,7 +24415,7 @@ system Kugel
 	object
 		sprite star/g5
 		period 10
-	object "Sandswell"
+	object Sandswell
 		sprite planet/desert0-b
 		distance 155.36
 		period 30.9833
@@ -24567,7 +24426,7 @@ system Kugel
 	object
 		sprite planet/rock5-b
 		distance 874.02
-		period 413.430
+		period 413.43
 	object
 		sprite planet/miranda
 		distance 1147.31
@@ -24657,6 +24516,7 @@ system L-118
 	belt 1724
 	"jump range" 70
 	haze _menu/haze-coal
+	"starfield density" 0.3
 	link H-9187
 	asteroids "small rock" 12 3.3
 	asteroids "medium rock" 6 2.4
@@ -24666,7 +24526,6 @@ system L-118
 	asteroids "large metal" 1 2.8
 	minables aluminum 2 4.17
 	minables iron 3 5.3
-	"starfield density" .3
 	object
 		sprite star/a8
 		period 10
@@ -24696,6 +24555,7 @@ system L-6181
 	belt 1758
 	"jump range" 40
 	haze _menu/haze-coal
+	"starfield density" 0.2
 	link M-1188
 	link MS-219
 	asteroids "small rock" 1 1.8
@@ -24706,7 +24566,6 @@ system L-6181
 	fleet "Iije (Uninterested)" 2100
 	fleet "Iije (Swarming)" 2000
 	fleet "Iije (Surveillance)" 1800
-	"starfield density" .2
 	object
 		sprite star/m8
 		distance 16.78
@@ -24723,7 +24582,7 @@ system L-6181
 	object
 		sprite planet/uranus-b
 		distance 6994
-		period 7864.60
+		period 7864.6
 
 system "Last Word"
 	pos -1145.59 495.051
@@ -24780,7 +24639,7 @@ system "Last Word"
 	object
 		sprite planet/forest1
 		distance 1172.25
-		period 642.170
+		period 642.17
 	object
 		sprite planet/rock1
 		distance 1383.46
@@ -24789,6 +24648,41 @@ system "Last Word"
 		sprite planet/gas1-b
 		distance 4922.46
 		period 5525.77
+
+system Leitmotif
+	pos -840.189 1447.9
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 1250
+	habitable 1250
+	belt 1578 5
+	belt 2409 1
+	"jump range" 50
+	haze _menu/haze-tear
+	link Rhapsody
+	asteroids "large metal" 2 4.844
+	fleet "Small Avgi Merchants" 36000
+	fleet "Large Avgi Merchants" 42000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 6000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 42000
+	fleet "Small Aberrant" 12000
+	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 15000
+	hazard "Predecessors Spatial Rift Intense" 30000
+	object
+		sprite star/g5-old
+		period 10
+	object
+		sprite planet/gas3-b
+		distance 8162
+		period 8342.57
+		object
+			sprite planet/rhea-b
+			distance 320
+			period 178.034
 
 system Lesath
 	pos -516 485
@@ -24915,7 +24809,7 @@ system Levana
 	object
 		sprite planet/cloud1
 		distance 922.583
-		period 122.850
+		period 122.85
 	object
 		sprite planet/neptune-b
 		distance 3359.19
@@ -24933,70 +24827,35 @@ system Levana
 			distance 391
 			period 38.521
 
-system Li-7
+system Lied
 	hidden
 	shrouded
-	pos -233 1014
+	pos -355.008 1157
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
 	habitable 100
-	belt 1565 2
-	belt 2323 10
-	belt 2984 7
+	belt 1352
 	"jump range" 50
 	haze _menu/haze-tear
-	asteroids "small rock" 29 3.289
-	asteroids "medium rock" 6 4.306
-	asteroids "large rock" 8 5.741
-	asteroids "small metal" 1 4.186
-	asteroids "medium metal" 16 5.382
-	asteroids "large metal" 1 5.681
-	minables aluminum 4 7.173
-	minables silicon 9 6.889
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 6000
-	fleet "Large Dissonance Merchants" 9600
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Miners" 12000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 6000
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 30000
+	asteroids "medium metal" 6 3.29
+	fleet "Small Avgi Merchants" 36000
+	fleet "Large Avgi Merchants" 42000
+	fleet "Small Dissonance Merchants" 24000
+	fleet "Large Dissonance Merchants" 36000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 9000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 45000
+	fleet "Small Aberrant" 12000
+	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 2700
 	object
 		sprite planet/browndwarf-l-rogue
-		distance 272
-		period 180
-		offset 180
 	object
-		sprite planet/browndwarf-y-rogue
-		distance 272
-		period 180
-	object
-		sprite planet/gas7-hot
-		distance 1531
-		period 2396.19
-		object
-			sprite planet/rock3-b
-			distance 231
-			period 132.715
-	object
-		sprite planet/gas5
-		distance 3192.73
-		period 7216.12
-		object
-			sprite planet/luna
-			distance 293
-			period 189.584
-	object
-		sprite planet/rock0
-		distance 7459.16
-		period 25768.8
+		sprite planet/tethys-b
+		distance 1783
+		period 3011.52
 
 system Lift
 	pos -534 930
@@ -25091,7 +24950,7 @@ system Limen
 	object
 		sprite planet/lava3
 		distance 445.21
-		period 90.7350
+		period 90.735
 	object
 		sprite planet/gas2-b
 		distance 1297.5
@@ -25160,7 +25019,7 @@ system Lire
 	object
 		sprite planet/ice1
 		distance 1019.41
-		period 396.160
+		period 396.16
 	object Retilie
 		sprite planet/water1
 		distance 1361.41
@@ -25417,7 +25276,7 @@ system "Lone Cloud"
 	object
 		sprite planet/io
 		distance 2146.74
-		period 2623.40
+		period 2623.4
 
 system Lucina
 	pos 175.504 176.389
@@ -25485,7 +25344,7 @@ system Lucina
 	object "Ember Gegno"
 		sprite planet/wormhole-red
 		distance 11189
-		period 26465.0
+		period 26465
 
 system Lumine
 	pos -348 760
@@ -25521,7 +25380,7 @@ system Lumine
 	object
 		sprite planet/gas8
 		distance 4156.91
-		period 1169.70
+		period 1169.7
 		object
 			sprite planet/europa-b
 			distance 335
@@ -25615,9 +25474,11 @@ system Lurata
 system Luue-Saqru
 	pos -319 1432
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 500
 	habitable 490
+	haze _menu/haze-none
+	"starfield density" 0.7
 	link Chyyra-Osolaa
 	link Kella-Uoasa
 	link Raaqa-Ryuit
@@ -25642,8 +25503,6 @@ system Luue-Saqru
 	fleet "Small New Houses" 3000
 	fleet "Successor Miners" 9000
 	fleet "Successor Miners (Well-Defended)" 6000
-	haze _menu/haze-none
-	"starfield density" 0.7
 	object
 		sprite star/k0
 	object
@@ -25672,6 +25531,7 @@ system M-1188
 	belt 1676
 	"jump range" 80
 	haze _menu/haze-coal
+	"starfield density" 0.1
 	link E-4183
 	link L-6181
 	link MS-219
@@ -25680,7 +25540,6 @@ system M-1188
 	fleet "Iije (Uninterested)" 1300
 	fleet "Iije (Swarming)" 1400
 	fleet "Iije (Surveillance)" 1500
-	"starfield density" .1
 	object
 		sprite star/a-dwarf
 		period 10
@@ -25710,13 +25569,13 @@ system MC-42
 	belt 1290
 	"jump range" 60
 	haze _menu/haze-coal
+	"starfield density" 0.2
 	link H-9187
 	minables platinum 1 4.2
 	minables copper 6 7.91
 	fleet "Iije (Uninterested)" 2900
 	fleet "Iije (Swarming)" 2000
 	fleet "Iije (Surveillance)" 2400
-	"starfield density" .2
 	object
 		sprite star/g5
 		period 10
@@ -25746,13 +25605,13 @@ system MS-219
 	belt 1404
 	"jump range" 70
 	haze _menu/haze-coal
+	"starfield density" 0.1
 	link L-6181
 	link M-1188
 	asteroids "large metal" 1 4.22
 	fleet "Iije (Uninterested)" 400
 	fleet "Iije (Swarming)" 700
 	fleet "Iije (Surveillance)" 500
-	"starfield density" .1
 	object
 		sprite star/o-dwarf
 		distance 33.38
@@ -25780,7 +25639,7 @@ system MS-219
 			period 80
 
 system Madrigal
-	pos -876 1214
+	pos -866.37 1001.15
 	government Uninhabited
 	attributes "outer limits"
 	arrival 500
@@ -26091,9 +25950,11 @@ system Markeb
 system Maspa-Cavaasa
 	pos -534 1426
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 2310
 	habitable 2310
+	haze _menu/haze-none
+	"starfield density" 0.6
 	link Osolaa-Uuoru
 	asteroids "large metal" 12 1.5
 	minables lead 8 1.5
@@ -26112,8 +25973,6 @@ system Maspa-Cavaasa
 	fleet "Small Successor Transport" 3000
 	fleet "Successor Miners" 4000
 	fleet "Small New Houses" 8000
-	haze _menu/haze-none
-	"starfield density" 0.6
 	object
 		sprite star/g0-old
 		period 10
@@ -26132,11 +25991,11 @@ system Maspa-Cavaasa
 	object Vyraa-Giiq-Sora
 		sprite planet/forest4
 		distance 3000
-		period 1011.154
+		period 1011.15
 	object
 		sprite planet/uranus
 		distance 4000
-		period 2272.498
+		period 2272.49
 		object
 			sprite planet/ice0
 			distance 250
@@ -26145,17 +26004,17 @@ system Maspa-Cavaasa
 system Maspa-Mavra
 	pos -514 1571
 	government Uninhabited
-	attributes successor
+	attributes "successor"
 	arrival 500
 	habitable 320
+	haze _menu/haze-none
+	"starfield density" 0.05
 	link Osolaa-Uuoru
 	asteroids "small metal" 1 1
 	asteroids "large metal" 1 1
 	minables gold 1 1
 	fleet "Small New Houses" 10000
 	fleet "Successor Miners" 5000
-	haze _menu/haze-none
-	"starfield density" 0.05
 	object
 		sprite star/m0
 	object Khosa-Kella-Oa
@@ -26166,9 +26025,11 @@ system Maspa-Mavra
 system Maspa-Raaqa
 	pos -334 1614
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 500
 	habitable 370
+	haze _menu/haze-none
+	"starfield density" 0.5
 	link Kella-Uoasa
 	asteroids "small rock" 12 8
 	asteroids "large metal" 13 3
@@ -26180,8 +26041,6 @@ system Maspa-Raaqa
 	fleet "People's Houses" 2000
 	fleet "People's Houses Raiders" 4000
 	fleet "Small New Houses" 10000
-	haze _menu/haze-none
-	"starfield density" 0.5
 	object
 		sprite star/protostar-orange
 	object Giiq-Oj-Sol
@@ -26261,16 +26120,17 @@ system Matar
 			period 23.3043
 
 system Mavra-Ijsola
-	pos -103.67 848.61
+	pos -110.17 877.66
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 3000
 	habitable 3000
 	"jump range" 50
+	haze _menu/haze-tear
+	link Firebreak
 	hazard "Predecessors Base Spatial Decay" 200
 	hazard "Predecessors Spatial Rift Weak" 10000
 	hazard "Predecessors Spatial Rift Intense" 20000
-	haze _menu/haze-tear
 	object
 		sprite star/carbon-core
 	object
@@ -26546,7 +26406,7 @@ system Meftarkata
 	object
 		sprite planet/gas10-b
 		distance 2327.58
-		period 956.560
+		period 956.56
 		object
 			sprite planet/europa-b
 			distance 217
@@ -26657,7 +26517,7 @@ system "Mego Inito"
 	object
 		sprite planet/rock10-b
 		distance 433.463
-		period 76.9620
+		period 76.962
 		object
 			sprite planet/tethys-b
 			distance 185
@@ -26776,7 +26636,7 @@ system "Mei Yohn"
 	object Darkmetal
 		sprite planet/rock1
 		distance 578.21
-		period 269.770
+		period 269.77
 	object
 		sprite planet/gas14-b
 		distance 1432.42
@@ -26853,7 +26713,7 @@ system Mekislepti
 	object
 		sprite planet/cloud0-b
 		distance 556.96
-		period 127.330
+		period 127.33
 	object "Aresepru Nat"
 		sprite planet/water1
 		distance 1697.45
@@ -26942,6 +26802,67 @@ system Mellow
 		sprite planet/gas5
 		distance 6504.62
 		period 6121.73
+
+system Melody
+	hidden
+	shrouded
+	pos -335.625 1009.18
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1989
+	"jump range" 50
+	haze _menu/haze-tear
+	link Nocturne
+	asteroids "small rock" 1 1.61
+	asteroids "large rock" 6 2.383
+	asteroids "small metal" 6 2.19
+	asteroids "large metal" 2 2.93
+	minables gold 4 5.315
+	fleet "Small Avgi Merchants" 36000
+	fleet "Large Avgi Merchants" 42000
+	fleet "Avgi Miners" 9000
+	fleet "Small Dissonance Merchants" 36000
+	fleet "Large Dissonance Merchants" 42000
+	fleet "Dissonance Miners" 9000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 9000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 48000
+	fleet "Small Aberrant" 12000
+	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 2400
+	object
+		sprite planet/browndwarf-y-rogue
+	object
+		sprite planet/desert1-b
+		distance 648
+		period 659.815
+		object
+			sprite planet/dust3-b
+			distance 181
+			period 92.049
+	object
+		sprite planet/gas14
+		distance 2645.99
+		period 5444.32
+		object
+			sprite planet/tethys
+			distance 250
+			period 243.447
+		object
+			sprite planet/rock14
+			distance 405
+			period 213.305
+		object
+			sprite planet/rock20
+			distance 602
+			period 558.336
+	object
+		sprite planet/gas12
+		distance 5220.07
+		period 15086
 
 system Men
 	pos -900.2 366.4
@@ -27196,7 +27117,7 @@ system Menkent
 	object
 		sprite planet/luna-b
 		distance 562.722
-		period 110.380
+		period 110.38
 	object
 		sprite planet/dust3-b
 		distance 875.722
@@ -27216,7 +27137,7 @@ system Menkent
 	object
 		sprite planet/gas13-b
 		distance 3293.05
-		period 1562.60
+		period 1562.6
 
 system Merak
 	pos -553 60
@@ -27354,58 +27275,6 @@ system Mesuket
 			distance 706
 			period 66.1613
 
-system Mg-24
-	hidden
-	shrouded
-	pos -924 1597
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 490
-	belt 1078
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "large metal" 1 3.584
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 6000
-	fleet "Large Dissonance Merchants" 9000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 8400
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite star/k0
-		period 10
-	object
-		sprite planet/gas8-b
-		distance 1347.34
-		period 893.676
-		object
-			sprite planet/dust5-b
-			distance 352
-			period 172.835
-	object
-		sprite planet/gas0-b
-		distance 2934.66
-		period 2872.76
-		object
-			sprite planet/dust5
-			distance 307
-			period 140.775
-		object
-			sprite planet/ice7
-			distance 441
-			period 242.368
-	object
-		sprite planet/gas2-b
-		distance 5854.28
-		period 8094.17
-
 system Miaplacidus
 	pos -524 -69
 	government Republic
@@ -27530,7 +27399,7 @@ system Miblulub
 	object
 		sprite planet/desert6-b
 		distance 285.84
-		period 58.8210
+		period 58.821
 		object
 			sprite planet/rock7-b
 			distance 169
@@ -27753,6 +27622,41 @@ system Mintaka
 		distance 4566.87
 		period 4209.57
 
+system Minuet
+	hidden
+	shrouded
+	pos -591.072 1101.78
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	"jump range" 50
+	haze _menu/haze-tear
+	link Harmony
+	link Hymn
+	asteroids "small metal" 1 1.584
+	minables copper 3 1.851
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Dissonance Miners" 12000
+	fleet "Small Dissonance Merchants" 4200
+	fleet "Large Dissonance Merchants" 8400
+	fleet "Dissonance Miners" 12000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 8400
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite planet/browndwarf-y-rogue
+	object
+		sprite planet/gas14
+		distance 3460.45
+		period 8142.53
+
 system Mirach
 	pos -166 250
 	government Syndicate
@@ -27866,7 +27770,7 @@ system Mirfak
 	object Sunracer
 		sprite planet/forest4
 		distance 375.53
-		period 151.330
+		period 151.33
 	object
 		sprite planet/rock1
 		distance 761.49
@@ -27993,7 +27897,7 @@ system Misam
 	object
 		sprite planet/cloud8
 		distance 1094.8
-		period 233.980
+		period 233.98
 		object
 			sprite planet/lava0-b
 			distance 159
@@ -28176,7 +28080,7 @@ system Mohuwo
 	object
 		sprite planet/gas3
 		distance 6222
-		period 2491.20
+		period 2491.2
 		object
 			sprite planet/tethys-b
 			distance 304
@@ -28254,7 +28158,7 @@ system Moktar
 	object
 		sprite planet/rock3
 		distance 1988.1
-		period 1540.20
+		period 1540.2
 
 system Mora
 	pos -755 23
@@ -28322,10 +28226,12 @@ system Mora
 system Mosaa-Iyra
 	pos 121 1459
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 2900
 	habitable 2900
-	belt 2240 3
+	belt 2240
+	haze _menu/haze-none
+	"starfield density" 0.7
 	link Ojstaan-Sola
 	asteroids "small rock" 22 4
 	asteroids "large rock" 12 3
@@ -28347,8 +28253,6 @@ system Mosaa-Iyra
 	fleet "Small Successor Transport" 1500
 	fleet "Light Successor Freight" 1500
 	fleet "Small Old Houses" 2000
-	haze _menu/haze-none
-	"starfield density" 0.7
 	object
 		sprite star/m0
 	object
@@ -28380,9 +28284,9 @@ system Mote
 	pos -455 896
 	government Uninhabited
 	attributes "twilight"
+	arrival 500
 	ramscoop
 		multiplier 1.5
-	arrival 500
 	habitable 100
 	belt 1416 5
 	belt 1829 6
@@ -28399,15 +28303,116 @@ system Mote
 	object
 		sprite planet/dust6
 		distance 596.411
-		period 582.610
+		period 582.61
 	object
 		sprite planet/gas16-b
-		distance 1457.40
+		distance 1457.4
 		period 2225.51
 		object Delodir
 			sprite planet/ice12
 			distance 238
 			period 96.091
+
+system Motet
+	hidden
+	shrouded
+	pos -452.33 1250.07
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1086
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "small rock" 3 1.994
+	asteroids "medium rock" 2 3.128
+	asteroids "large rock" 3 2.893
+	asteroids "small metal" 3 3.715
+	asteroids "large metal" 1 3.441
+	minables copper 6 5.83
+	fleet "Small Avgi Merchants" 8400
+	fleet "Large Avgi Merchants" 16800
+	fleet "Small Dissonance Merchants" 4200
+	fleet "Large Dissonance Merchants" 8400
+	fleet "Dissonance Miners" 9000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 9000
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 8400
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite planet/browndwarf-t-rogue
+	object
+		sprite planet/ice7-b
+		distance 960.464
+		period 1190.64
+	object
+		sprite planet/gas12-b
+		distance 3120.92
+		period 6974.05
+	object
+		sprite planet/gas4-b
+		distance 4760
+		period 13136.2
+		object
+			sprite planet/desert4
+			distance 252
+			period 189.24
+		object
+			sprite planet/dust0
+			distance 374
+			period 445.453
+	object
+		sprite planet/gas9-b
+		distance 9973
+		period 39838.1
+		object
+			sprite planet/dust0-b
+			distance 235
+			period 221.869
+	object
+		sprite planet/gas11-b
+		distance 15154
+		period 74619.2
+		object
+			sprite planet/rock7
+			distance 270
+			period 209.873
+
+system Motif
+	hidden
+	shrouded
+	pos -714.133 1445.92
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1606 5
+	belt 2416 1
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "small rock" 6 1.054
+	asteroids "small metal" 4 1.496
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 9000
+	fleet "Large Dissonance Merchants" 12000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 6000
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite planet/browndwarf-l-rogue
+	object
+		sprite planet/dust4
+		distance 853
+		period 996.514
 
 system Msalbit
 	pos 986.052 -277.73
@@ -28548,10 +28553,11 @@ system Muphrid
 system Myiara-Nnesa
 	pos -247 1273
 	government "New Houses"
-	attributes successor
+	attributes "successor"
 	arrival 3450
 	habitable 3450
-	belt 1179 3
+	belt 1179
+	haze _menu/haze-67
 	link Chyyra-Osolaa
 	link Pelaa-Muora
 	asteroids "large metal" 10 3.062
@@ -28572,7 +28578,6 @@ system Myiara-Nnesa
 	fleet "Medium Successor Freight" 1000
 	fleet "Successor Miners" 6000
 	fleet "Seineq Home" 1000
-	haze _menu/haze-67
 	object
 		sprite star/m-giant
 		period 10
@@ -28595,11 +28600,11 @@ system Myiara-Nnesa
 	object
 		sprite planet/browndwarf-t
 		distance 2804
-		period 1011.154
+		period 1011.15
 	object
 		sprite planet/neptune
 		distance 4811
-		period 2272.498
+		period 2272.49
 		object
 			sprite planet/miranda
 			distance 238
@@ -28607,7 +28612,7 @@ system Myiara-Nnesa
 	object
 		sprite planet/jupiter
 		distance 9120
-		period 5931.202
+		period 5931.20
 		object
 			sprite planet/desert4-b
 			distance 263
@@ -28615,7 +28620,7 @@ system Myiara-Nnesa
 	object
 		sprite planet/browndwarf-y
 		distance 11064
-		period 7925.354
+		period 7925.35
 		object
 			sprite planet/rock7-b
 			distance 293
@@ -28628,9 +28633,10 @@ system Myiara-Nnesa
 system Myruet-Kvelq
 	pos -104 1378
 	government Successor
-	attributes successor "ts border"
+	attributes "successor" "ts border"
 	arrival 1715
 	habitable 1715
+	haze _menu/haze-33
 	link Aaura-Kaska
 	asteroids "small rock" 27 4.785
 	asteroids "medium rock" 67 3.924
@@ -28646,7 +28652,6 @@ system Myruet-Kvelq
 	trade Medical 480
 	trade Metal 402
 	trade Plastic 272
-	haze _menu/haze-33
 	object
 		sprite star/f5
 		period 10
@@ -28670,96 +28675,6 @@ system Myruet-Kvelq
 		sprite planet/gas1
 		distance 3735.87
 		period 2205.54
-
-system N-14
-	hidden
-	shrouded
-	pos -957 1714
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 1250
-	habitable 1250
-	belt 1578 5
-	belt 2409 1
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "large metal" 2 4.844
-	fleet "Small Avgi Merchants" 36000
-	fleet "Large Avgi Merchants" 42000
-	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 6000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 42000
-	fleet "Small Aberrant" 12000
-	fleet "Large Aberrant" 18000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 15000
-	hazard "Predecessors Spatial Rift Intense" 30000
-	object
-		sprite star/g5-old
-		period 10
-	object
-		sprite planet/gas3-b
-		distance 8162
-		period 8342.57
-		object
-			sprite planet/rhea-b
-			distance 320
-			period 178.034
-
-system Na-23
-	hidden
-	shrouded
-	pos -1009 1645
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 135
-	belt 1511
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "small metal" 10 3.168
-	asteroids "medium metal" 1 4.205
-	asteroids "large metal" 3 4.262
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 6000
-	fleet "Large Dissonance Merchants" 9000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite star/m8
-		period 10
-	object
-		sprite planet/titan
-		distance 914
-		period 951.288
-	object
-		sprite planet/gas11
-		distance 1777
-		period 2578.83
-		object
-			sprite planet/tethys
-			distance 281
-			period 290.104
-		object
-			sprite planet/rock0
-			distance 436
-			period 344.136
-	object
-		sprite planet/gas12-b
-		distance 4450
-		period 10219.5
-		object
-			sprite planet/dust5-b
-			distance 333
-			period 159.032
 
 system Naos
 	pos -653 -396
@@ -28822,7 +28737,7 @@ system Naos
 	object
 		sprite planet/gas9
 		distance 3348.18
-		period 2141.10
+		period 2141.1
 		object
 			sprite planet/desert4
 			distance 231
@@ -28900,61 +28815,6 @@ system Naper
 			distance 286
 			period 23.8403
 
-system Ne-20
-	hidden
-	shrouded
-	pos -325 994
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 230
-	belt 1601 6
-	belt 1914 1
-	"jump range" 50
-	haze _menu/haze-tear
-	link Prelude
-	asteroids "small rock" 5 2.013
-	asteroids "large rock" 2 1.877
-	asteroids "small metal" 1 1.986
-	asteroids "medium metal" 3 1.55
-	minables neodymium 4 3.253
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Small Dissonance Merchants" 9000
-	fleet "Large Dissonance Merchants" 12000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Miners" 12000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 3000
-	fleet "Large Aberrant" 6000
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite star/m3
-		period 10
-	object
-		sprite planet/gas5-b
-		distance 862
-		period 667.508
-	object Nilokep
-		sprite planet/desert4-b
-		distance 2189
-		period 2701.24
-	object
-		sprite planet/gas4
-		distance 17942
-		period 63387.3
-		object
-			sprite planet/rock14-b
-			distance 241
-			period 97.914
-		object
-			sprite planet/tethys
-			distance 406
-			period 503.829
-
 system Nenia
 	pos -39.1297 467.242
 	government Uninhabited
@@ -29029,7 +28889,7 @@ system Nenia
 	object Slylandro
 		sprite planet/gas11
 		distance 3055
-		period 987.310
+		period 987.31
 		object
 			sprite planet/dust4-b
 			distance 249
@@ -29279,6 +29139,45 @@ system Nocte
 		distance 2260.97
 		period 3701.13
 
+system Nocturne
+	hidden
+	shrouded
+	pos -355.533 967.045
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1448
+	"jump range" 60
+	haze _menu/haze-tear
+	link Melody
+	asteroids "small rock" 3 3.139
+	asteroids "small metal" 3 2.713
+	fleet "Small Avgi Merchants" 7200
+	fleet "Large Avgi Merchants" 12000
+	fleet "Small Dissonance Merchants" 4200
+	fleet "Large Dissonance Merchants" 8400
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 4200
+	fleet "Avgi Strike Group" 18000
+	fleet "Avgi Twilight Guard Logistics" 9000
+	fleet "Small Aberrant" 4200
+	fleet "Large Aberrant" 9000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 15000
+	hazard "Predecessors Spatial Rift Intense" 42000
+	object
+		sprite planet/browndwarf-t-rogue
+	object
+		sprite planet/europa-b
+		distance 911
+		period 1099.86
+	object
+		sprite planet/gas8-b
+		distance 3246
+		period 7397.46
+
 system Nona
 	pos 166 558
 	government Uninhabited
@@ -29391,7 +29290,7 @@ system Nonet
 	object
 		sprite planet/gas10-b
 		distance 1895
-		period 2568.80
+		period 2568.8
 		object
 			sprite planet/dust7-b
 			distance 232
@@ -29538,40 +29437,6 @@ system Nunki
 			distance 646
 			period 66.2404
 
-system O-16
-	hidden
-	shrouded
-	pos -193 1144
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1487
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "medium rock" 7 3.937
-	asteroids "large rock" 1 4.043
-	fleet "Small Avgi Merchants" 7200
-	fleet "Large Avgi Merchants" 12000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 4200
-	fleet "Avgi Strike Group" 18000
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 9000
-	hazard "Predecessors Base Spatial Decay" 900
-	hazard "Predecessors Spatial Rift Weak" 12000
-	object
-		sprite planet/browndwarf-y-rogue
-	object
-		sprite planet/gas3-b
-		distance 3921.17
-		period 9821.62
-		object
-			sprite planet/oberon
-			distance 317
-			period 347.603
-
 system O-3184
 	pos 1100.4 -646.047
 	government Uninhabited
@@ -29581,6 +29446,7 @@ system O-3184
 	belt 1119
 	"jump range" 70
 	haze _menu/haze-coal
+	"starfield density" 0.1
 	link E-9182
 	link U-5188
 	asteroids "medium rock" 7 6.75
@@ -29590,7 +29456,6 @@ system O-3184
 	fleet "Iije (Uninterested)" 700
 	fleet "Iije (Swarming)" 900
 	fleet "Iije (Surveillance)" 700
-	"starfield density" .1
 	object
 		sprite star/m3
 		period 10
@@ -29776,12 +29641,13 @@ system Oihaug
 system Ojstaan-Sola
 	pos 72 1379
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 625
 	habitable 625
+	haze _menu/haze-33
+	link Mosaa-Iyra
 	link Stiidej-Nnesa
 	link Uuoru-Kella
-	link Mosaa-Iyra
 	asteroids "small rock" 4 2.215
 	asteroids "medium rock" 32 3.553
 	asteroids "large rock" 29 3.887
@@ -29807,7 +29673,6 @@ system Ojstaan-Sola
 	fleet "Medium Successor Freight" 1200
 	fleet "Small Successor Transport" 1200
 	fleet "Myurej Home" 1000
-	haze _menu/haze-33
 	object
 		sprite star/g5
 		period 10
@@ -29839,7 +29704,7 @@ system Ojstaan-Sola
 	object
 		sprite planet/jupiter
 		distance 4488.75
-		period 2194.731
+		period 2194.73
 		object
 			sprite planet/dust7
 			distance 283
@@ -29982,7 +29847,7 @@ system Oosuoro
 		period 13480.5
 
 system Opera
-	pos -648 1408
+	pos -904.673 1117.7
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1400
@@ -29990,7 +29855,7 @@ system Opera
 	belt 1589 7
 	belt 1614 9
 	haze _menu/haze-67
-	link Serenade
+	link Anthem
 	asteroids "medium rock" 1 4.185
 	asteroids "large rock" 3 4.253
 	asteroids "small metal" 11 4.388
@@ -30025,7 +29890,7 @@ system Opera
 	object
 		sprite planet/gas3-b
 		distance 2767
-		period 1556.00
+		period 1556
 		object
 			sprite planet/rock17-b
 			distance 298
@@ -30038,6 +29903,60 @@ system Opera
 			sprite planet/dust7
 			distance 512
 			period 437.931
+
+system Oratorio
+	hidden
+	shrouded
+	pos -103.183 1158.71
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 230
+	belt 1601 6
+	belt 1914 1
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "small rock" 5 2.013
+	asteroids "large rock" 2 1.877
+	asteroids "small metal" 1 1.986
+	asteroids "medium metal" 3 1.55
+	minables neodymium 4 3.253
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 9000
+	fleet "Large Dissonance Merchants" 12000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Miners" 12000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite star/m3
+		period 10
+	object
+		sprite planet/gas5-b
+		distance 862
+		period 667.508
+	object Nilokep
+		sprite planet/desert4-b
+		distance 2189
+		period 2701.24
+	object
+		sprite planet/gas4
+		distance 17942
+		period 63387.3
+		object
+			sprite planet/rock14-b
+			distance 241
+			period 97.914
+		object
+			sprite planet/tethys
+			distance 406
+			period 503.829
 
 system Orbona
 	pos -735.99 -97.2491
@@ -30170,7 +30089,7 @@ system Orvala
 	object
 		sprite planet/rock3
 		distance 1695.94
-		period 1225.10
+		period 1225.1
 	object
 		sprite planet/gas15-b
 		distance 2258.3
@@ -30183,12 +30102,14 @@ system Orvala
 system Osolaa-Uuoru
 	pos -446 1453
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 5000
 	habitable 13720
+	haze _menu/haze-none
+	"starfield density" 0.4
 	link Maspa-Cavaasa
-	link Raaqa-Ryuit
 	link Maspa-Mavra
+	link Raaqa-Ryuit
 	asteroids "small rock" 8 7
 	asteroids "large rock" 7 8
 	trade Clothing 284
@@ -30201,8 +30122,6 @@ system Osolaa-Uuoru
 	trade Medical 443
 	trade Metal 386
 	trade Plastic 331
-	haze _menu/haze-none
-	"starfield density" 0.4
 	object
 		sprite star/o0
 	object Maspa-Viir-Kella
@@ -30291,17 +30210,72 @@ system Ossipago
 		distance 3674.15
 		period 1486.78
 
+system Ostinato
+	hidden
+	shrouded
+	pos -253.785 916.974
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 135
+	belt 1511
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "small metal" 10 3.168
+	asteroids "medium metal" 1 4.205
+	asteroids "large metal" 3 4.262
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 6000
+	fleet "Large Dissonance Merchants" 9000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 7200
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 1800
+	object
+		sprite star/m8
+		period 10
+	object
+		sprite planet/titan
+		distance 914
+		period 951.288
+	object
+		sprite planet/gas11
+		distance 1777
+		period 2578.83
+		object
+			sprite planet/tethys
+			distance 281
+			period 290.104
+		object
+			sprite planet/rock0
+			distance 436
+			period 344.136
+	object
+		sprite planet/gas12-b
+		distance 4450
+		period 10219.5
+		object
+			sprite planet/dust5-b
+			distance 333
+			period 159.032
+
 system Oublaa-Khora
 	pos 51 1162
 	government Uninhabited
-	attributes predecessor
+	attributes "predecessor"
 	arrival 2160
 	habitable 2160
 	"jump range" 50
+	haze _menu/haze-tear
+	link Kasii-Sola
 	asteroids "small rock" 1 2
 	asteroids "small metal" 2 3
 	hazard "Predecessors Base Spatial Decay" 600
-	haze _menu/haze-tear
 	object
 		sprite star/g0-old
 	object Myiara-Aret-Iir
@@ -30360,36 +30334,65 @@ system "Over the Rainbow"
 			distance 75
 			period 12.1799
 
-system P-31
+system Overture
 	hidden
 	shrouded
-	pos -472 1070
+	pos -555.438 1264.66
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
-	habitable 100
-	belt 1352
+	habitable 230
+	belt 1023
 	"jump range" 50
 	haze _menu/haze-tear
-	link K-39
-	asteroids "medium metal" 6 3.29
-	fleet "Small Avgi Merchants" 36000
+	link Antiphon
+	asteroids "medium rock" 1 1.608
+	asteroids "large rock" 2 1.464
+	asteroids "small metal" 1 1.344
+	asteroids "medium metal" 7 1.416
+	asteroids "large metal" 3 2.28
+	minables silver 3 2.759
+	fleet "Small Avgi Merchants" 24000
 	fleet "Large Avgi Merchants" 42000
-	fleet "Small Dissonance Merchants" 24000
-	fleet "Large Dissonance Merchants" 36000
+	fleet "Avgi Miners" 14400
 	fleet "Avgi Scouts" 12000
-	fleet "Avgi Patrol" 9000
-	fleet "Avgi Strike Group" 24000
-	fleet "Avgi Twilight Guard Logistics" 45000
-	fleet "Small Aberrant" 12000
-	fleet "Large Aberrant" 18000
-	hazard "Predecessors Base Spatial Decay" 2700
+	fleet "Avgi Patrol" 18000
+	fleet "Avgi Strike Group" 36000
+	fleet "Avgi Twilight Guard Logistics" 12000
+	fleet "Small Aberrant" 9000
+	fleet "Large Aberrant" 12000
+	hazard "Predecessors Base Spatial Decay" 2400
 	object
-		sprite planet/browndwarf-l-rogue
+		sprite star/m3
+		period 10
 	object
-		sprite planet/tethys-b
-		distance 1783
-		period 3011.52
+		sprite planet/ice1
+		distance 502
+		period 296.654
+		object
+			sprite planet/rock14-b
+			distance 216
+			period 83.08
+	object
+		sprite planet/rock20
+		distance 1053
+		period 901.236
+	object
+		sprite planet/gas1
+		distance 3416
+		period 5265.9
+		object
+			sprite planet/ice0-b
+			distance 465
+			period 379.036
+	object
+		sprite planet/gas14-b
+		distance 5220
+		period 9947.22
+		object
+			sprite planet/ice8
+			distance 241
+			period 141.425
 
 system Paeli
 	pos 129 497
@@ -30433,7 +30436,7 @@ system Paeli
 	object
 		sprite planet/desert4-b
 		distance 275
-		period 407.890
+		period 407.89
 	object
 		sprite planet/cloud3
 		distance 546.89
@@ -30567,7 +30570,7 @@ system Parca
 	object
 		sprite planet/miranda
 		distance 216.344
-		period 34.2020
+		period 34.202
 	object
 		sprite planet/gas14
 		distance 587.834
@@ -30647,11 +30650,11 @@ system "Paru Paru"
 	object
 		sprite planet/lava3
 		distance 1289.95
-		period 262.080
+		period 262.08
 	object
 		sprite planet/rock9
 		distance 1791.24
-		period 428.850
+		period 428.85
 	object
 		sprite planet/gas2
 		distance 2311.88
@@ -30708,14 +30711,8 @@ system Patir
 	fleet Ka'sei 300
 	hazard "Patir Black Hole Event Horizon" 1
 	hazard "Ember Waste Base Heat" 100
-		to spawn
-			not "ka'het: beyond Patir"
 	hazard "Ember Waste Base Storm" 9000
-		to spawn
-			not "ka'het: beyond Patir"
 	hazard "Beyond Patir Shield Eraser" 1
-		to spawn
-			has "ka'het: beyond Patir"
 	object
 		sprite star/patir
 		period 1
@@ -30729,7 +30726,7 @@ system Patir
 	object
 		sprite planet/gas2-b
 		distance 2866.29
-		period 868.070
+		period 868.07
 		object
 			sprite planet/rock17-b
 			distance 203
@@ -30793,7 +30790,7 @@ system Pbelnep
 	object
 		sprite planet/rock10-b
 		distance 1043
-		period 500.400
+		period 500.4
 	object
 		sprite planet/mars-b
 		distance 1452
@@ -30956,7 +30953,7 @@ system Pearl
 	object
 		sprite planet/ice8-b
 		distance 2277.27
-		period 1229.50
+		period 1229.5
 
 system "Pedita Pri"
 	pos 207.333 -936
@@ -30991,7 +30988,7 @@ system "Pedita Pri"
 	object
 		sprite planet/rock11
 		distance 725
-		period 77.9680
+		period 77.968
 	object
 		sprite planet/luna-b
 		distance 1943
@@ -31035,11 +31032,12 @@ system "Pedita Sec"
 system Pelaa-Muora
 	pos -168 1322
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 2895
 	habitable 2895
 	belt 1841 4
 	belt 1916 3
+	haze _menu/haze-33
 	link Aaura-Kaska
 	link Chyyra-Osolaa
 	link Myiara-Nnesa
@@ -31067,7 +31065,6 @@ system Pelaa-Muora
 	fleet "Light Successor Freight" 1200
 	fleet "Successor Miners" 600
 	fleet "Small New Houses" 1400
-	haze _menu/haze-33
 	object
 		sprite star/f-dwarf
 		distance 161.974
@@ -31104,7 +31101,7 @@ system Pelaa-Muora
 	object
 		sprite planet/gas4-b
 		distance 6701
-		period 1925.801
+		period 1925.80
 
 system Pelubta
 	pos -757.587 575.051
@@ -31234,7 +31231,7 @@ system Peragenor
 	object
 		sprite planet/rock4
 		distance 355.18
-		period 57.6110
+		period 57.611
 	object
 		sprite planet/desert9
 		distance 952.27
@@ -31470,7 +31467,7 @@ system Persitar
 	object
 		sprite planet/lava5
 		distance 825.017
-		period 134.050
+		period 134.05
 
 system Phact
 	pos -375 -191
@@ -31721,7 +31718,7 @@ system Phurad
 	object
 		sprite planet/dust3-b
 		distance 2639.02
-		period 1650.10
+		period 1650.1
 
 system Piadenli
 	pos 318.817 -338.83
@@ -31873,7 +31870,7 @@ system Pinnacle
 		period 1463.77
 	object
 		sprite planet/gas1
-		distance 5725.10
+		distance 5725.1
 		period 2868.06
 		object "Alonis Observatory"
 			sprite planet/station-telescope-a1
@@ -31935,7 +31932,7 @@ system Plort
 	object
 		sprite planet/gas10
 		distance 1546.5
-		period 1359.90
+		period 1359.9
 	object
 		sprite planet/gas2-b
 		distance 2335.71
@@ -32194,7 +32191,7 @@ system Porrima
 	object
 		sprite planet/gas6-b
 		distance 2851.64
-		period 2209.50
+		period 2209.5
 		object
 			sprite planet/dust0
 			distance 294
@@ -32231,7 +32228,7 @@ system "Porta Terra"
 
 system Postlude
 	shrouded
-	pos -71 1156
+	pos -708.338 1596.66
 	government Uninhabited
 	attributes "tangled shroud"
 	arrival 500
@@ -32293,7 +32290,7 @@ system Postverta
 	object Fertriery
 		sprite planet/fog0
 		distance 814
-		period 799.520
+		period 799.52
 		object
 			sprite planet/dust4
 			distance 202
@@ -32390,7 +32387,7 @@ system Prakacha'a
 system Prelude
 	hidden
 	shrouded
-	pos -419 955
+	pos -457.33 1001.21
 	government "Avgi (Dissonance)"
 	attributes "avgi" "avgi diaspora" "giant star" "notable star" "tangled shroud"
 	arrival 2300
@@ -32400,8 +32397,6 @@ system Prelude
 	belt 1664
 	"jump range" 50
 	haze _menu/haze-twilight-thin
-	link Ne-20
-	link Si-28
 	asteroids "small rock" 3 4.111
 	asteroids "medium rock" 5 3.953
 	asteroids "large rock" 1 4.585
@@ -32756,7 +32751,7 @@ system Pukako
 system Quartet
 	pos -210 820
 	government Uninhabited
-	attributes "ember waste" "twilight" "notable star" "nova"
+	attributes "ember waste" "notable star" "nova" "twilight"
 	arrival 500
 	ramscoop
 		universal 0
@@ -32840,312 +32835,312 @@ system Quaru
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 21
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 32
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 44
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 53
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 62
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 66
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 73
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 87
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 95
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 104
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 116
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 125
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 134
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 149
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 185
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 197
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 207
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 218
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 231
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 800
-		period 349.820
+		period 349.82
 		offset 244
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 20
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 40
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 60
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 80
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 100
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 120
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 140
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 160
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 240
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 260
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 280
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 300
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 320
 	object "Ring of Friendship"
 		sprite planet/ringworld
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 340
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 29
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 38
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 42
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 55
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 64
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 78
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 92
 	object
 		sprite planet/panels5
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 106
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 120
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 132
 	object
 		sprite planet/panels1
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 145
 	object
 		sprite planet/panels2
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 198
 	object
 		sprite planet/panels3
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 212
 	object
 		sprite planet/panels4
 			scale 0.5
 		distance 830
-		period 349.820
+		period 349.82
 		offset 237
 
 system Queri
@@ -33183,49 +33178,49 @@ system Queri
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 20
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 35
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 50
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 105
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 235
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 250
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 335
 
 system Quintessence
@@ -33314,7 +33309,7 @@ system Quintet
 			period 191.571
 	object
 		sprite planet/gas11
-		distance 2938.60
+		distance 2938.6
 		period 2878.55
 		object
 			sprite planet/dust3
@@ -33344,9 +33339,10 @@ system Quintet
 system Raaqa-Ryuit
 	pos -338 1354
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 1080
 	habitable 1080
+	haze _menu/haze-33
 	link Chyyra-Osolaa
 	link Luue-Saqru
 	link Osolaa-Uuoru
@@ -33367,7 +33363,6 @@ system Raaqa-Ryuit
 	fleet "Small Successor Transport" 1100
 	fleet "Large New Houses" 5000
 	fleet "Kaatrij Home" 1500
-	haze _menu/haze-33
 	object
 		sprite star/g0
 	object
@@ -33438,7 +33433,7 @@ system Rajak
 	object
 		sprite planet/cloud3-b
 		distance 565.64
-		period 463.130
+		period 463.13
 	object
 		sprite planet/gas4
 		distance 1331.89
@@ -33642,7 +33637,7 @@ system "Rati Cal"
 	object
 		sprite planet/gas7
 		distance 1204.29
-		period 810.890
+		period 810.89
 		object
 			sprite planet/dust1-b
 			distance 269
@@ -33713,7 +33708,7 @@ system "Ravu Kon"
 	object Sopoyra
 		sprite planet/dust5
 		distance 4673.79
-		period 1807.50
+		period 1807.5
 	object
 		sprite planet/gas8
 		distance 6110.71
@@ -33726,6 +33721,49 @@ system "Ravu Kon"
 			sprite planet/rock3-b
 			distance 275
 			period 24.2759
+
+system Refrain
+	hidden
+	shrouded
+	pos -353.268 1253.88
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1137
+	"jump range" 50
+	haze _menu/haze-tear
+	link Fantasia
+	asteroids "small rock" 2 4.644
+	asteroids "large rock" 8 3.51
+	asteroids "small metal" 3 3.564
+	asteroids "large metal" 1 3.672
+	minables titanium 2 5.388
+	minables copper 8 4.361
+	fleet "Small Avgi Merchants" 36000
+	fleet "Large Avgi Merchants" 42000
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Scouts" 12000
+	fleet "Avgi Patrol" 9000
+	fleet "Avgi Strike Group" 24000
+	fleet "Avgi Twilight Guard Logistics" 48000
+	fleet "Small Aberrant" 12000
+	fleet "Large Aberrant" 18000
+	hazard "Predecessors Base Spatial Decay" 2700
+	object
+		sprite planet/browndwarf-t-rogue
+	object
+		sprite planet/rock14
+		distance 843
+		period 979.042
+	object
+		sprite planet/gas6-b
+		distance 4538
+		period 12228
+		object
+			sprite planet/oberon
+			distance 364
+			period 427.707
 
 system Regor
 	pos -702 -335
@@ -33765,7 +33803,7 @@ system Regor
 	object Windblain
 		sprite planet/ocean7
 		distance 519.08
-		period 223.000
+		period 223
 	object
 		sprite planet/luna
 		distance 890.64
@@ -33830,7 +33868,7 @@ system Regulus
 	object
 		sprite planet/gas15-b
 		distance 774.96
-		period 103.140
+		period 103.14
 		object
 			sprite planet/rock3
 			distance 186
@@ -33909,7 +33947,7 @@ system Relifer
 	object
 		sprite planet/cloud0-b
 		distance 467.7
-		period 129.240
+		period 129.24
 		object
 			sprite planet/dust7-b
 			distance 134
@@ -34009,14 +34047,15 @@ system Remembrance
 			period 13.2191
 
 system Rhapsody
-	pos -281 1177
+	pos -775.814 1349.23
 	government Uninhabited
 	attributes "outer limits"
 	arrival 1080
 	habitable 1080
 	belt 1720
 	haze _menu/haze-33
-	link Acapella
+	link Concerto
+	link Leitmotif
 	asteroids "small rock" 11 3.229
 	asteroids "medium rock" 3 3.478
 	asteroids "large rock" 10 3.478
@@ -34043,7 +34082,7 @@ system Rhapsody
 	object
 		sprite planet/lava1-b
 		distance 1457
-		period 676.920
+		period 676.92
 	object
 		sprite planet/gas5-b
 		distance 2699
@@ -34184,7 +34223,7 @@ system Ritilas
 	object
 		sprite planet/gas0
 		distance 690
-		period 231.590
+		period 231.59
 		object
 			sprite planet/callisto
 			distance 301
@@ -34266,8 +34305,8 @@ system Rivulet
 		period 1832.08
 	object
 		sprite planet/browndwarf-l
-		distance 8928.20
-		period 7194.40
+		distance 8928.2
+		period 7194.4
 
 system Rota
 	pos 193.25 -1029.75
@@ -34484,7 +34523,7 @@ system Rutilicus
 	object
 		sprite planet/rock13-b
 		distance 864.75
-		period 406.870
+		period 406.87
 	object
 		sprite planet/gas14
 		distance 1503.91
@@ -34505,39 +34544,6 @@ system Rutilicus
 			sprite planet/rock0
 			distance 356
 			period 33.1083
-
-system S-32
-	hidden
-	shrouded
-	pos -538 1058
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	"jump range" 50
-	haze _menu/haze-tear
-	asteroids "small metal" 1 1.584
-	minables copper 3 1.851
-	fleet "Small Avgi Merchants" 4200
-	fleet "Large Avgi Merchants" 8400
-	fleet "Dissonance Miners" 12000
-	fleet "Small Dissonance Merchants" 4200
-	fleet "Large Dissonance Merchants" 8400
-	fleet "Dissonance Miners" 12000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 7200
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 8400
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite planet/browndwarf-y-rogue
-	object
-		sprite planet/gas14
-		distance 3460.45
-		period 8142.53
 
 system Sabik
 	pos -675 379
@@ -34582,7 +34588,7 @@ system Sabik
 	object Longjump
 		sprite planet/forest6-b
 		distance 647.5
-		period 263.620
+		period 263.62
 	object
 		sprite planet/gas4-b
 		distance 1280.19
@@ -34693,11 +34699,11 @@ system Sadalmelik
 	object Humanika
 		sprite planet/ocean7
 		distance 1298.94
-		period 452.180
+		period 452.18
 	object
 		sprite planet/uranus-b
 		distance 1947.35
-		period 830.030
+		period 830.03
 		object Grakhord
 			sprite planet/ice7
 			distance 253
@@ -34942,7 +34948,7 @@ system Sail
 			period 90
 	object
 		sprite planet/gas4-b
-		distance 5258.20
+		distance 5258.2
 		period 4213.86
 		object
 			sprite planet/station-depot-a0
@@ -35161,7 +35167,7 @@ system Sargas
 	object Trinket
 		sprite planet/ocean7
 		distance 1013.5
-		period 412.270
+		period 412.27
 	object
 		sprite planet/oberon
 		distance 2055.94
@@ -35702,7 +35708,7 @@ system Seketra
 	object
 		sprite planet/ice2-b
 		distance 1126.26
-		period 733.370
+		period 733.37
 	object
 		sprite planet/gas3
 		distance 2033.62
@@ -35924,7 +35930,7 @@ system "Sera Natta"
 	object
 		sprite planet/desert8-b
 		distance 452.155
-		period 70.2150
+		period 70.215
 	object
 		sprite planet/lava6
 		distance 868.284
@@ -35947,7 +35953,7 @@ system "Sera Natta"
 		period 985.582
 
 system Serenade
-	pos -594 1331
+	pos -845.094 1211.69
 	government Uninhabited
 	attributes "outer limits"
 	arrival 2160
@@ -35957,9 +35963,7 @@ system Serenade
 	haze _menu/haze-67
 	link Anthem
 	link Cantata
-	link Chorale
 	link Concerto
-	link Opera
 	asteroids "small rock" 7 1.706
 	asteroids "medium rock" 4 1.339
 	asteroids "large rock" 3 1.793
@@ -36061,9 +36065,9 @@ system Sextet
 	pos -127 663
 	government Uninhabited
 	attributes "ember waste" "twilight"
+	arrival 745
 	ramscoop
 		multiplier 1.5
-	arrival 745
 	habitable 745
 	belt 1934 6
 	belt 2313 6
@@ -36120,7 +36124,7 @@ system Sextet
 	object "Ember Twilight"
 		sprite planet/wormhole-red
 		distance 7161
-		period 8880.60
+		period 8880.6
 
 system Shaula
 	pos -460 527
@@ -36315,76 +36319,6 @@ system "Shini Bori"
 			distance 333
 			period 22.7854
 
-system Si-28
-	hidden
-	shrouded
-	pos -491 1004
-	government Uninhabited
-	attributes "tangled shroud"
-	arrival 500
-	habitable 100
-	belt 1086
-	"jump range" 50
-	haze _menu/haze-tear
-	link Prelude
-	asteroids "small rock" 3 1.994
-	asteroids "medium rock" 2 3.128
-	asteroids "large rock" 3 2.893
-	asteroids "small metal" 3 3.715
-	asteroids "large metal" 1 3.441
-	minables copper 6 5.83
-	fleet "Small Avgi Merchants" 8400
-	fleet "Large Avgi Merchants" 16800
-	fleet "Small Dissonance Merchants" 4200
-	fleet "Large Dissonance Merchants" 8400
-	fleet "Dissonance Miners" 9000
-	fleet "Small Dissonance Pirates" 36000
-	fleet "Avgi Scouts" 9000
-	fleet "Avgi Patrol" 2700
-	fleet "Avgi Strike Group" 9000
-	fleet "Avgi Twilight Guard Logistics" 9000
-	fleet "Small Aberrant" 4200
-	fleet "Large Aberrant" 8400
-	hazard "Predecessors Base Spatial Decay" 1800
-	object
-		sprite planet/browndwarf-t-rogue
-	object
-		sprite planet/ice7-b
-		distance 960.464
-		period 1190.64
-	object
-		sprite planet/gas12-b
-		distance 3120.92
-		period 6974.05
-	object
-		sprite planet/gas4-b
-		distance 4760
-		period 13136.2
-		object
-			sprite planet/desert4
-			distance 252
-			period 189.24
-		object
-			sprite planet/dust0
-			distance 374
-			period 445.453
-	object
-		sprite planet/gas9-b
-		distance 9973
-		period 39838.1
-		object
-			sprite planet/dust0-b
-			distance 235
-			period 221.869
-	object
-		sprite planet/gas11-b
-		distance 15154
-		period 74619.2
-		object
-			sprite planet/rock7
-			distance 270
-			period 209.873
-
 system Si'yak'ku
 	pos -329.235 -760.435
 	government Wanderer
@@ -36552,11 +36486,11 @@ system Silikatakfar
 	object
 		sprite planet/miranda
 		distance 155.41
-		period 37.5910
+		period 37.591
 	object "Sasirka Gatru"
 		sprite planet/rock6
 		distance 445.293
-		period 182.320
+		period 182.32
 		object
 			sprite planet/dust7
 			distance 140
@@ -36621,7 +36555,7 @@ system "Silver Bell"
 	object
 		sprite planet/gas4-b
 		distance 615.1
-		period 185.680
+		period 185.68
 	object
 		sprite planet/tethys
 		distance 1195.71
@@ -36712,7 +36646,7 @@ system "Silver String"
 	object
 		sprite planet/gas11-b
 		distance 2649.46
-		period 1659.90
+		period 1659.9
 		object
 			sprite planet/dust0
 			distance 253
@@ -36773,7 +36707,7 @@ system Similisti
 	object
 		sprite planet/cloud5-b
 		distance 813.65
-		period 282.490
+		period 282.49
 	object "Sapira Mereti"
 		sprite planet/rock13
 		distance 1088.29
@@ -37122,7 +37056,7 @@ system Sobarati
 	object
 		sprite planet/rock7-b
 		distance 247.469
-		period 26.8840
+		period 26.884
 	object
 		sprite planet/gas14
 		distance 1008.08
@@ -37196,15 +37130,15 @@ system Sol
 	object
 		sprite planet/mercury
 		distance 289.647
-		period 60.0000
+		period 60
 	object
 		sprite planet/venus
 		distance 533.534
-		period 150.000
+		period 150
 	object Earth
 		sprite planet/earth
 		distance 965.669
-		period 365.250
+		period 365.25
 		object Luna
 			sprite planet/luna
 			distance 201.24
@@ -37216,7 +37150,7 @@ system Sol
 	object Jupiter
 		sprite planet/jupiter
 		distance 3339
-		period 2348.40
+		period 2348.4
 		object
 			sprite planet/io
 			distance 238.221
@@ -37565,7 +37499,7 @@ system Solifar
 		period 2104.34
 
 system Sonata
-	pos -708 1183
+	pos -750.483 969.039
 	government Uninhabited
 	attributes "outer limits"
 	arrival 980
@@ -37742,7 +37676,7 @@ system Span
 		period 5740.05
 	object
 		sprite planet/gas17
-		distance 5749.90
+		distance 5749.9
 		period 8221.37
 		object
 			sprite planet/lava0
@@ -38092,12 +38026,12 @@ system Stercutus
 	object
 		sprite planet/gas14
 		distance 2557.67
-		period 1305.80
+		period 1305.8
 
 system Stiidej-Nnesa
 	pos -13 1358
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 4020
 	habitable 4020
 	link Aaura-Kaska
@@ -38186,7 +38120,7 @@ system Stream
 	object
 		sprite planet/rock0
 		distance 442.302
-		period 62.3610
+		period 62.361
 	object
 		sprite planet/cloud1-b
 		distance 2601.19
@@ -38456,7 +38390,7 @@ system Supra
 			period 384.135
 
 system Symphony
-	pos -479 1222
+	pos -702.567 1188.78
 	government "Avgi (Consonance)"
 	attributes "avgi" "avgi diaspora" "outer limits"
 	arrival 500
@@ -38530,7 +38464,7 @@ system Symphony
 	object
 		sprite planet/gas4-b
 		distance 6120.6
-		period 9029.10
+		period 9029.1
 		object
 			sprite planet/dust3
 			distance 267
@@ -38602,7 +38536,7 @@ system Tailwind
 	object
 		sprite planet/gas14
 		distance 2014
-		period 1270.30
+		period 1270.3
 
 system Tais
 	pos -346 381
@@ -38654,7 +38588,7 @@ system Tais
 	object
 		sprite planet/rock16-b
 		distance 814.7
-		period 164.430
+		period 164.43
 	object
 		sprite planet/rock3-b
 		distance 1915.66
@@ -38841,7 +38775,7 @@ system Tap
 	object Alathil
 		sprite planet/cloud5
 		distance 3356.65
-		period 1100.10
+		period 1100.1
 		object
 			sprite planet/rock17
 			distance 164
@@ -38901,7 +38835,7 @@ system Tarazed
 	object Wayfarer
 		sprite planet/cloud2
 		distance 1221.26
-		period 489.760
+		period 489.76
 		object Echo
 			sprite planet/dust3
 			distance 184
@@ -38976,7 +38910,7 @@ system Tebuteb
 	object
 		sprite planet/gas13
 		distance 1300.7
-		period 800.100
+		period 800.1
 	object
 		sprite planet/gas12
 		distance 2511.99
@@ -39069,7 +39003,7 @@ system Tejat
 	object
 		sprite planet/lava4-b
 		distance 444.026
-		period 107.370
+		period 107.37
 		object
 			sprite planet/lava2
 			distance 140
@@ -39157,7 +39091,7 @@ system Terminus
 	object "Ember Threshold"
 		sprite planet/wormhole-red
 		distance 2077.64
-		period 1229.00
+		period 1229
 
 system "Terra Incognita"
 	pos 9921.5 7086.5
@@ -39184,7 +39118,7 @@ system "Terra Incognita"
 	object Ruin
 		sprite planet/ocean9
 		distance 461.84
-		period 187.150
+		period 187.15
 	object
 		sprite planet/cloud8
 		distance 862.65
@@ -39346,7 +39280,7 @@ system "Thshybo Le"
 	object
 		sprite planet/rock5
 		distance 474.146
-		period 73.0050
+		period 73.005
 	object
 		sprite planet/rock10
 		distance 1315.6
@@ -39453,6 +39387,71 @@ system Tide
 			sprite planet/rock17
 			distance 208.383
 			period 221.64
+
+system Toccata
+	hidden
+	shrouded
+	pos -529.833 1123.96
+	government Uninhabited
+	attributes "tangled shroud"
+	arrival 500
+	habitable 100
+	belt 1565 2
+	belt 2323 10
+	belt 2984 7
+	"jump range" 50
+	haze _menu/haze-tear
+	asteroids "small rock" 29 3.289
+	asteroids "medium rock" 6 4.306
+	asteroids "large rock" 8 5.741
+	asteroids "small metal" 1 4.186
+	asteroids "medium metal" 16 5.382
+	asteroids "large metal" 1 5.681
+	minables aluminum 4 7.173
+	minables silicon 9 6.889
+	fleet "Small Avgi Merchants" 4200
+	fleet "Large Avgi Merchants" 8400
+	fleet "Small Dissonance Merchants" 6000
+	fleet "Large Dissonance Merchants" 9600
+	fleet "Small Dissonance Pirates" 36000
+	fleet "Avgi Miners" 12000
+	fleet "Avgi Scouts" 9000
+	fleet "Avgi Patrol" 2700
+	fleet "Avgi Strike Group" 9000
+	fleet "Avgi Twilight Guard Logistics" 6000
+	fleet "Small Aberrant" 3000
+	fleet "Large Aberrant" 6000
+	hazard "Predecessors Base Spatial Decay" 900
+	hazard "Predecessors Spatial Rift Weak" 30000
+	object
+		sprite planet/browndwarf-l-rogue
+		distance 272
+		period 180
+		offset 180
+	object
+		sprite planet/browndwarf-y-rogue
+		distance 272
+		period 180
+	object
+		sprite planet/gas7-hot
+		distance 1531
+		period 2396.19
+		object
+			sprite planet/rock3-b
+			distance 231
+			period 132.715
+	object
+		sprite planet/gas5
+		distance 3192.73
+		period 7216.12
+		object
+			sprite planet/luna
+			distance 293
+			period 189.584
+	object
+		sprite planet/rock0
+		distance 7459.16
+		period 25768.8
 
 system Torbab
 	pos -949.587 490.051
@@ -39634,7 +39633,7 @@ system Tortor
 	object
 		sprite planet/rock18-b
 		distance 1259.4
-		period 842.750
+		period 842.75
 	object
 		sprite planet/gas13
 		distance 2240.61
@@ -39699,7 +39698,7 @@ system Trio
 			period 202.34
 	object
 		sprite planet/gas16
-		distance 3524.80
+		distance 3524.8
 		period 2715.82
 		object
 			sprite planet/rock7
@@ -39898,9 +39897,10 @@ system Turais
 system Tuur-Kella
 	pos -5 1269
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 5000
 	habitable 6300
+	haze _menu/haze-67
 	link Aaura-Kaska
 	link Stiidej-Nnesa
 	link Uuoru-Kella
@@ -39921,7 +39921,6 @@ system Tuur-Kella
 	fleet "Large Old Houses" 1400
 	fleet "Old Houses Surveillance" 2000
 	fleet "Chydiyi Home" 2500
-	haze _menu/haze-67
 	object
 		sprite star/b3
 	object
@@ -39976,7 +39975,7 @@ system Twirl
 	object
 		sprite planet/rock5-b
 		distance 312
-		period 31.1750
+		period 31.175
 	object
 		sprite planet/cloud8-b
 		distance 944
@@ -39988,7 +39987,7 @@ system Twirl
 	object
 		sprite planet/desert5-b
 		distance 1431
-		period 306.220
+		period 306.22
 	object
 		sprite planet/uranus-b
 		distance 2586
@@ -40007,6 +40006,7 @@ system U-5188
 	belt 1330
 	"jump range" 70
 	haze _menu/haze-none
+	"starfield density" 0.2
 	link O-3184
 	link V-2189
 	asteroids "small rock" 2 2.24
@@ -40016,7 +40016,6 @@ system U-5188
 	fleet "Iije (Uninterested)" 1600
 	fleet "Iije (Swarming)" 2000
 	fleet "Iije (Surveillance)" 1400
-	"starfield density" .2
 	object
 		sprite star/k5
 		period 10
@@ -40200,7 +40199,7 @@ system "Ula Mon"
 	object
 		sprite planet/rock5
 		distance 194.91
-		period 43.0250
+		period 43.025
 	object
 		sprite planet/ganymede
 		distance 365.32
@@ -40230,7 +40229,7 @@ system "Ula Mon"
 	object
 		sprite planet/gas8-b
 		distance 7288.57
-		period 9838.60
+		period 9838.6
 		object
 			sprite planet/rock0
 			distance 191
@@ -40273,7 +40272,7 @@ system "Ultima Thule"
 	object
 		sprite planet/europa-b
 		distance 403.41
-		period 64.0560
+		period 64.056
 	object
 		sprite planet/desert7-b
 		distance 824.9
@@ -40474,7 +40473,7 @@ system Unukalhai
 	object
 		sprite planet/ocean0
 		distance 1146.86
-		period 621.420
+		period 621.42
 		object
 			sprite planet/lava2
 			distance 171
@@ -40570,7 +40569,7 @@ system Uttna
 	object
 		sprite planet/dust6
 		distance 374
-		period 52.8210
+		period 52.821
 	object
 		sprite planet/rock4
 		distance 1068
@@ -40595,14 +40594,15 @@ system Uttna
 system Uuoru-Kella
 	pos 63 1317
 	government "Old Houses"
-	attributes successor
+	attributes "successor"
 	arrival 2300
 	habitable 2300
-	belt 1631 6
+	belt 1631
+	haze _menu/haze-67
 	link Ojstaan-Sola
-	link Valkraa-Uuoru
-	link Vade-Staja
 	link Tuur-Kella
+	link Vade-Staja
+	link Valkraa-Uuoru
 	asteroids "small metal" 14 4.805
 	asteroids "medium metal" 146 4.93
 	asteroids "large metal" 1 6.178
@@ -40623,7 +40623,6 @@ system Uuoru-Kella
 	fleet "Small Old Houses" 1000
 	fleet "Large Old Houses" 2000
 	fleet "Old Houses Surveillance" 1000
-	haze _menu/haze-67
 	object
 		sprite star/f3
 	object Aava-Aasa-Khora
@@ -40653,15 +40652,15 @@ system Uuoru-Kella
 			offset 32
 
 system Uuoru-Sossa
-	pos -23 984.13
+	pos -224.093 1022.14
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 2700
 	habitable 2700
 	"jump range" 50
+	haze _menu/haze-tear
 	hazard "Predecessors Base Spatial Decay" 100
 	hazard "Predecessors Spatial Rift Intense" 8000
-	haze _menu/haze-tear
 	object
 		sprite star/void-scar
 			scale 8.0
@@ -40817,13 +40816,13 @@ system V-2189
 	habitable 17370
 	belt 1985
 	haze _menu/haze-none
+	"starfield density" 0.1
 	link U-5188
 	asteroids "small rock" 1 5.74
 	asteroids "small metal" 6 7.4
 	asteroids "medium metal" 1 5.21
 	asteroids "large metal" 2 5.44
 	minables platinum 2 6.86
-	"starfield density" .1
 	object
 		sprite star/o0
 		distance 77.281
@@ -40869,9 +40868,10 @@ system V-2189
 system Vade-Staja
 	pos 152 1341
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 2560
 	habitable 2560
+	haze _menu/haze-67
 	link Khosa-Kaska
 	link Uuoru-Kella
 	link Valkraa-Uuoru
@@ -40899,7 +40899,6 @@ system Vade-Staja
 	fleet "Small Old Houses" 4000
 	fleet "Old Houses Surveillance" 7500
 	fleet "Sioeora Home" 2000
-	haze _menu/haze-67
 	object
 		sprite star/f0
 		period 10
@@ -40934,7 +40933,7 @@ system Vade-Staja
 	object
 		sprite planet/gas9
 		distance 4549
-		period 1466.847
+		period 1466.84
 
 system Vaiov
 	pos 631.5 -347
@@ -40977,9 +40976,10 @@ system Vaiov
 system Valkraa-Uuoru
 	pos 114 1257
 	government Successor
-	attributes successor
+	attributes "successor"
 	arrival 3651.37
 	habitable 3651.37
+	haze _menu/haze-67
 	link Uuoru-Kella
 	link Vade-Staja
 	trade Clothing 347
@@ -40997,7 +40997,6 @@ system Valkraa-Uuoru
 	fleet "Medium Successor Freight" 1400
 	fleet "Small Successor Transport" 2000
 	fleet "Chydiyi Home" 800
-	haze _menu/haze-67
 	object
 		sprite star/k0
 		distance 155.228
@@ -41025,8 +41024,8 @@ system Valkraa-Uuoru
 		period 650.273
 	object
 		sprite planet/gas1
-		distance 3859.251
-		period 1149.358
+		distance 3859.25
+		period 1149.35
 		object
 			sprite planet/dust7
 			distance 419.157
@@ -41038,7 +41037,7 @@ system Valkraa-Uuoru
 	object
 		sprite planet/gas12
 		distance 5626
-		period 2793.391
+		period 2793.39
 		object
 			sprite planet/ice0-b
 			distance 286
@@ -41079,18 +41078,18 @@ system Vanguwo
 		period 3940.43
 
 system Vasa-Oorua
-	pos 89.3947 1046.88
+	pos 74.1397 1036.71
 	government Uninhabited
-	attributes predecessor "tangled shroud"
+	attributes "predecessor" "tangled shroud"
 	arrival 1705
 	habitable 1705
 	"jump range" 50
-	hazard "Predecessors Base Spatial Decay" 400
-	hazard "Predecessors Spatial Rift Weak" 10000
 	haze _menu/haze-tear
 	asteroids "small rock" 2 5
 	asteroids "small metal" 1 5.5
 	minables tungsten 3 6.5
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
 	object
 		sprite star/g0
 	object
@@ -41356,7 +41355,7 @@ system Vindemiatrix
 	object
 		sprite planet/cloud0
 		distance 162.25
-		period 25.1550
+		period 25.155
 	object
 		sprite planet/rock4
 		distance 542.69
@@ -41581,6 +41580,7 @@ system W-3197
 	habitable 6300
 	belt 1887
 	haze _menu/haze-coal
+	"starfield density" 0.2
 	link G-719
 	link G-819
 	asteroids "small rock" 3 1
@@ -41591,7 +41591,6 @@ system W-3197
 	fleet "Iije (Uninterested)" 2000
 	fleet "Iije (Swarming)" 4000
 	fleet "Iije (Surveillance)" 2000
-	"starfield density" .2
 	object
 		sprite star/b3
 		period 10
@@ -41615,7 +41614,6 @@ system W-3197
 system "Wah Ki"
 	pos 14.9925 -612.792
 	government Hai
-	raid "Unfettered Hai Space Raid" 20
 	arrival 500
 	habitable 425
 	belt 1585
@@ -41652,6 +41650,7 @@ system "Wah Ki"
 	fleet "Large Hai Merchant (Human)" 14000
 	fleet "Small Human Merchants (Hai)" 18000
 	fleet "Large Human Merchants (Hai)" 28000
+	raid "Unfettered Hai Space Raid" 20
 	object
 		sprite star/k5
 		period 10
@@ -41778,7 +41777,7 @@ system "Wah Oh"
 	object Farwater
 		sprite planet/water0
 		distance 4021.38
-		period 1688.40
+		period 1688.4
 
 system "Wah Yoot"
 	pos 40.9382 -685.994
@@ -42154,7 +42153,7 @@ system Wei
 	object
 		sprite planet/gas3-b
 		distance 2438.44
-		period 2270.50
+		period 2270.5
 		object
 			sprite planet/lava0
 			distance 290
@@ -42230,7 +42229,7 @@ system Wezen
 	object Alfheim
 		sprite planet/forest0
 		distance 1768.53
-		period 571.470
+		period 571.47
 		object
 			sprite planet/ice0-b
 			distance 181
@@ -42299,7 +42298,7 @@ system Whirlwind
 			period 132.715
 	object
 		sprite planet/rock14-b
-		distance 5143.70
+		distance 5143.7
 		period 2813.89
 	object
 		sprite planet/browndwarf-y
@@ -42337,120 +42336,120 @@ system "World's End"
 		sprite "planet/ringworld broken right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 	object
 		sprite "planet/ringworld broken left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 20
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 35
 	object
 		sprite "planet/ringworld broken right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 50
 	object
 		sprite "planet/ringworld broken left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 70
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 90
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 105
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 120
 	object
 		sprite "planet/ringworld broken right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 140
 	object
 		sprite "planet/ringworld broken left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 160
 	object
 		sprite "planet/ringworld broken right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 180
 	object
 		sprite "planet/ringworld broken left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 200
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 220
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 235
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 250
 	object
 		sprite "planet/ringworld broken right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 270
 	object
 		sprite "planet/ringworld broken left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 290
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 310
 	object
 		sprite "planet/ringworld broken debris small"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 325
 	object
 		sprite "planet/ringworld broken debris"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset 340
 
 system Wreoul
@@ -42534,13 +42533,13 @@ system "Xutluno Fali"
 		sprite "planet/ringworld left"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -30
 	object
 		sprite "planet/ringworld right"
 			scale 0.5
 		distance 812
-		period 349.820
+		period 349.82
 		offset -50
 	object
 		sprite planet/lava3
@@ -42588,7 +42587,7 @@ system "Xutluno Rees"
 	object
 		sprite planet/dust2-b
 		distance 489.448
-		period 45.4670
+		period 45.467
 	object
 		sprite planet/gas8
 		distance 1130.17
@@ -42740,7 +42739,7 @@ system "Yed Prior"
 	object Winter
 		sprite planet/ocean0
 		distance 534.79
-		period 233.200
+		period 233.2
 	object
 		sprite planet/dust1-b
 		distance 776.2
@@ -42748,7 +42747,7 @@ system "Yed Prior"
 	object
 		sprite planet/gas7-b
 		distance 1903.69
-		period 1566.20
+		period 1566.2
 		object
 			sprite planet/dust0
 			distance 224
@@ -42836,7 +42835,7 @@ system Yli
 	object
 		sprite planet/rock0
 		distance 296
-		period 101.220
+		period 101.22
 	object "Dlia Jzaur"
 		sprite planet/rock6-b
 		distance 345
@@ -43006,7 +43005,7 @@ system Zaurak
 	object
 		sprite planet/oberon
 		distance 959.42
-		period 475.480
+		period 475.48
 	object
 		sprite planet/dust0-b
 		distance 2871.42
@@ -43061,7 +43060,7 @@ system Zeinar
 	object
 		sprite planet/gas1-b
 		distance 1080
-		period 321.540
+		period 321.54
 		object Cipi
 			sprite planet/ice7-b
 			distance 411.8
@@ -43313,7 +43312,6 @@ system Zosma
 system "Zuba Zub"
 	pos -48.2661 -647.926
 	government Hai
-	raid "Unfettered Hai Space Raid" 20
 	arrival 500
 	habitable 425
 	belt 1911
@@ -43347,6 +43345,7 @@ system "Zuba Zub"
 	fleet "Small Human Merchants (Hai)" 10000
 	fleet "Large Human Merchants (Hai)" 18000
 	fleet "Hai Surveillance" 5000
+	raid "Unfettered Hai Space Raid" 20
 	object
 		sprite star/k5
 		period 10
@@ -43486,7 +43485,7 @@ system Zubenelhakrabi
 	object
 		sprite planet/lava4
 		distance 147
-		period 32.2060
+		period 32.206
 	object "Valley of the Damned"
 		sprite planet/earth
 		distance 502.704
@@ -43602,4 +43601,5 @@ system Zubeneschamali
 	object
 		sprite planet/dust3
 		distance 2218.25
-		period 1182.00
+		period 1182
+

@@ -282,8 +282,7 @@ system TS16
 	"display name" ???
 	government Uninhabited
 	attributes "anomalous" "predecessor" "tangled shroud"
-	"jump range" 50
-	link TS15
+	"jump range" 50	link TS15
 	haze _menu/haze-tear
 	"starfield density" 0
 	hazard "TS Anomaly Sparks"
@@ -293,3 +292,384 @@ system TS16
 		sprite star/anomaly-b
 		distance 1
 		period 3
+
+system TS17
+	shrouded
+	pos -500 1500
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS18
+	shrouded
+	pos -500 1600
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS19
+	shrouded
+	pos -500 1700
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS20
+	shrouded
+	pos -500 1800
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS21
+	shrouded
+	pos -500 1900
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS22
+	shrouded
+	pos -500 2000
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS23
+	shrouded
+	pos -500 2100
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS24
+	shrouded
+	pos -500 2200
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS25
+	shrouded
+	pos -500 2300
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS26
+	shrouded
+	pos -500 2400
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS27
+	shrouded
+	pos -500 2500
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS28
+	shrouded
+	pos -500 2600
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS29
+	shrouded
+	pos -500 2700
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS30
+	shrouded
+	pos -500 2800
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS31
+	shrouded
+	pos -500 2900
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS32
+	shrouded
+	pos -500 3000
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS33
+	shrouded
+	pos -500 3100
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS34
+	shrouded
+	pos -500 3200
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS35
+	shrouded
+	pos -500 3300
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS36
+	shrouded
+	pos -500 3400
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+system TS37
+	shrouded
+	pos -500 3500
+	"display name" ???
+	government Uninhabited
+	attributes "anomalous" "predecessor" "tangled shroud"
+	"jump range" 50
+	haze _menu/haze-tear
+	"starfield density" 0
+	hazard "TS Anomaly Sparks"
+	hazard "Predecessors Base Spatial Decay" 400
+	hazard "Predecessors Spatial Rift Weak" 10000
+	object
+		sprite star/anomaly-b
+		distance 1
+		period 3
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
