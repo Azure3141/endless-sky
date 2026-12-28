@@ -73,6 +73,7 @@ outfitter "Avgi General"
 	"Bunk Room"
 	"Cargo Expansion"
 	"Outfits Expansion"
+	"Local Map"
 
 outfitter "Avgi Specialized"
 	"Speck Round"
