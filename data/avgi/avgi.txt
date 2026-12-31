@@ -811,6 +811,7 @@ phrase "avgi elements"
 		"Hullium"
 		"Phlebotinum"
 		"MacGuffinite"
+		"Wishalloy"
 
 phrase "avgi celestial"
 	word

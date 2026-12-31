@@ -553,7 +553,7 @@ outfit "Inductive Extractor"
 	"engine capacity" -6
 	"thrust" -30
 	"thrusting energy" -24
-	"thrusting heat" 6
+	"thrusting heat" 24
 	"magnetic nozzle" -1
 	description "A reinforced pair of superconducting loops, a large rectifier diode, and a power conditioning unit allows a significant amount of power to be inductively extracted from a fusion torch's plasma exhaust as it expands against the field produced by the magnetic nozzle. This removes some energy from the exhaust plume and reduces its produced thrust, but the liberated energy is great enough that this is the primary means by which high performance Avgi starships generate power."
 	description "The Inductive Extractor is a component that can be installed into an Avgi fusion torch to turn a portion of its thrust into energy. It requires a magnetic nozzle slot to be installed."

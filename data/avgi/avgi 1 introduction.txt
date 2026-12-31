@@ -920,7 +920,7 @@ mission "Avgi: Aviskir Extraction 2"
 		conversation
 			`	Aviskir is a world of windswept mountains and deep blue oceans, and even from orbit you are mesmerized by its beauty. However, the scars of the Incursion are plainly visible. Where orbital infrastructure should be, rings of debris encircle the planet, and sites from below paint the <ship> with enough radar to cook you, if not for your shields.`
 			`	The coordinates provided to you by Prasinos bring you to a spaceport in the Fel Mountains, close to the equator. The twisted remains of a skyhook tether wrap around a mountain beneath you as you come in for a landing.`
-			`	You are met by a delegation from the Fel Compact, a union of three of Aviskir's oldest polities that happens to own this spaceport. Its speaker is a nearly black Avgi named Sable, who takes meeting an alien for the first time in stride, showing the barest hint of surprise only after reading your diplomatic credentials aloud.`
+			`	Prasinos has arranged for you to meet Lisera's home polity of the Fel Compact, a union of three of Aviskir's oldest polities that happens to own this spaceport. However, you are met by a delegation from a selection of polities across all of Aviskir, who have seemingly decided to put on a united front. Their chosen speaker is a nearly black Avgi named Sable, who takes meeting an alien for the first time in stride, showing the barest hint of surprise only after reading your diplomatic credentials aloud.`
 			`	"Observation. The Consonance certainly trusts you a great deal, Captain <first> <last>."`
 			choice
 				`	"I try to be worthy of it."`
@@ -1037,7 +1037,6 @@ mission "Avgi: Araio Wrangling 1"
 		has "Avgi: Aviskir Extraction 2: done"
 	on offer
 		conversation
-
 			`	Upon docking, you immediately make for Prasinos' office. She is not there, but a secretary tells you to find her in the spaceport, where she is witnessing the formal opening of a new trade terminal to serve the station.`
 
 			branch skipped
@@ -1053,35 +1052,37 @@ mission "Avgi: Araio Wrangling 1"
 			choice
 				`	"It wasn't her choice. Her government wouldn't allow her to leave."`
 					goto kept
-				`	"It wasn't her choice. Her government said she was working on a secret project for them."`
+				`	"Her government said she was working on a secret project for them."`
 					goto project
 				`	"I guess not."`
 
 			`	"Rue. Frustration. There is something we must do to improve our reputation among the planetbound Avgi. It must be truly terrible for one such as Lisera to refuse us."`
-				goto
+				goto scientist
 
 			label kept
 			`	"Concern. Let us hope the situation on Aviskir does not resemble that of Cyreal."`
+				goto scientist
 
 			label project
-			`	"Interest. A project? A weapon most likely. Hopefully directed at the Aberrant. It is still a shame, though, for Lisera would have been more of use here. And short of that, I wish the Fel Compact would coordinate their work with us. We tried to fight the Aberrant separately, and that only led to ruin."`
+			`	"Interest. A project? A weapon, most likely. Hopefully one directed at the Aberrant. It is still a shame, though, for Lisera would have been more of use here. And short of that, I wish the polities of Aviskir would coordinate their work with us. We tried to fight the Aberrant separately, and that only led to ruin."`
 
-
-
-
-
-
-
+			label scientist
 			choice
 				`	"I'm not surprised that they didn't want to give up one of their best scientists."`
 				`	"I was told Lisera was still willing to help indirectly, if I went back."`
+					goto return
 				`	"What will you do now?"`
+					goto next
 				`	"At least I was able to help Tawny and Wren"`
 					to display
 						has "avgi: accepted ashen reunion"
 
 
+			label return
 
+
+			label next
+			`	"We must"`
 
 
 			You return, and Prasinos is disappointed but doesn't blame you at all. Overall she comments that diplomacy with the Avgi planets is difficult, as they are both upset with the Consonance for abandoing them and don't believe in their ability to really help against the Aberrant, thinking that they are more concerned with hiding in space and saving themselves at the cost of the planets' resources. Prasinos is convinced that the Consonance will need to really do something to inspire them before they'll accept their leadership again.
@@ -1152,7 +1153,7 @@ mission "Avgi: Araio Wrangling 2"
 
 
 
-
+The pressure wave tears through the clouds, shocking them into bright white vapor for a moment before relaxing
 
 
 
@@ -1461,7 +1462,7 @@ Talk to Parliament. Darius explains his experiences and assessment of the Aberra
 They trust you because of completing the main campaign, but ask you to come back with an Avgi so they can negotiate in person. Polite but skeptical.
 
 
-mission "Avgi: Ask for Help: Humanity 3"spot
+mission "Avgi: Ask for Help: Humanity 3"
 	landing
 	name "Petitioning Parliament"
 	description ""
@@ -1657,6 +1658,20 @@ Maybe linking up the outer limits systems (peripheria to navigeo for example) sh
 # Quarg ask for help missions
 
 
+mission "Avgi: Ask for Help: Quarg 1"
+	landing
+	name "Meet the Quarg"
+	description "Travel to <destination> and meet with the Quarg."
+	source "Peripheria"
+	destination "Lagrange"
+	to offer
+		has "Avgi: Ask for Help 1: done"
+	on offer
+		conversation
+			`	Asime is waiting for you a
+
+
+
 Need to figure out how to do this in such a way that doesn't trivialize the situation with Quarg aid, but also shows them in a good light that wants to help
 
 Quarg should explain their history in the Twilight and how they made an agreement with the Pug for them to take over their watch over the area in exchange for noninterference with the Coalition.
@@ -1675,7 +1690,6 @@ Explain that the Quarg see the Pug as neglecting their duty but can't interfere 
 # Investigate the Aberrant Mission Chain
 
 
-
 mission "Avgi: Aberrant Investigation Pointer"
 	landing
 	name "Meet the Astronomer"
@@ -1685,11 +1699,12 @@ mission "Avgi: Aberrant Investigation Pointer"
 		attributes "avgi diaspora"
 	destination "Ergastirio Station"
 	to offer
-		has "Avgi: Araio Wrangling 3: done"
+		has "Avgi: Ask for Help: Quarg XYZ:done"
 	on offer
 		dialog `	You find a message waiting for you, from an Avgi astronomer requesting a meeting at <destination>, claiming her work is key to fighting the Aberrant. You wonder what interest an astronomer could have in you, or how astronomy is even relevant to the war with the Aberrant.`
 			accept
 
+state goal of finding out incursion point
 
 mission "Avgi: Alonis Retrieval 1"
 	landing
@@ -1734,13 +1749,13 @@ mission "Avgi: Alonis Retrieval 1"
 
 			`	"...Recollection, and then there was that time Chiffon, he was a friend of mine, he cooked a star tracker by pointing it at the local primary. Right at it, a shot in a million, and no one could ever figure out why the safety locks were turned off."`
 			`	After a while your eyes start to glaze over. "...and like I said, we built Alonis because a group of fellow polities wanted to really explore the systems to our east, but the ion storms would just cook our scout ships, and we couldn't figure out why, seeing as none of them returned. So we built this observatory in the closest system we could, to look at them from a distance, see what was going on. That was how we discovered the ion storms in the first place, despite having lost so many ships to them. And that area, the Ember Waste, that's where the Aberrant came from!"`
-				goto end
+				goto observations
 
 			label thepoint
-			`	"Embarassment. Anyway. The Alonis Observatory was built by a coalition of polities with an active interest in exploration, because the systems to our east were too hostile to actually explore with our ships at the time. Strange ion storms that would cook our scout ships, before we layered them with armor and shielding. Not the shields you humans invented, I mean, just your typical radiation shielding for charged particles, you know, a bunch of polyethylene and water and tungsten...." You cough politely before she can keep going. "Well, I mean, those systems, you know, ended up being the same systems the Aberrant came from."`
+			`	"Embarassment. Anyway. The Alonis Observatory was built by a coalition of polities with an active interest in exploration, because the systems to our east were too hostile to actually explore with our ships at the time. Strange ion storms that would cook our scout ships, before we layered them with more armor and shielding. Not the shields you humans invented, I mean, just your typical radiation shielding for charged particles, you know, a bunch of polyethylene and water and tungsten...." You cough politely before she can keep going. "Embarassment. Well, I mean, those systems, you know, ended up being the same systems the Aberrant came from, we think."`
 			`	Cerise finally brings up a map of eastern Avgi space on the wall. "Vindication. And that's why astronomy is important! We monitored those systems for years, and after we finally got scout ships there, we looked at the systems beyond. The same area we think the Aberrant came from - the Ember Waste."`
 
-			label end
+			label observations
 			choice
 				`	"And did you ever observe anything interesting there?"`
 				`	"So... where do I come in?"`
@@ -1752,12 +1767,12 @@ mission "Avgi: Alonis Retrieval 1"
 				`	"So... where do I come in?"`
 					goto pitch
 
-			`	"Consideration. No one really knows who they were. But once we were able to get hardened scout ships into the Ember Waste, we found all sorts of evidence that a past civilization had once existed there. Depleted minerals, layers of old plastics and radioisotopes, even some ancient hunks of metal that were once satellites. But if that light curve really is from some megastructure, it could be from an entirely different civilization, who knows?"`
+			`	"Consideration. No one really knows who they were. But once we were able to get hardened scout ships into the fringes of the Ember Waste - the Twilit Embers - we found all sorts of evidence that a past civilization had once existed there. Depleted minerals, layers of old plastics and radioisotopes, even some ancient hunks of metal that were once satellites. But if that light curve really is from some megastructure, it could be from an entirely different civilization, who knows?"`
 
 			label pitch
 			scene "alonis multipectral"
 			`	Cerise waves an arm at the wall, which changes to display a pair of grainy images. "A scout ship imaged the Observatory a few weeks ago, during a daring run to the Pinnacle system." She jumps excitedly on her perch. "Enthusiasm. You can see that the station is still intact, no? I want to go and retrieve all of the data still on board, of course. We usually just processed most of it on-site, with how expensive it was to get couriers to ship the memory pebbles back to Anax, so the bulk of the raw data is still there."`
-			`	"Excitement. And thanks to the frankly unfair nature of faster-than-light travel, if we visit the right system, we can bring sensors aboard your <ship> to observe the Incursion as if in real time."`
+			`	"Excitement. And thanks to the frankly unfair nature of faster-than-light travel, if we visit the right system, we can bring sensors aboard your <ship> to observe the start of the Incursion as if in real time."`
 
 			choice
 				`	"Okay, let's go."`
@@ -1772,11 +1787,12 @@ mission "Avgi: Alonis Retrieval 1"
 
 			label graveyard
 			action
-				set "avgi: ka'het similarities"
-			`	You explain to Cerise about the Builders and Ka'het, and how they look suspiciously similar to the Aberrant. "Awe. If that could truly explain the origin of the Aberrant, we need this data more than ever."`
+				set "avgi: aberrant ka'het similarities"
+			`	You explain to Cerise about the Builders and Ka'het, and how they look suspiciously similar to the Aberrant.`
+			`	"Awe. If that could truly explain the origin of the Aberrant, we need this data more than ever. But it's a guess for now, reservation, and we'd want to study them more to be sure. Consideration. I do have a friend that could help us there later..."`
 
 			label plan
-			`	She brings up a map of a cluster of systems just east of Avgi space. "I want to retrieve the full observation record for the systems our scouts explored, just before the Incursion. The story is that some kind of gateway or portal activated somewhere in that cluster, which let the Aberrant in."`
+			`	She brings up a map of a cluster of systems just east of Avgi space. "I want to retrieve the full observation record for the systems our scouts explored, before the Incursion. The story is that some kind of gateway or portal activated somewhere in that cluster, which let the Aberrant in."`
 			`	Cerise marks a few systems. "Consideration. Depending on where this actually took place, we could catch the light front of any signal this activation may have produced by visiting one of these systems. Then, if we can get the observation record for that system, we can see if there's any record of a similar activation happening in the years before that."`
 			`	She again points to the Pinnacle system. "Excitement. The Alonis Observatory was more or less ignored by the Aberrant, as far as we know, and the onboard memory should still have all of the records I want. All we need to do is sneak onto it, without any Aberrant in the system, and transfer the data! Easy!"`
 			choice
@@ -1841,7 +1857,7 @@ mission "Avgi: Alonis Retrieval 1"
 		log "By catching up to the light front of the Incursion, you have managed to narrow down its point of origin to the Septet system."
 		mark "Pinnacle"
 		conversation
-			`The first thing Cerise notices has nothing to do with your mission. "Attentive. Hey, there should have been a hyperlane here, between Quintet and Nonet. I wonder why it's missing?"`
+			`The first thing Cerise notices has nothing to do with your mission. "Attentive. Hey, there should have been a hyperlane here, between Quintet and Nonet. I wonder how it could be missing?"`
 			choice
 				`	"And if the Incursion's origin is further North, how would the Aberrant have crossed over?"`
 				`	"Maybe the Incursion destroyed it somehow?"`
@@ -1849,8 +1865,14 @@ mission "Avgi: Alonis Retrieval 1"
 			`	"Curiosity. Yet another mystery." She turns to set up her instruments, which occupies the better part of an hour.`
 			`	The moment she finishes, Cerise picks up a faint ringing on the gravitational wave antenna, a compound signal whose components fade in such a way that appears to continually rise in pitch.`
 			`	"Excitement! This is not nothing! This signal, it doesn't resemble anything I've seen before, not black hole mergers or neutron star collisions. Consideration. It may be too early to declare victory, but I think this is the Incursion. And if that is the case, the Septet system is the only one close enough for the signal to have reached here in the time since the Incursion."`
-			`	The signal is continuous, and goes on for longer than you are willing to stay. It is not the brief pulse or burst that Cerise was expecting, so it seems likely that you have not caught the exact light front of the Incursion, but you at least now have a signature you can associate with it.`
+			`	The signal is continuous, and goes on for longer than you are willing to stay. It is not the brief pulse or burst that Cerise was expecting, so it seems likely that you have not caught the exact light front of the start of the Incursion, but you at least now have a signature you can associate with it.`
 			`	"Anticipation. We should now see if we can find a similar signal in the data recorded by the Alonis Observatory."`
+			choice
+				`	"Alright, let's go."`
+					accept
+				`	"Should we visit Septet too?"`
+
+			`	"Consideration. Not yet. I don't know what to expect there, so let's stick to the plan."`
 
 
 mission "Avgi: Alonis Retrieval 2"
@@ -1864,9 +1886,9 @@ mission "Avgi: Alonis Retrieval 2"
 	on offer
 		conversation
 			`	The station is dark, but appears to be largely unscathed. "Puzzlement. I wonder why the Aberrant spared Alonis, unlike most of the stations they came across."`
-			`	Cerise gives you atour on the way in, unable to help herself. The primary optical mirror is still perfect. "Reverence. More than four hundred segments. We only ever scratched one during installation."`
+			`	Cerise gives you a tour on the way in, unable to help herself. The primary optical mirror is still perfect. "Reverence. More than four hundred segments. We only ever scratched one after installation."`
 			`	The gravitational wave interferometer is sadly dead, its suborned Lagrange point reflectors long since dead and drifting.`
-			`	The building-sized cosmic ray traps, designed to capture and study the emissions of hypernovas and quasars galaxies away, remain intact, however, still chilled and humming from a trickle of emergency poiwer. "Aside. These are some of the largest electromagnetic traps outside Antivli Station itself. They had to be, of course, to capture as many particles from space as we could. A shame they didn't put the Observatory outside the heliopause though, we would have had way more flux to look at!"`
+			`	The building-sized cosmic ray traps, designed to capture and study the emissions of hypernovas and quasars galaxies away, remain intact, however, still chilled and humming from a trickle of emergency solar power. "Aside. These are some of the largest electromagnetic traps outside Antivli Station itself. They had to be, of course, to capture as many particles from space as we could. A shame they didn't put the Observatory outside the heliopause though, we would have had way more interstellar flux to look at!"`
 			choice
 				`	"Are they valuable?"`
 				`	(Keep moving.)`
@@ -1890,246 +1912,51 @@ mission "Avgi: Alonis Retrieval 2"
 			`	"Concession. Of course, yes. Still, it would have made for a better story, in my opinion." She muses for a moment. "Inspiration. While we're here, would you mind taking me to see the Decet system? I've never seen a magnetar up close before."`
 			choice
 				`	"Sure, it shouldn't take more than a few days."`
+					action
+						mark "Decet"
 				`	"It's too dangerous up there. Let's go back to Ergastirio Station."`
 
+			label end
 				accept
 
+	on enter "Decet"
+		unmark "Decet"
+		set "avgi: cerise decet visit"
+		dialog `Cerise is awed by the magnetar. "Fascination. I never thought I would be able to see this kind of stellar object up close." She spends a long while taking various measurements with her instruments, muttering about how everyone else is going to be so jealous of her data.`
 
-mission "Avgi: Alonis Retrieval 2b"
-	landing
-	name "Visit Decet"
-	description "Cerise wants to see the Decet system and its magnetar for herself."
-	source "Alonis Observatory"
-	destination "Ergastirio Station"
-	waypoint "Decet"
+
+
+reiterate that septet is the entry point
+
+
+mission "Avgi: Field Science 0"
+	name "Xenobiologist Introduction"
+	description "Meet with Sepia, a Xenobiologist studying the Aberrant, on <destination>"
+	source "Ergastirio Station"
+	destination "Peripheria"
 	to offer
 		has "Avgi: Alonis Retrieval 2: done"
-	on enter "Decet"
-	dialogue `Cerise is awed by the magnetar. "Fascination. I never thought I would be able to see this kind of stellar object up close." She spends a long while taking various measurements with her instruments, muttering about how everyone else is going to be so jealous of this data.`
-
-
-mission "Avgi: Astronomical Cross Reference 0"
-	landing
-	name "Return to Ergastirio Station"
-	description "Come back to <planet> once you've found someone with reference astronomy data on the Ember Waste."
-	source "Ergastirio Station"
-	to offer
-		has "Avgi: Alonis Retrieval 1: done"
 	on offer
 		conversation
 			`	By the time you dock, Cerise has already called porters to help unload the memory bricks. Back in her cramped office, Cerise fiddles with one of them, trying to connect a drive meant for a server to her personal computer.`
-			`	She finally sets it down and gives you her full attention. "Inquiry. Captain, before I start properly here, have you happened to meet anyone else in your travels with detailed observations of the Ember Waste? Anyone at all? Anything that could supplement our own records, once I have extracted them, would be of critical value."`
 
-			choice
-				`	(Tell her about the Quarg)`
-					to display
-						has "First Contact: Quarg: declined"
-					goto quarg
-				`	(Tell her about the Remnant)`
-					to display
-						has "license: Remnant"
-					goto remnant
-				`	(Tell her about the Remnant, but keep it vague)`
-					to display
-						has "license: Remnant"
-					goto secrets
+			`	"Excitement. It's Septet, then"`
 
-			label quarg
-			`	You mention the Quarg, and how they are millions of years old, and likely have observations of the entire galaxy.`
-			`	"Astonishment. Astronomical surveys older than my species itself. If they will give us anything at all, Captain, it could revolutionize our understanding of the cosmos. Optimism. Old people like being asked about their hobbies; surely they will be similar."`
-			action
-				set "avgi: quarg astronomy"
-				accept
+			branch same
+				has "avgi: aberrant ka'het similarities"
+			
+			`	But we still don't know what they are, frustration. I know a xenobiologist, Sepia, who has been studying the Aberrant for years, trying to understand how they work. I bet she could use your help, since your ship can go places ours can't.`
+			`goto end
 
-			label remnant
-			`	With some trepidation, you tell Cerise about the Remnant, and how they have lived in the Ember Wastes itself for half a millenium, and prize astronomy and science.`
-			`	"Joy. Captain, hundreds of years of observations from inside the Ember Wastes would be invaluable. Please, ask them if they would be willing to share their findings."`
-			action
-				set "avgi: remnant astronomy"
-				accept
-
-			label secrets
-			`	With some trepidation, you tell Cerise about the Remnant, but avoid mentioning where they live or who exactly they are. Keeping things in vague terms, you imply that they could have information about the Ember Wastes. `
-			`	"Interest. This group sounds fascinating. If they do indeed have observations of the Ember Wastes, please ask them if they would be willing to share them."`
-			action
-				set "avgi: remnant astronomy"
-				accept
-
-
-mission "Avgi: Astronomical Cross Reference: Quarg 1"
-	landing
-	name "Quarg Astronomy"
-	description "See if the Quarg will provide records of their observations of the Ember Waste, then return to <destination>."
-	destination "Ergastirio Station"		
-	to offer
-		has "avgi: quarg astronomy"
-
-mission "Avgi: Astronomical Cross Reference: Quarg 2"
-	landing
-	invisible
-	source 
-		attributes "quarg"
-	destination "Ergastirio Station"
-	to offer
-		has "avgi: quarg astronomy"
-	on offer
-		conversation
-			`	It takes no time at all to track down a Quarg who seems to know everything there is about astronomy, but once you mention the Ember Wastes, it goes still.`
-			`	"No, human, we will not provide records of that place. You will find nothing there but regrets and sorrow."`
-			choice
-				`	(Try to explain about the Avgi, and why they need the records.)`
-				`	"Come on, what's the harm?"`
-
-			`	The Quarg sighs. "I will share with you our recordings of human space, as we do for every curious child that asks, and on behalf of the Avgi you may take our observations of their homeland as well. But the Ember Wastes are a matter beyond this..."`
-			`	Somehow, a second, much older Quarg appears behind you. "A child asks conspicuously of matters of inordinate importance beyond it? You are astonishingly bold, young one. But for what is the reason of this strange and wondrous inquisition?"`
-			choice
-				`	(Try to explain about the Avgi, and why they need the records.)`
-					goto explain
-				`	"I don't understand, what's so special about the Ember Wastes anyway?"`
-
-			`	The Quarg's eyes expand slightly. "What a grand and intoxicating innocence. This is not for you, so naive, to know comprehensively for your recall or intervention, child. Come! Lay down your true reasons. It is not too late for my answer."`
-
-			label explain
-			`	You quickly explain about the Avgi, and how Cerise needs data from the time of the Incursion on particular systems of interest. One long negotiation later, in which you explain precisely which systems Cerise is interested in, and the older Quarg hands over a small data stick, seemingly amused.`
-			`	"These are the peculiar systems your inquisitive astronomer asks after. Some few of them, appropriately."`
-			`	The record of the Ember Wastes is indeed heavily redacted. Whole years are simply absent from otherwise continuous series, and the Queri system does not appear at all. However, the amount of data on human space and the Twilight is staggering.`
-			choice
-				`	"Thank you. This is more than I was expecting."`
-					goto end
-				`	"Why the gaps?"`
-
-			`	"There are tragedies we do not tell of, out of sorrowful respect, and because they are not ours to share. You may tell your astronomer that the gaps do not hold what she is looking for, and that she should not waste her small lifespan searching for them."`
+			label same
+			`	If they're really the same as these 'Ka'het', we need to figure that out for sure. I know a xenobiologist, Sepia, who has been studying the Aberrant for years, trying to understand how they work. I bet she could use your help, since your ship can go places ours can't.`
 
 			label end
-			`	"Tell her also that we will keep our long watch, and if we see this happen once more, she will know of it."`
-				accept
-
-	on complete
-		log `According to Quarg astronomical data, the Twilight's nebulas appear to have all formed simultaneously, hinting at some past cataclysm. The Quarg records also heavily censor observations of the Queri and Feraticus systems in the distant past, the former almost entirely and the latter for oddly specific gaps.`
-		conversation
-			`	Cerise literally hits the ceiling of her small office in excitement when you hand over the Quarg data, together with their message to her.`
-			`	"Observation. Our stars are young, <first>, compared to those in your species' space. Much of the Twilight is a new neighborhood. The nebula southeast of Aviskir is an active stellar nursery, this much we have known, but, awe, the Quarg have observed the actual formation of several of these stars directly. Such is the longevity of their civilization."`
-			`	She then points to a series of disconnected stars surrounding the Twilight. "Wonder. And this. The Twilight itself is a group of reflection nebulae, lit by the very neutron stars that survive their parents' deaths, but the Quarg estimate that these stars went supernova at almost exactly the same time. Within decades of each other at most."`
-			`	She is nearly trembling in excitement, or possibly fear. "Agitation. No astronomical phenomenon I know of does that. Nothing natural can do that."`
 			choice
-				`	"What could?"`
-				`	"...You know, in my travels I've encountered stars that died unnatural deaths."`
-					to display
-						has: "Wanderers: Nova Remnants: done"
-					goto korath
-				`	"What about human space?"`
-					goto human
+				`	"Sure, I'd be happy to."`
+				`	"If that helps us get to the bottom of this."`
 
-			`	"Unease. I do not know. If they were destroyed... if it is possible to kill a star... who knows what lurks in the galaxy? Beings far worse than the Aberrant? Civilizations that destroy stars in their wars?"`
-				goto human
-
-			label korath
-			`	You quickly tell Cerise about the stars destroyed by either the Korath or Archons, and she shrinks in fear. "Dread. The galaxy truly is filled with terrors far worse than the Aberrant, if those with such power make the choice to exercise it."`
-
-			label human
-			`	Cerise shakes her head, clearing these dark thoughts. "Envy. Human space is almost absurdly stable. Almost no supernovae or destructive stellar events nearby, nothing violent that could sterilize a world for a very long time. Your people live in a cradle, it seems."`
-			choice
-				`	"What about the gaps in the data?"`
-				`	"Is this everything you needed?"`
-
-			`	"Consideration. These missing 'Builder' systems in the Ember Wastes, they are inconsistent. The Queri system has nothing on record more recent than a million years, and these other systems in the Graveyard are missing data for specific dates. The Feraticus system in particular has a gap a hundred thousand years ago that spans ninety years, and a second gap a few years later that spans nearly two hundred years."`
-			choice
-				`	"That's oddly specific for data from a hundred millenia ago."`
-					goto gaps
-				`	"Why would that be?"`
-					goto gaps
-				`	"The Queri system is probably censored because it held a Quarg ringworld that was destroyed."`
-					to display
-						has "Ringworld Debris: Quarg: declined"
-
-			`	Cerise goes still once more. "Dismay. The more you tell me about the galaxy, the more frightening it seems."`
-			choice
-				`	"The other gaps are strange, though."`
-				`	"Anyway, what about the other missing data?"`
-
-			label gaps
-			`	"Pensive. It is indeed strange, <first>. Some events in Feraticus that the Quarg did not wish to record must have occurred over that timespan, and then possibly repeated themselves? Doubt. Perhaps you can find out more by visiting the system, but with how long ago it was, I would be surprised. For now, I will continue studying this data. I will let you know if I find anything worth investigating further, or when I'm done analyzing everything you've brought me."`
-
-
-mission "Avgi: Astronomical Cross Reference: Remnant 1"
-	landing
-	name "Remnant Astronomy"
-	description "See if the Remnant will provide records of their observations of the Ember Waste, then return to <destination>"
-	destination "Ergastirio Station"
-	to offer
-		has "avgi: remnant astronomy"
-
-
-mission "Avgi: Astronomical Cross Reference: Remnant 2"
-	landing
-	invisible
-	source "Viminal"
-	destination "Ergastirio Station"
-	to offer
-		has "avgi: remnant astronomy"
-	on offer
-		conversation
-			`	After reaching out to Dawn, she hears you out and quickly agrees to share the Remnant's wealth of astronomical data with the Avgi.`
-			`	"We will of course not mark our own locations, but it sounds as though your friends are more interested in the Graveyard anyway. And in exchange, could you bring us the Avgi's own records?"`
-			choice
-				`	"That shouldn't be too hard to arrange."`
-				`	"I'll ask them for a copy."`
-
-			`	With arrangements made for a mutual exchange of data, Dawn is happy to give you a copy immediately.`
-			`	"Just come back with the data from these Avgi whenever you're in the area." She waves you off and wishes you goodbye.`
-				accept
-
-
-mission "Avgi: Astronomical Cross Reference: Remnant 3"
-	landing
-	name "Remnant Astronomy"
-	description "Take a copy of the Avgi's astronomical observations to the Remnant to fulfill your agreement with Dawn."
-	source "Ergastirio Station"
-	destination "Vimimal"
-	to offer
-		has "Avgi: Astronomical Cross Reference: Remnant 2: done"
-	on offer
-		conversation
-			`	Cerise is thrilled by the sheer size of the Remnant database, but as she sorts through it, gradually deflates.`
-			`	"Assessment. Five hundred years of superb data on the Ember Wastes, but no unusual activity in the border regions near our space - the 'Twilit Embers' as I'm calling them, where the Incursion began."`
-			choice
-				`	"Nothing at all?"`
-					goto nuthin
-				`	"Well, at least they tried to help."`
-
-			`	"Oh yes, I would not dispute that. I'm just disappointed that there wasn't an obvious lead, but I suppose that was too much to hope for."`
-
-			label nuthin
-			`	"Consideration. There is an absense of evidence, but that is not itself evidence of absense. Five centuries is still a tiny moment in astronomical terms, so it is possible the clues are just beyond that brief snapshot in time."`
-			`	Cerise gladly gives you a copy of Avgi astronomical records, including the still unsorted data you retrived from the Alonis Observatory, and tells you to pass along her thanks.`
-				accept
-
-	on complete
-		conversation
-			`	Dawn is pleased to see that the Avgi have upheld their end of the bargain, and accepts the Avgi records with evident interest.`
-			`	"You have told them that these 'Aberrant' resemble the Ka'het, right?" she signs when you describe them. "And they came from some kind of gate? I will pass that up the chain. Who knows, maybe there are more lurking around the Wastes?"`
-			`	With that she wishes you luck in aiding the Avgi and departs, promising to contact you when she is finished analyzing all of the data you've collected.`
-
-
-mission "Avgi: Astronomical Cross Referencing 3"
-	landing
-	name "Answers in the Sky"
-	description "Cerise has finished analyzing the data you've brought her, and has asked you to meet her on <destination> to discuss her theories."
-	source
-		not "Ergastirio Station"
-		attributes "avgi diaspora"
-	destination "Ergastirio Station"
-	to offer
-		has "Avgi: Alonis Retrieval 2: done"
-	on offer
-		conversation
-			`	You recieve a courier message from Cerise. She's finished analyzing the astronomical data, and would like you to meet her on <destination> "as soon as possible, or sooner, if you can manage it."`
-
-	on complete
-		conversation
-			`	Cerise has managed to reserve a large auditorium, displaying more results than her cramped office could hold. "Excitement. I will be presenting this to a committee tomorrow, so you get to be my test subject, <first>!"`
-
-
+			`	Cerise sends a letter of introduction to Sepia`
 
 
 mission "Avgi: Field Science 1"
@@ -2138,7 +1965,7 @@ mission "Avgi: Field Science 1"
 	source "Peripheria"
 	destination "Peripheria"
 	to offer
-		has ""
+		has "Avgi: Field Science 0: done"
 	on offer
 		conversation
 
@@ -2334,6 +2161,23 @@ mission "Avgi: Field Science: Anomalous Shield Generator"
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Were they born in the graveyard? 
+
 mission "Avgi: Ka'het Revealed 1"
 	landing
 	name ""
@@ -2394,8 +2238,329 @@ mission "Avgi: Ka'het Revealed 3"
 
 
 
-# Cryopod Mystery Mission Chain
 
+
+
+
+
+
+
+
+
+
+
+
+
+has "avgi: aberrant ka'het similarities"
+
+
+mission "Avgi: Astronomical Cross Reference 0"
+	landing
+	name "Visit Cerise"
+	description "Meet with Cerise on <planet>, who needs your help again."
+	source
+		not "Ergastirio Station"
+		attributes "avgi diaspora"
+	destination "Ergastirio Station"
+	to offer
+		has "Avgi: Alonis Retrieval 2: done"
+		has "avgi: aberrant ka'het similarities"
+	on offer
+		dialog `You receieve a message from Cerise, asking that you visit her on <destination> at your earliest convenience. She has another request for your help with her astronomy investigation.`
+
+
+mission "Avgi: Astronomical Cross Reference 1"
+	landing
+	name "Return to Ergastirio Station"
+	description "Come back to <planet> once you've found someone with reference astronomy data on the Ember Waste."
+	source "Ergastirio Station"
+	to offer
+		has "Avgi: Astronomical Cross Reference 0: done"
+	on offer
+		conversation
+			`You find Cerise waiting for you in her cramped office, trying to connect a drive meant for a server to her personal computer.
+			`	She finally sets it down and gives you her full attention. "Inquiry. Captain, I have run into a wall with these measurements, as we only have them for such a limited span of time. I need measurements from the Ember Waste itself for this to make sense. Have you happened to meet anyone else in your travels with detailed observations of the Ember Waste? Anyone at all? Anything that could supplement our own records, once I have extracted them, would be of critical value."`
+
+			choice
+				`	(Tell her about the Quarg)`
+					to display
+						has "First Contact: Quarg: declined"
+					goto quarg
+				`	(Tell her about the Remnant)`
+					to display
+						has "license: Remnant"
+					goto remnant
+				`	(Tell her about the Remnant, but keep it vague)`
+					to display
+						has "license: Remnant"
+					goto secrets
+
+			label quarg
+			`	You mention the Quarg, and how they are millions of years old, and likely have observations of the entire galaxy.`
+			`	"Astonishment. Astronomical surveys older than my species itself. If they will give us anything at all, Captain, it could revolutionize our understanding of the cosmos. Optimism. Old people like being asked about their hobbies; surely they will be similar."`
+			action
+				set "avgi: quarg astronomy"
+				accept
+
+			label remnant
+			`	With some trepidation, you tell Cerise about the Remnant, and how they have lived in the Ember Wastes itself for half a millenium, and prize astronomy and science.`
+			`	"Joy. Captain, hundreds of years of observations from inside the Ember Wastes would be invaluable. Please, ask them if they would be willing to share their findings."`
+			action
+				set "avgi: remnant astronomy"
+				accept
+
+			label secrets
+			`	With some trepidation, you tell Cerise about the Remnant, but avoid mentioning where they live or who exactly they are. Keeping things in vague terms, you imply that they could have information about the Ember Wastes. `
+			`	"Interest. This group sounds fascinating. If they do indeed have observations of the Ember Wastes, please ask them if they would be willing to share them."`
+			action
+				set "avgi: remnant astronomy"
+				accept
+
+
+mission "Avgi: Astronomical Cross Reference: Quarg 1"
+	landing
+	name "Quarg Astronomy"
+	description "See if the Quarg will provide records of their observations of the Ember Waste, then return to <destination>."
+	destination "Ergastirio Station"		
+	to offer
+		has "avgi: quarg astronomy"
+
+mission "Avgi: Astronomical Cross Reference: Quarg 2"
+	landing
+	invisible
+	source 
+		attributes "quarg"
+	destination "Ergastirio Station"
+	to offer
+		has "avgi: quarg astronomy"
+	on offer
+		conversation
+			`	It takes no time at all to track down a Quarg who seems to know everything there is about astronomy, but once you mention the Ember Wastes, it goes still.`
+			`	"No, human, we will not provide records of that place. You will find nothing there but regrets and sorrow."`
+			choice
+				`	(Try to explain about the Avgi, and why they need the records.)`
+				`	"Come on, what's the harm?"`
+
+			`	The Quarg sighs. "I will share with you our recordings of human space, as we do for every curious child that asks, and on behalf of the Avgi you may take our observations of their homeland as well. But the Ember Wastes are a matter beyond this..."`
+			`	Somehow, a second, much older Quarg appears behind you. "A child asks conspicuously of matters of inordinate importance beyond it? You are astonishingly bold, young one. But for what is the reason of this strange and wondrous inquisition?"`
+			choice
+				`	(Try to explain about the Avgi, and why they need the records.)`
+					goto explain
+				`	"I don't understand, what's so special about the Ember Wastes anyway?"`
+
+			`	The Quarg's eyes expand slightly. "What a grand and intoxicating innocence. This is not for you, so naive, to know comprehensively for your recall or intervention, child. Come! Lay down your true reasons. It is not too late for my answer."`
+
+			label explain
+			`	You quickly explain about the Avgi, and how Cerise needs data from the time of the Incursion on particular systems of interest. One long negotiation later, in which you explain precisely which systems Cerise is interested in, and the older Quarg hands over a small data stick, seemingly amused.`
+			`	"These are the peculiar systems your inquisitive astronomer asks after. Some few of them, appropriately."`
+			`	The record of the Ember Wastes is indeed heavily redacted. Whole years are simply absent from otherwise continuous series, and the Queri system does not appear at all. However, the amount of data on human space and the Twilight is staggering.`
+			choice
+				`	"Thank you. This is more than I was expecting."`
+					goto end
+				`	"Why the gaps?"`
+
+			`	"There are tragedies we do not tell of, out of sorrowful respect, and because they are not ours to share. You may tell your astronomer that the gaps do not hold what she is looking for, and that she should not waste her small lifespan searching within them."`
+
+			label end
+			`	"Tell her also that we will keep our long watch, and if we see this happen once more, she will know of it."`
+				accept
+
+	on complete
+		log `According to Quarg astronomical data, the Twilight's nebulas appear to have all formed simultaneously, hinting at some past cataclysm. The Quarg records also heavily censor observations of the Queri and Feraticus systems in the distant past, the former almost entirely and the latter for oddly specific gaps.`
+		conversation
+			`	Cerise literally hits the ceiling of her small office in excitement when you hand over the Quarg data, together with their message to her.`
+			`	"Observation. Our stars are young, <first>, compared to those in your species' space. Much of the Twilight is a new neighborhood. The nebula southeast of Aviskir is an active stellar nursery, this much we have known, but, awe, the Quarg have observed the actual formation of several of these stars directly. Such is the longevity of their civilization."`
+			`	She then points to a series of disconnected stars surrounding the Twilight. "Wonder. And this. The Twilight itself is a group of reflection nebulae, lit by the very neutron stars that survive their parents' deaths, but the Quarg estimate that these stars went supernova at almost exactly the same time. Within decades of each other at most."`
+			`	She is nearly trembling in excitement, or possibly fear. "Agitation. No astronomical phenomenon I know of does that. Nothing natural can do that."`
+			choice
+				`	"What could?"`
+				`	"...You know, in my travels I've encountered stars that died unnatural deaths."`
+					to display
+						has: "Wanderers: Nova Remnants: done"
+					goto korath
+				`	"What about human space?"`
+					goto human
+
+			`	"Unease. I do not know. If they were destroyed... if it is possible to kill a star... who knows what lurks in the galaxy? Beings far worse than the Aberrant? Civilizations that destroy stars in their wars?"`
+				goto human
+
+			label korath
+			`	You quickly tell Cerise about the stars destroyed by either the Korath or Archons, and she shrinks in fear. "Dread. The galaxy truly is filled with terrors far worse than the Aberrant, if those with such power make the choice to exercise it."`
+
+			label human
+			`	Cerise shakes her head, clearing these dark thoughts. "Envy. Human space is almost absurdly stable. Almost no supernovae or destructive stellar events nearby, nothing violent that could sterilize a world for a very long time. Your people live in a cradle, it seems."`
+			choice
+				`	"What about the gaps in the data?"`
+				`	"Is this everything you needed?"`
+
+			`	"Consideration. These missing 'Builder' systems in the Ember Wastes, they are inconsistent. The Queri system has nothing on record more recent than a million years, and these other systems in the Graveyard are missing data for specific dates. The Feraticus system in particular has a ninety year gap dating to a hundred thousand years ago, and a second gap a few centuries later that spans nearly two hundred years. All at the same points on the worldlines of what seems to be a dozen different Quarg observation points."`
+			choice
+				`	"That's oddly specific for data from a hundred millenia ago."`
+					goto gaps
+				`	"Why would that be?"`
+					goto gaps
+				`	"The Queri system is probably censored because it held a Quarg ringworld that was destroyed."`
+					to display
+						has "Ringworld Debris: Quarg: declined"
+
+			`	Cerise goes still once more. "Dismay. The more you tell me about the galaxy, the more frightening it seems."`
+			choice
+				`	"The other gaps are strange, though."`
+				`	"Anyway, what about the other missing data?"`
+
+			label gaps
+			`	"Pensive. It is indeed strange, <first>. Some events in Feraticus that the Quarg did not wish to record must have occurred over that timespan, and then possibly repeated themselves? Doubt. Perhaps you can find out more by visiting the system, but with how long ago it was, I would be surprised. For now, I will continue studying this data. I will let you know if I find anything worth investigating further, or when I'm done analyzing everything you've brought me."`
+
+# TODO: add quick mission where you can take note of the frozen gateway if you visit Feraticus. Then you can tell Sepia about it early.
+
+
+mission "Avgi: Astronomical Cross Reference: Remnant 1"
+	landing
+	name "Remnant Astronomy"
+	description "See if the Remnant will provide records of their observations of the Ember Waste, then return to <destination>"
+	destination "Ergastirio Station"
+	to offer
+		has "avgi: remnant astronomy"
+
+
+mission "Avgi: Astronomical Cross Reference: Remnant 2"
+	landing
+	invisible
+	source "Viminal"
+	destination "Ergastirio Station"
+	to offer
+		has "avgi: remnant astronomy"
+	on offer
+		conversation
+			`	After reaching out to Dawn, she hears you out and quickly agrees to share the Remnant's wealth of astronomical data with the Avgi.`
+			`	"We will of course not share our own locations, but it sounds as though your friends are more interested in the Graveyard anyway. And in exchange, could you bring us the Avgi's own records?"`
+			choice
+				`	"That shouldn't be too hard to arrange."`
+				`	"I'll ask them for a copy."`
+
+			`	With arrangements made for a mutual exchange of data, Dawn is happy to give you a copy immediately.`
+			`	"Just come back with the data from these Avgi whenever you're in the area." She waves you off and wishes you goodbye.`
+				accept
+
+
+mission "Avgi: Astronomical Cross Reference: Remnant 3"
+	landing
+	name "Remnant Astronomy"
+	description "Take a copy of the Avgi's astronomical observations to the Remnant to fulfill your agreement with Dawn."
+	source "Ergastirio Station"
+	destination "Vimimal"
+	to offer
+		has "Avgi: Astronomical Cross Reference: Remnant 2: done"
+	on offer
+		conversation
+			`	Cerise is thrilled by the sheer size of the Remnant database, but as she sorts through it, gradually deflates.`
+			`	"Assessment. Five hundred years of superb data on the Ember Wastes, but no unusual activity in the border regions near our space - the 'Twilit Embers' as I'm calling them, where the Incursion began."`
+			choice
+				`	"Nothing at all?"`
+					goto nuthin
+				`	"Well, at least they tried to help."`
+
+			`	"Oh yes, I would not dispute that. I'm just disappointed that there wasn't an obvious lead, but I suppose that was too much to hope for."`
+
+			label nuthin
+			`	"Consideration. There is an absense of evidence, but that is not itself evidence of absense. Five centuries is still a tiny moment in astronomical terms, so it is possible the clues are just beyond that brief snapshot in time."`
+			`	Cerise gladly gives you a copy of Avgi astronomical records, including the still unsorted data you retrived from the Alonis Observatory, and tells you to pass along her thanks.`
+				accept
+
+	on complete
+		conversation
+			`	Dawn is pleased to see that the Avgi have upheld their end of the bargain, and accepts the Avgi records with evident interest.`
+			`	"You have told them that these 'Aberrant' resemble the Ka'het, right?" she signs when you describe them. "And they came from some kind of gate? I will pass that up the chain. Who knows, maybe there are more lurking around the Wastes?"`
+			`	With that she wishes you luck in aiding the Avgi and departs.`
+
+
+mission "Avgi: Astronomical Cross Referencing 2"
+	landing
+	name "Incursion Signal"
+	description "Cerise has finished analyzing the data you've brought her, and has asked you to meet her on <destination> to discuss her theories."
+	source
+		not "Ergastirio Station"
+		attributes "avgi diaspora"
+	destination "Ergastirio Station"
+	to offer
+		has "Avgi: Astronomical Cross Reference: Quarg 2: done"
+		has "Avgi: Astronomical Cross Reference: Remnant 3: done"
+	on offer
+		conversation
+			`	You recieve a courier message from Cerise. She's finished analyzing the astronomical data, and would like you to meet her on <destination> "as soon as possible, or sooner, if you can manage it."`
+	on complete
+		conversation
+			`	Cerise has managed to reserve a large auditorium, displaying more results than her cramped office could hold. "Excitement. I will be presenting this to a committee tomorrow, so you get to be my test subject, <first>!"`
+			choice
+				`	"So, what did you find?"`
+				`	"I always wanted to be a guinea pig."`
+					goto start
+
+			`	"Mild disappointment. No concrete answers, though more than I had hoped for."`
+
+			label start
+			`	Cerise plays a recording of an eerie, trembling sound, seemingly ever-increasing in pitch. "Anticipation. First, the gravitational wave signal we measured in the Quintet system. It resembles a continuous set of overlapping chirped pulses, somewhat similar to what you humans would call a Shepard tone. I don't know of any natural phenomenon that could cause a signal like that, short of some unlikely arrangement of hundreds of black holes. Even our models of what a wormhole would sound like bear little resemblance."`
+			choice
+				`	"So we still don't know what the Incursion was?"`
+					goto what
+				`	"Are we sure this signal was really the Incursion?"`
+					goto observatory
+
+			`	"Consideration. No, but the fact that it began at around the same time, with no previous record of anything like it, seems to indicate a connection."`
+				goto observatory
+
+			label what
+			`	"Affirmation. No, other than that it somehow allowed the Aberrant into our star cluster."`
+
+			label observatory
+			`	Cerise flips to a new slide, showing innumerable data traces spanning decades, far too many to follow. "And this is the complete records of Alonis' observations, both before and after the Incursion. As you can see, nothing resembles the signal we measured, and the light front from the Incursion in Septet has yet to reach the Pinnacle system anyway."`
+			choice
+				`	"So we learned nothing from those records?"`
+				`	"What does this tell us?"`
+					goto tell
+
+			`	"Reprimand To the contrary, it tells us quite a bit," says Cerise.`
+
+
+			label quarg
+
+
+
+
+
+
+			label remnant
+
+
+
+
+
+
+
+
+
+
+
+
+			label tell
+			`	"I grouped the gravitational wave measurements in particular together with those provided by your Remnant friends, which gives us a relatively recent view of both the Twilight and Ember Waste. And what we see is a total lack of anything resembling the Incursion signal for at least the past five centuries."`
+
+			`	"But in the Quarg data, and this is where it gets exciting, we see faint remnants of a gravitational wave signal echoing throughout the Ember Waste about one hundred thousand years ago. There's no clear origin point, but given the missing data on the Feraticus system within the same timeframe, I would not be surprised if there was something there."`
+
+			`	"And so the question is, if the Incursion was a transposition between somewhere in the Ember Waste and the Septet system, why the Remnant did not observe an Incursion signal on their end, while we can clearly see one emitted from Septet."`
+			WIP
+
+			choice
+				`	"...so the Alonis Observatory's records really didn't tell us anything new, did they?"`
+
+			`	"Admission. Well, no, the Remnant and Quarg observations were really what filled in the gaps" Cerise admits. "Excitement. But look at all that data!" she exclaims, pointing again to the slides of incomprehensible charts.`
+
+
+	
+
+
+
+# Cryopod Mystery Mission Chain
 
 mission "Avgi: Lost Freighter 1"
 	landing
